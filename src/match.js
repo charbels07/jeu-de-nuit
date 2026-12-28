@@ -1,4 +1,4 @@
-/* Reading answers. Shared by the big screen, the phones and the tests (the server follows the same rules in main.go) */
+/* Reading answers. Shared by the game and the tests */
 const PTS=[0,10,25,45,65,85,100];
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/œ/g,'oe').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim().replace(/^((l|d|le|la|les|un|une|des|du|de|the|a|an|el|al) )+(?=.)/,'');
 const parse=q=>({id:q[0]+':'+q[2],pack:q[0],fr:q[1],en:q[2],ans:q[3].flatMap((t,i)=>t.split(';').filter(Boolean).map(a=>{const [l,...al]=a.split('/'),[fr,en=fr]=l.split('~');return{fr,en,pts:PTS[i+1],keys:[...new Set([fr,en,...al,fr.replace(/\(.*?\)/,'')].map(norm))].filter(Boolean)}}))});

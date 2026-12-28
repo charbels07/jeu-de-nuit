@@ -15,13 +15,9 @@ function noise(x, y) {
   return va + u * (vb - va) + v * (vc - va) + u * v * k;
 }
 const fbm = (x, y, o = 5) => { let s = 0, a = .5; for (let i = 0; i < o; i++) { s += a * noise(x, y); const t = x * 1.6 + y * 1.2; y = y * 1.6 - x * 1.2; x = t; a *= .5; } return s; };
-/* mountain noise: slopes stay smooth, crests stay sharp */
-const erode = (x, y, o = 8) => { let s = 0, a = .55, gx = 0, gy = 0; for (let i = 0; i < o; i++) { const n = 1 - Math.abs(noise(x, y)) * 1.9, q = DX * DX + DY * DY; gx += DX * a; gy += DY * a; s += a * n / (1 + .9 * (gx * gx + gy * gy)); const t = x * 1.6 + y * 1.2; y = y * 1.6 - x * 1.2; x = t; a *= .47; } return s; };
 const hex = c => [1, 3, 5].map(i => parseInt(c.substr(i, 2), 16)), mix3 = (a, b, k) => [mixn(a[0], b[0], k), mixn(a[1], b[1], k), mixn(a[2], b[2], k)];
 const cv = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
 
-/* blocky rock: every cell is a tilted facet, with a crack between cells */
-const facet = (x, y) => { const xi = Math.floor(x), yi = Math.floor(y); let d1 = 9, d2 = 9, t = 0; for (let j = -1; j < 2; j++)for (let i = -1; i < 2; i++) { const h = PM[PM[(xi + i) & 255] + ((yi + j) & 255)], a = xi + i + .5 + GX[h] * .42 - x, b = yi + j + .5 + GY[h] * .42 - y, d = a * a + b * b; if (d < d1) { d2 = d1; d1 = d; t = -(GX[PM[h]] * a + GY[PM[h]] * b) + PM[h + 7] / 255 * .7; } else if (d < d2) d2 = d; } return [t, Math.sqrt(d2) - Math.sqrt(d1)]; };
 
 /* one conifer, drawn branch by branch */
 function conifer(s, snow, col = ['#0b2f3b', '#1f6a5f', '#58b79a']) {
@@ -42,7 +38,6 @@ function conifer(s, snow, col = ['#0b2f3b', '#1f6a5f', '#58b79a']) {
   return c;
 }
 
-const SNOW = hex('#f3f7ff');
 
 const ART = {
   /* snowy hills with pines, far away */
@@ -111,31 +106,6 @@ const ART = {
     E(130, 88, 27, 32, '#e0283f'); E(136, 52, 15, 15, '#ffd2b0'); E(140, 63, 17, 14, '#fff'); g.fillStyle = '#e0283f'; g.beginPath(); g.moveTo(120, 46); g.quadraticCurveTo(128, 20, 104, 22); g.quadraticCurveTo(140, 8, 152, 42); g.fill(); S(8, '#fff', [120, 46], [152, 41]); E(103, 24, 6, 6, '#fff'); S(11, '#e0283f', [142, 82], [180, 90]); E(186, 92, 7, 7, '#fff');
     const l = g.createLinearGradient(0, 84, 0, 148); l.addColorStop(0, '#f0384c'); l.addColorStop(1, '#8a1230'); g.fillStyle = l; g.beginPath(); g.moveTo(24, 74); g.quadraticCurveTo(40, 100, 104, 104); g.quadraticCurveTo(160, 106, 184, 92); g.quadraticCurveTo(206, 92, 196, 116); g.quadraticCurveTo(184, 146, 150, 146); g.lineTo(66, 146); g.quadraticCurveTo(22, 142, 24, 74); g.fill(); g.strokeStyle = '#ffd97a'; g.lineWidth = 5; g.stroke(); return c;
   },
-  /* the cliff of the climb: 6 ledges, forest rock at the bottom, ice at the top */
-  wall() {
-    reseed(404); const W = 1320, H = 2400, S = H / 6, c = cv(W, H), g = c.getContext('2d'), im = g.createImageData(W, H), Z = new Float32Array(W * H);
-    const edge = x => fbm(x * .006, 9, 4) * 26;
-    for (let y = 0; y < H; y++)for (let x = 0; x < W; x++) { const wx = fbm(x * .004, y * .004, 3) * 60, e = erode((x + wx) * .0052, (y - wx) * .0034 + 2, 7), F = facet((x + wx * .5) * .0125, (y + wx * .4 + x * .25) * .0085), F2 = facet(x * .034 + 9 + wx * .01, (y - x * .2) * .026), str = Math.sin((y + fbm(x * .004, y * .004, 3) * 150 + x * .12) * .075); let z = e * 52 + F[0] * 40 - 15 * Math.exp(-F[1] * 16) + F2[0] * 9 - 4 * Math.exp(-F2[1] * 14) + str * 1.6 + fbm(x * .05, y * .05, 4) * 9; const q = (y + edge(x)) % S, up = q / S; z += 34 * Math.exp(-q / 34) + (q > S - 16 ? 20 * (1 - (S - q) / 16) : 0) - 16 * Math.exp(-(((q - 60) / 26) ** 2)); Z[y * W + x] = z; }
-    const blur = (r) => { const A = new Float32Array(W * H), B = new Float32Array(W * H); for (let y = 0; y < H; y++) { let s = 0; for (let i = -r; i <= r; i++)s += Z[y * W + cl(i, 0, W - 1)]; for (let x = 0; x < W; x++) { A[y * W + x] = s / (2 * r + 1); s += Z[y * W + Math.min(W - 1, x + r + 1)] - Z[y * W + Math.max(0, x - r)]; } } for (let x = 0; x < W; x++) { let s = 0; for (let i = -r; i <= r; i++)s += A[cl(i, 0, H - 1) * W + x]; for (let y = 0; y < H; y++) { B[y * W + x] = s / (2 * r + 1); s += A[Math.min(H - 1, y + r + 1) * W + x] - A[Math.max(0, y - r) * W + x]; } } return B; };
-    const b1 = blur(7), b2 = blur(34), L = [-.5, -.55, .67], PAL = [['#2a7a70', '#17484f'], ['#3f7f8c', '#204a66'], ['#5b74b4', '#303f7c'], ['#8078c4', '#443f86'], ['#8fa4e6', '#4c5ca8'], ['#bcd6ff', '#6f8fd6'], ['#e6f1ff', '#93b2ea']].map(p => p.map(hex));
-    for (let y = 0; y < H; y++)for (let x = 0; x < W; x++) {
-      const p = y * W + x, z = Z[p], dx = (Z[y * W + Math.min(W - 1, x + 1)] - Z[y * W + Math.max(0, x - 1)]) / 2, dy = (Z[Math.min(H - 1, y + 1) * W + x] - Z[Math.max(0, y - 1) * W + x]) / 2, l = 1 / Math.hypot(dx * .8, dy * .8, 1);
-      let dif = cl((-dx * .8 * L[0] - dy * .8 * L[1] + L[2]) * l), sh = 1; for (let k = 1; k < 20; k++) { const a = x + L[0] * k * 4 | 0, b = y + L[1] * k * 4 | 0; if (a < 0 || b < 0) break; const e = Z[b * W + a] - z - L[2] * k * 4 * .75; if (e > 0) { sh = Math.min(sh, 1 - cl(e / 9)); if (!sh) break; } }
-      const ao = cl(.35 + .65 * cl(1 + (z - b1[p]) / 9 * .5) * cl(1 + (z - b2[p]) / 30 * .6), 0, 1.2), n = fbm(x * .012, y * .012, 4), lv = cl((H - y) / H * 6 + n * .7, 0, 5.99), i = lv | 0, f = sm(.2, .8, lv - i); let a = mix3(mix3(PAL[i][1], PAL[i][0], cl(.55 + n * 1.3)), mix3(PAL[i + 1][1], PAL[i + 1][0], cl(.55 + n * 1.3)), f);
-      const alt = (H - y) / H * 6, upn = -dy * .8 * l; if (alt < 3.1) a = mix3(a, hex('#4fae6a'), sm(.18, .62, upn + n * .55) * .75 * sm(3.2, 1.6, alt)); if (alt > 2.6) a = mix3(a, SNOW, sm(.42, .72, upn + n * .5 + (alt - 4.2) * .13));
-      const q = p * 4; for (let k = 0; k < 3; k++)im.data[q + k] = 255 * (1 - Math.exp(-a[k] / 255 * 1.5 * ([.42, .5, .74][k] * ao + [1.2, 1.12, 1][k] * dif * sh))); im.data[q + 3] = 255;
-    }
-    g.putImageData(im, 0, 0);
-    /* ledges: thick grass or snow, icicles near the top */
-    for (let k = 1; k < 6; k++) {
-      const y0 = H - k * S, sn = k > 3, top = x => y0 - edge(x) + 2, sd = g.createLinearGradient(0, y0, 0, y0 + 90); sd.addColorStop(0, '#040b2499'); sd.addColorStop(1, '#040b2400'); g.fillStyle = sd; g.beginPath(); g.moveTo(0, y0 + 100); for (let x = 0; x <= W; x += 6)g.lineTo(x, top(x) + 16); g.lineTo(W, y0 + 100); g.fill();
-      if (sn) for (let x = 8; x < W; x += 9 + rnd() * 26) { const h = 14 + rnd() ** 2 * 62, w = 3 + h * .1, l = g.createLinearGradient(x - w, 0, x + w, 0); l.addColorStop(0, '#fff'); l.addColorStop(.5, '#b9d8ff'); l.addColorStop(1, '#6d97de'); g.fillStyle = l; g.beginPath(); g.moveTo(x - w, top(x) + 14); g.lineTo(x + w, top(x) + 14); g.quadraticCurveTo(x + w * .3, top(x) + 14 + h * .5, x, top(x) + 14 + h); g.fill(); }
-      const l = g.createLinearGradient(0, y0 - 16, 0, y0 + 30); (sn ? [[0, '#ffffff'], [.5, '#e3eeff'], [1, '#93b4ee']] : k === 3 ? [[0, '#b7c4f2'], [.5, '#7b86c9'], [1, '#3b417f']] : [[0, '#8fe08a'], [.45, '#3fa56c'], [1, '#17544f']]).forEach(a => l.addColorStop(...a)); g.fillStyle = l; g.beginPath(); g.moveTo(-5, top(0) - 8); for (let x = 0; x <= W; x += 5)g.lineTo(x, top(x) - 9 + noise(x * .05, k) * 5); for (let x = W; x >= 0; x -= 7)g.lineTo(x, top(x) + 15 + noise(x * .045, k + 5) * 13 + (rnd() * 4)); g.fill();
-      if (!sn) for (let x = 0; x < W; x += 2.4) { if (k === 3 && rnd() < .8) continue; const h = 5 + rnd() * 13; g.strokeStyle = ['#2f8a5c', '#62c579', '#a4ec96'][rnd() * 3 | 0]; g.lineWidth = 1.7; g.beginPath(); g.moveTo(x, top(x) - 4); g.quadraticCurveTo(x + 1, top(x) - 6 - h * .5, x + (rnd() - .5) * 11, top(x) - 7 - h); g.stroke(); if (rnd() < .012) { g.fillStyle = ['#ffd34d', '#ff8fb0', '#fff'][rnd() * 3 | 0]; for (let q = 0; q < 5; q++) { g.beginPath(); g.arc(x + Math.cos(q * 1.257) * 3.4, top(x) - 14 + Math.sin(q * 1.257) * 3.4, 2.5, 0, 7); g.fill(); } } }
-    } return c;
-  },
-  tree() { reseed(12); return conifer(420, 0, ['#0c3a3c', '#1f7a62', '#74d6a2']); },
-  treesnow() { reseed(15); return conifer(420, .85, ['#123a5c', '#2a6f8a', '#8ad0dc']); },
   moon() {
     reseed(31); const n = 360, c = cv(n, n), g = c.getContext('2d'), im = g.createImageData(n, n), cr = [...Array(46)].map(() => [rnd() * 2 - 1, rnd() * 2 - 1, .015 + rnd() ** 5 * .16]);
     const hh = (x, y) => { let h = fbm(x * 5, y * 5, 6) * .04; for (const [a, b, r] of cr) { const d = Math.hypot(x - a, y - b) / r; if (d < 1.35) h += r * (d < 1 ? (d * d - 1) * .42 : .0) + r * .16 * Math.exp(-(((d - 1) / .16) ** 2)); } return h; };

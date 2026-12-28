@@ -1,5 +1,5 @@
 /* Builds the game: node build.js
-   src/ + art/out/ + src/questions/*.txt -> dist/ScoutFeud.html, server/host.html, server/phone.html, dist/ScoutFeud.exe */
+   src/ + art/out/ + src/questions/*.txt -> dist/ScoutFeud.html, server/host.html, dist/ScoutFeud.exe */
 const fs=require('fs'),path=require('path'),{execFileSync}=require('child_process');
 const R=f=>path.join(__dirname,f),read=f=>fs.readFileSync(R(f),'utf8'),PTS=[10,25,45,65,85,100];
 /* questions in the order the themes are shown in the game */
@@ -13,25 +13,20 @@ function bank(){const out=[],err=[],ids=new Set();
       const a=m[2].split(';').map(s=>s.trim().replace(/\s*([~/])\s*/g,'$1')).filter(Boolean);q[3][k]=[q[3][k],...a].filter(Boolean).join(';')})}
   for(const q of out)if(!q[3].some(Boolean))err.push(`${q[0]}.txt: pas de réponse / no answer: ${q[1]}`);
   if(err.length)throw Error('\n'+err.join('\n'));return out}
-const art=(names,size)=>'const ART='+JSON.stringify(Object.fromEntries(names.map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R(`art/out/${n}.${size}.webp`)).toString('base64')])))+';';
+const art=names=>'const ART='+JSON.stringify(Object.fromEntries(names.map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R(`art/out/${n}.webp`)).toString('base64')])))+';';
 const js=(...f)=>f.map(x=>'<script>'+x.replace(/<\/script/gi,'<\\/script')+'</script>').join('\n');
-const PICS=['hills','village','xmas','snowman','santa','wall','tree','treesnow','moon','milky'];
-function pages(){const B='const BANK='+JSON.stringify(bank())+';',fonts=read('src/fonts.css');
-  const host=`<!DOCTYPE html>
+const PICS=['hills','village','xmas','snowman','santa','moon','milky'];
+function page(){const B='const BANK='+JSON.stringify(bank())+';',fonts=read('src/fonts.css');
+  return`<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><title>Scout Feud</title><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Le jeu des patrouilles scoutes : une roue, une question, 10 réponses cachées.">
 <style>${fonts}${read('src/host.css')}</style></head><body>
 ${read('src/host.body.html')}
-${js(read('src/qrcode.js'),B,art(PICS,'big'),read('src/match.js'),read('src/fx.js'),read('src/totem.js'),read('src/cine.js'),read('src/host.js'))}
+${js(B,art(PICS),read('src/match.js'),read('src/fx.js'),read('src/totem.js'),read('src/scout.js'),read('src/host.js'))}
 </body></html>
-`;
-  const phone=`<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Scout Feud</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071a3a">
-<style>${fonts}${read('src/phone.css')}</style></head><body><canvas id="sky" aria-hidden="true"></canvas><main><header><span>Scout Feud</span><button id="lang"></button></header><div id="net" role="status"></div><div id="body"></div></main>
-${js(art(PICS,'small'),read('src/match.js'),read('src/fx.js'),read('src/totem.js'),read('src/cine.js'),read('src/phone.js'))}
-</body></html>
-`;return{host,phone}}
-module.exports={bank,pages};
-if(require.main===module){const{host,phone}=pages(),n=bank().length;fs.mkdirSync(R('dist'),{recursive:true});
-  fs.writeFileSync(R('dist/ScoutFeud.html'),host);fs.writeFileSync(R('server/host.html'),host);fs.writeFileSync(R('server/phone.html'),phone);
-  console.log(`${n} questions, host ${host.length>>10} KB, phone ${phone.length>>10} KB`);
+`;}
+module.exports={bank};
+if(require.main===module){const host=page(),n=bank().length;fs.mkdirSync(R('dist'),{recursive:true});
+  fs.writeFileSync(R('dist/ScoutFeud.html'),host);fs.writeFileSync(R('server/host.html'),host);
+  console.log(`${n} questions, host ${host.length>>10} KB`);
   if(!process.argv.includes('--html')){execFileSync('go',['build','-trimpath','-ldflags','-s -w','-o',R('dist/ScoutFeud.exe'),'.'],{cwd:R('server'),env:{...process.env,GOOS:'windows',GOARCH:'amd64',CGO_ENABLED:'0'},stdio:'inherit'});console.log('dist/ScoutFeud.exe',fs.statSync(R('dist/ScoutFeud.exe')).size>>10,'KB')}}

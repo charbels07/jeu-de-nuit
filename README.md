@@ -11,12 +11,10 @@ Jeu de culture générale pour patrouilles, en français et en anglais. Une roue
    En bas de l'écran, « Points pour » choisit la patrouille qui reçoit les points. Clique sur la pastille d'une réponse trouvée pour donner ses points à une autre.
 5. Quand les 10 réponses sont trouvées, la patrouille suivante tourne la roue. Si toutes les patrouilles passent deux fois de suite sans rien trouver, le jeu montre ce qui manque.
 
-L'ancien jeu, « La montée », reste disponible au choix sur l'écran de départ.
-
 ## Jouer
 
-- **`dist/ScoutFeud.exe`** (Windows) : double-clic. Le grand écran s'ouvre sur le PC et, dans « La montée », les jeunes peuvent répondre sur leur téléphone, connecté au même Wi-Fi. Garde la fenêtre noire ouverte pendant le jeu. Si Windows pose la question, autorise l'accès au réseau.
-- **`dist/ScoutFeud.html`** : le même jeu, sans les téléphones. S'ouvre dans n'importe quel navigateur, sans Internet.
+- **`dist/ScoutFeud.exe`** (Windows) : double-clic, le jeu s'ouvre dans le navigateur. Garde la fenêtre noire ouverte pendant le jeu.
+- **`dist/ScoutFeud.html`** : le même jeu, dans n'importe quel navigateur, sans Internet.
 
 ## Ajouter des questions
 
@@ -46,7 +44,7 @@ Il faut Node.js et Go 1.21 ou plus.
 node build.js                  # refait dist/
 node tests/questions.test.js   # vérifie toutes les réponses
 node tests/wheel.test.js       # joue une partie de la roue (demande Playwright)
-node tests/play.test.js        # joue une partie avec trois téléphones (demande Playwright)
+node tests/start.test.js       # vérifie le programme, les anciennes parties et « Mes questions »
 ```
 
 `art/render.js` repeint les décors. `server/main.go` est le programme Windows.
