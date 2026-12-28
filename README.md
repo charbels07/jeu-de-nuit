@@ -1,10 +1,10 @@
-# Scoutillion
+# Scout Feud
 
-Jeu de culture générale pour patrouilles, en français et en anglais. Plus la réponse est rare, plus on grimpe.
+Jeu de culture générale pour patrouilles, en français et en anglais. Une roue, une question, 10 réponses cachées.
 
 ## La roue (le jeu principal)
 
-1. Une patrouille tourne la roue et tombe sur un thème.
+1. Une patrouille tourne la roue et tombe sur une catégorie, ou choisit directement la sienne.
 2. Une question apparaît avec 10 réponses cachées, de la plus connue (10 points) à la plus rare (100 points).
 3. Les scouts répondent à voix haute, chacun à son tour. Le chef tape ce qu'il entend et appuie sur Entrée.
 4. Réponse fausse ou absente des 10 (grand X rouge) ou temps écoulé : la main passe à la patrouille suivante, sur le même tableau. « Annuler » corrige une faute de frappe.
@@ -15,8 +15,8 @@ L'ancien jeu, « La montée », reste disponible au choix sur l'écran de dépar
 
 ## Jouer
 
-- **`dist/Scoutillion.exe`** (Windows) : double-clic. Le grand écran s'ouvre sur le PC et, dans « La montée », les jeunes peuvent répondre sur leur téléphone, connecté au même Wi-Fi. Garde la fenêtre noire ouverte pendant le jeu. Si Windows pose la question, autorise l'accès au réseau.
-- **`dist/Scoutillion.html`** : le même jeu, sans les téléphones. S'ouvre dans n'importe quel navigateur, sans Internet.
+- **`dist/ScoutFeud.exe`** (Windows) : double-clic. Le grand écran s'ouvre sur le PC et, dans « La montée », les jeunes peuvent répondre sur leur téléphone, connecté au même Wi-Fi. Garde la fenêtre noire ouverte pendant le jeu. Si Windows pose la question, autorise l'accès au réseau.
+- **`dist/ScoutFeud.html`** : le même jeu, sans les téléphones. S'ouvre dans n'importe quel navigateur, sans Internet.
 
 ## Ajouter des questions
 
@@ -32,7 +32,7 @@ Un fichier par thème dans `src/questions/` : `scout`, `noel`, `nature`, `liban`
 100: Réponse très rare~Very rare answer/autre orthographe/other spelling
 ```
 
-- Le nombre est le niveau : 10 Escargot, 25 Écureuil, 45 Renard, 65 Loup, 85 Aigle, 100 Un sur un scoutillion.
+- Le nombre est le niveau : 10 Escargot, 25 Écureuil, 45 Renard, 65 Loup, 85 Aigle, 100 Un sur un million.
 - `;` sépare les réponses, `~` sépare le français de l'anglais, `/` ajoute d'autres orthographes.
 - L'anglais est facultatif. Les accents et les petites fautes sont déjà acceptés par le jeu.
 

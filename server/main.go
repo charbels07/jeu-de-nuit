@@ -1,4 +1,4 @@
-// Scoutillion server: serves the big screen on this PC and the phone page on the game Wi-Fi.
+// Scout Feud server: serves the big screen on this PC and the phone page on the game Wi-Fi.
 package main
 
 import (
@@ -263,7 +263,7 @@ func addresses(port int) []addr {
 
 func (g *game) routes(port int) http.Handler {
 	m := http.NewServeMux()
-	m.HandleFunc("/api/ping", func(w http.ResponseWriter, r *http.Request) { io.WriteString(w, "scoutillion") })
+	m.HandleFunc("/api/ping", func(w http.ResponseWriter, r *http.Request) { io.WriteString(w, "scoutfeud") })
 	m.HandleFunc("/host", func(w http.ResponseWriter, r *http.Request) {
 		if !local(r) {
 			http.Redirect(w, r, "/", http.StatusFound)
@@ -456,7 +456,7 @@ func running(port int) bool {
 	}
 	defer r.Body.Close()
 	b, _ := io.ReadAll(io.LimitReader(r.Body, 64))
-	return utf8.Valid(b) && string(b) == "scoutillion"
+	return utf8.Valid(b) && string(b) == "scoutfeud"
 }
 
 func main() {

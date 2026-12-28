@@ -2,7 +2,7 @@
 const{chromium}=require('playwright'),assert=require('assert'),path=require('path');const pics=process.argv[2];
 (async()=>{const b=await chromium.launch(),errs=[];try{const p=await b.newPage({viewport:{width:1366,height:768}});p.setDefaultTimeout(9000);p.on('pageerror',e=>errs.push(e.message));p.on('dialog',d=>d.dismiss());
 const shot=n=>pics&&p.screenshot({path:`${pics}/${n}.png`}),st=()=>p.evaluate(()=>JSON.parse(localStorage.getItem('scoutillion-v2'))),say=async x=>{await p.fill('#bi',x);await p.press('#bi','Enter')},open=()=>p.waitForSelector('#bi:enabled',{timeout:16000});
-await p.goto('file://'+path.join(__dirname,'../dist/Scoutillion.html'));await p.waitForTimeout(600);await shot('w1setup');
+await p.goto('file://'+path.join(__dirname,'../dist/ScoutFeud.html'));await p.waitForTimeout(600);await shot('w1setup');
 for(let i=0;i<3;i++)await p.click('[data-do=del]');await p.click('#wr-1');await p.click('[data-do=start]');await p.waitForTimeout(700);await shot('w2wheel');
 await p.click('#sp');await p.waitForTimeout(6000);await shot('w3land');await open();let s=await st();
 assert.equal(s.turn,0);assert(s.rd.l.length<=10);const L=s.rd.l,sum=L.reduce((n,_,i)=>n+(i+1)*10,0);
@@ -21,7 +21,8 @@ await p.evaluate(()=>{const n=Date.now;const o=n()+1e5;Date.now=()=>n()+1e5});aw
 await p.reload();await p.click('#pz');await open();s=await st();assert.equal(s.turn,1);assert.equal(s.teams[0].s,60);
 for(const a of L.filter((_,i)=>i>2))await say(a.fr);s=await st();assert(s.rd.full);assert.equal(s.teams[1].s,sum-60);await p.waitForTimeout(900);await shot('w7full');
 await p.click('[data-do=rank]');await p.waitForTimeout(1700);await shot('w8score');await p.click('[data-do=wnext]');assert.match(await p.textContent('.wt h1'),/Faucons/);
-await p.click('#sp');await open();s=await st();assert.equal(s.turn,1);assert.notEqual(s.qs[0],s.qs[1]);
+/* this time the patrol chooses its category */
+await p.click('[data-cat=cuisine]');await open();s=await st();assert.equal(s.rd.pack,'cuisine');assert.equal(s.turn,1);assert.notEqual(s.qs[0],s.qs[1]);
 /* nobody finds anything for a two whole turns of the patrols: the answers are shown */
 for(let i=0;i<4;i++){await open();await p.click('[data-do=bpass]')}await p.waitForSelector('.tile.lost');await p.waitForTimeout(600);await shot('w9lost');
 await p.click('[data-do=rank]');await p.click('[data-do=wnext]');await p.waitForSelector('.pod');assert.deepEqual(errs,[]);console.log('wheel game played, no page error')}finally{await b.close()}})().catch(e=>{console.error(e);process.exit(1)});
