@@ -18,7 +18,7 @@ Jeu de culture générale pour patrouilles, en français et en anglais. Une roue
 
 ## Ajouter des questions
 
-Un fichier par thème dans `src/questions/` : `scout`, `noel`, `nature`, `liban`, `culture`, `cuisine`, `sport`, `quotidien`.
+Un fichier par thème dans `src/questions/` : `noel`, `nature`, `liban`, `culture`, `cuisine`, `sport`, `quotidien`.
 
 ```
 # Une question en français | The question in English

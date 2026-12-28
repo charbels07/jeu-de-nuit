@@ -3,7 +3,7 @@
 const fs=require('fs'),path=require('path'),{execFileSync}=require('child_process');
 const R=f=>path.join(__dirname,f),read=f=>fs.readFileSync(R(f),'utf8'),PTS=[10,25,45,65,85,100];
 /* questions in the order the themes are shown in the game */
-const PACKS=['scout','noel','nature','liban','culture','cuisine','sport','quotidien'];
+const PACKS=['noel','nature','liban','culture','cuisine','sport','quotidien'];
 function bank(){const out=[],err=[],ids=new Set();
   for(const f of fs.readdirSync(R('src/questions')))if(f.endsWith('.txt')&&!PACKS.includes(f.slice(0,-4)))err.push(`${f}: thème inconnu / unknown theme (${PACKS.join(', ')})`);
   for(const p of PACKS){let q=null;const file=`src/questions/${p}.txt`;if(!fs.existsSync(R(file)))continue;

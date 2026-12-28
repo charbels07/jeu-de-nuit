@@ -2,7 +2,7 @@
 const T={
 fr:{lang:'English',full:'Plein écran',quit:'Quitter',sure:'Quitter ? Clique encore',on:'Son activé',off:'Son coupé',
 tiers:['Raté','Escargot','Écureuil','Renard','Loup','Aigle','Un sur un million'],
-teams:'Patrouilles',packs:'Catégories',scout:'Scoutisme',noel:'Noël',nature:'Nature et camp',liban:'Liban',culture:'Culture générale',cuisine:'Cuisine',sport:'Sport et jeux',quotidien:'Vie de tous les jours',mine:'Ma Troupe',
+teams:'Patrouilles',packs:'Catégories',noel:'Noël',nature:'Nature et camp',liban:'Liban',culture:'Culture générale',cuisine:'Cuisine',sport:'Sport et jeux',quotidien:'Vie de tous les jours',mine:'Ma Troupe',
 resume:'Reprendre la partie',edit:'Mes questions',nopack:'Choisis au moins une catégorie.',pause:'Pause',cont:'Continuer',
 ph:'Réponse',end:'Voir le classement',fin:'Fin de la partie',win:n=>`${n} gagne !`,tie:n=>`Égalité : ${n}`,again:'Nouvelle partie',
 wheel:'La roue',
@@ -10,18 +10,18 @@ wh:'Trouvez les 10 réponses cachées',wsub:'Tournez la roue ou choisissez une c
 edh:'Mes questions',edp:'Ajoute tes questions et choisis le totem de chaque réponse. Décoche une question pour l’enlever du jeu.',newq:'Ajouter une question',mod:'Modifier',copyq:'Copier et modifier',rm:'Supprimer',rm2:'Sûr ?',home:'Retour',fq:'La question',fqe:'En anglais (facultatif)',fp:'Catégorie',fa:'Les réponses et leur rareté',fah:'Entrée ajoute une ligne. Colle une liste pour tout ajouter d’un coup. Sépare les autres orthographes par / (Cèdre / arz).',more:'Ajouter une réponse',save:'Enregistrer la question',cancel:'Annuler',need:'Écris la question et au moins une réponse.',saved:'Question enregistrée.',tr:'Copier mes questions sur un autre PC',trh:'Copie ce texte et colle-le dans la même case sur l’autre PC, puis importe.',imp:'Importer',copy:'Copier',copied:'Texte copié.',nocopy:'Copie refusée : sélectionne le texte et copie-le.',badimp:'Ce texte n’est pas valable.',imped:n=>`${n} question(s) ajoutée(s).`,nq:n=>`${n} réponses`},
 en:{lang:'Français',full:'Full screen',quit:'Quit',sure:'Quit? Click again',on:'Sound on',off:'Sound off',
 tiers:['Miss','Snail','Squirrel','Fox','Wolf','Eagle','One in a million'],
-teams:'Patrols',packs:'Categories',scout:'Scouting',noel:'Christmas',nature:'Nature and camp',liban:'Lebanon',culture:'General knowledge',cuisine:'Food',sport:'Sport and games',quotidien:'Everyday life',mine:'My Troop',
+teams:'Patrols',packs:'Categories',noel:'Christmas',nature:'Nature and camp',liban:'Lebanon',culture:'General knowledge',cuisine:'Food',sport:'Sport and games',quotidien:'Everyday life',mine:'My Troop',
 resume:'Resume the game',edit:'My questions',nopack:'Choose at least one category.',pause:'Pause',cont:'Continue',
 ph:'Answer',end:'See the ranking',fin:'End of the game',win:n=>`${n} wins!`,tie:n=>`It's a tie: ${n}`,again:'New game',
 wheel:'The wheel',
 wh:'Find the 10 hidden answers',wsub:'Spin the wheel or choose a category. Time’s up or a wrong answer: next patrol!',wlen:'Spins per patrol',wtime:'Time per patrol',wgo:'Start the game',spin:'Spin the wheel',pick:'Or choose your category:',spinq:n=>`${n}, your turn!`,wtour:(a,b)=>`Round ${a} of ${b}`,turn:'Your turn to answer',bph:'Type the answer you hear',bok:'Check',each:'Everyone answers in turn!',bpass:'Pass the turn',undo:'Undo',bshow:'Reveal all',hit:(a,p)=>`${a}: +${p}!`,notin:a=>`“${a}” is right, but not in the 10!`,dejavu:a=>`“${a}” was already found.`,miss:a=>`“${a}”: no!`,allf:'All the answers are found!',stuck:'Here are the answers nobody found.',rank:'See the ranking',wnext:n=>`${n}: your turn to spin`,score:'Ranking',pfor:'Points go to:',pchg:'Give to the next patrol',
 edh:'My questions',edp:'Add your questions and choose the totem of each answer. Untick a question to take it out of the game.',newq:'Add a question',mod:'Edit',copyq:'Copy and edit',rm:'Delete',rm2:'Sure?',home:'Back',fq:'The question',fqe:'In English (optional)',fp:'Category',fa:'The answers and their rarity',fah:'Enter adds a line. Paste a list to add everything at once. Separate other spellings with / (Cedar / arz).',more:'Add an answer',save:'Save the question',cancel:'Cancel',need:'Write the question and at least one answer.',saved:'Question saved.',tr:'Copy my questions to another PC',trh:'Copy this text, paste it into the same box on the other PC, then import.',imp:'Import',copy:'Copy',copied:'Text copied.',nocopy:'Copy was refused: select the text and copy it.',badimp:'This text is not valid.',imped:n=>`${n} question(s) added.`,nq:n=>`${n} answers`}};
-const COL=['#e0284a','#2f7be8','#9a4fe0','#d8590b','#12976a','#cf2f9b','#56657a','#9a7400'],PACKS=['scout','noel','nature','liban','culture','cuisine','sport','quotidien','mine'];
+const COL=['#e0284a','#2f7be8','#9a4fe0','#d8590b','#12976a','#cf2f9b','#56657a','#9a7400'],PACKS=['noel','nature','liban','culture','cuisine','sport','quotidien','mine'];
 const $=i=>document.getElementById(i),panel=$('panel'),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const BASE=BANK.map(parse);
 /* always the same five patrols */
 const five=()=>[1,2,3,4,5].map(()=>({n:'',s:0}));
-let S={scr:'setup',lang:'fr',snd:true,teams:five(),packs:['scout','noel','nature','liban','culture','cuisine','sport','quotidien'],pv:3,wr:2,wt:30,r:0,turn:0,to:0,rd:null,off:[],used:[],cust:[],form:null,qs:[],i:0,left:0,lead:0,save:null};
+let S={scr:'setup',lang:'fr',snd:true,teams:five(),packs:['noel','nature','liban','culture','cuisine','sport','quotidien'],pv:3,wr:2,wt:30,r:0,turn:0,to:0,rd:null,off:[],used:[],cust:[],form:null,qs:[],i:0,left:0,lead:0,save:null};
 const ANIM=!matchMedia('(prefers-reduced-motion:reduce)').matches;
 const KEY='scoutillion-v2',store=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const t=()=>T[S.lang],PATROLS=['Requins','Faucons','Bisons','Pandas','Léopards'],team=i=>PATROLS[i];
@@ -42,7 +42,7 @@ function go(s){S.scr=s;stopClock();paused=false;sky.mood='calm';render(1);$('pla
 const dot=i=>`<span class="dot" style="background:${COL[i]}">${i+1}</span>`;
 const radio=(name,v,l,on,type='radio',dis='')=>`<label><input type="${type}" name="${name}" id="${name}-${v}" value="${v}" ${on?'checked':''} ${dis}><span>${l}</span></label>`;
 /* ---- The wheel: a patrol spins, then has the board until its time runs out; the board goes round until the 10 answers are out */
-const WC=['#e0284a','#12976a','#d8590b','#2f7be8','#9a4fe0','#cf2f9b','#0e8fa3','#b8860b','#56657a'];
+const WC=['#12976a','#d8590b','#2f7be8','#9a4fe0','#cf2f9b','#0e8fa3','#b8860b','#56657a'];
 const rounds=()=>S.wr*S.teams.length,spinner=()=>S.r%S.teams.length,left_=p=>pool().filter(q=>q.pack===p&&!S.qs.includes(q.id));
 /* themes that still have a question; a short list is repeated so that the wheel always looks like one */
 const slices=()=>{const l=PACKS.filter(p=>left_(p).length);return l.length?Array.from({length:l.length<4?l.length*Math.ceil(6/l.length):l.length},(_,i)=>l[i%l.length]):[]};
@@ -149,7 +149,7 @@ function oldQuestions(){try{const o=JSON.parse(localStorage.getItem('scoutillion
 function boot(d){let k=d&&d.scr?d:null;if(!k)try{k=JSON.parse(localStorage.getItem(KEY))}catch(e){}
   /* a game saved by an older version keeps its questions and settings; a game of "La montée" cannot go on */
   const okay=o=>o.scr==='wheel'||(o.scr==='board'||o.scr==='score'||o.scr==='end')&&o.rd&&o.qs?.length;
-  if(k){for(const n in S)if(n in k)S[n]=k[n];if(!k.pv)S.packs=[...new Set([...S.packs,'cuisine','sport','quotidien'])];S.pv=3;if(S.save&&(!okay(S.save)||(S.save.mode||'wheel')!=='wheel'))S.save=null;if(!['setup','edit'].includes(S.scr)&&(!okay(S)||(k.mode||'wheel')!=='wheel'||S.qs.some(id=>!all().find(q=>q.id===id)))){S.qs=[];S.scr='setup'}if(S.scr==='setup')S.teams=five()}else oldQuestions();
+  if(k){for(const n in S)if(n in k)S[n]=k[n];if(!k.pv)S.packs=[...new Set([...S.packs,'cuisine','sport','quotidien'])];S.pv=3;/* the scouting category is gone; the chief's own scouting questions move to theirs */S.cust.forEach(q=>{if(!PACKS.includes(q.pack))q.pack='mine'});S.packs=S.packs.filter(p=>PACKS.includes(p));if(!S.packs.length)S.packs=PACKS.slice();if(S.form&&!PACKS.includes(S.form.pack))S.form.pack='mine';if(S.save&&(!okay(S.save)||S.save.qs.some(id=>!all().find(q=>q.id===id))||(S.save.mode||'wheel')!=='wheel'))S.save=null;if(!['setup','edit'].includes(S.scr)&&(!okay(S)||(k.mode||'wheel')!=='wheel'||S.qs.some(id=>!all().find(q=>q.id===id)))){S.qs=[];S.scr='setup'}if(S.scr==='setup')S.teams=five()}else oldQuestions();
   render(1);if(k&&S.scr==='board'&&!S.rd.over){stopClock();paused=true;$('pz').textContent=t().cont}}
 const hot=window.claude?.hot;hot?.snapshot?.(()=>S);hot?.ready?hot.ready(boot):boot(hot?.data);
 }
