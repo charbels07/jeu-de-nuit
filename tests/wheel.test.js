@@ -3,7 +3,8 @@ const{chromium}=require('playwright'),assert=require('assert'),path=require('pat
 (async()=>{const b=await chromium.launch(),errs=[];try{const p=await b.newPage({viewport:{width:1366,height:768}});p.setDefaultTimeout(9000);p.on('pageerror',e=>errs.push(e.message));p.on('dialog',d=>d.dismiss());
 const shot=n=>pics&&p.screenshot({path:`${pics}/${n}.png`}),st=()=>p.evaluate(()=>JSON.parse(localStorage.getItem('scoutillion-v2'))),say=async x=>{await p.fill('#bi',x);await p.press('#bi','Enter')},open=()=>p.waitForSelector('#bi:enabled',{timeout:16000});
 await p.goto('file://'+path.join(__dirname,'../dist/ScoutFeud.html'));await p.waitForTimeout(600);await shot('w1setup');
-for(let i=0;i<3;i++)await p.click('[data-do=del]');await p.click('#wr-1');await p.click('[data-do=start]');await p.waitForTimeout(700);await shot('w2wheel');
+/* always the five patrols; two are enough for the rest of this test */
+assert.deepEqual(await p.$$eval('.teams b',l=>l.map(b=>b.textContent)),['Requins','Faucons','Bisons','Pandas','Léopards']);assert.equal(await p.$('.teams input,.teams button'),null);await p.click('#wr-1');await p.click('[data-do=start]');await p.evaluate(()=>{const k='scoutillion-v2',s=JSON.parse(localStorage.getItem(k));s.teams.length=2;localStorage.setItem(k,JSON.stringify(s))});await p.reload();await p.waitForTimeout(700);await shot('w2wheel');
 await p.click('#sp');await p.waitForTimeout(6000);await shot('w3land');await open();let s=await st();
 assert.equal(s.turn,0);assert(s.rd.l.length<=10);const L=s.rd.l,sum=L.reduce((n,_,i)=>n+(i+1)*10,0);
 await say(L[0].fr);await say(L[0].fr);assert.equal((await st()).teams[0].s,10);await say('zzqqwwkk');await p.waitForTimeout(400);await shot('w4no');

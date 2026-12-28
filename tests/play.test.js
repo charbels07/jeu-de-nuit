@@ -12,7 +12,6 @@ try{base=await new Promise((ok,no)=>{let s='';srv.stdout.on('data',d=>{s+=d;cons
   const shot=(p,n)=>pics&&p.screenshot({path:`${pics}/${n}.png`});
   const open=async(o,url,n)=>{const p=await(await br.newContext(o)).newPage();p.on('pageerror',e=>errs.push(n+': '+e.message));await p.goto(url);return p};
   const host=await open({viewport:{width:1366,height:768}},base+'/host','host');
-  await host.evaluate(()=>{for(let i=0;i<3;i++)document.querySelector('[data-do=del]').click()});
   await host.click('#mode-phone');await host.click('[data-do=start]');await host.waitForSelector('#qr svg');
   const phones=await Promise.all(['Rita','Karim','Lea'].map(async(n,i)=>{const p=await open(devices[i?'Pixel 7':'iPhone SE'],base+'/',n);await p.waitForSelector('#nm');if(!i)await shot(p,'p1join');await p.fill('#nm',n);await p.locator('.pat label').nth(i?1:0).click();await p.click('#jf .go');return p}));
   await host.waitForFunction(()=>document.querySelectorAll('.nm').length===3);await host.waitForTimeout(700);await shot(host,'h1lobby');await shot(phones[0],'p2wait');
@@ -30,7 +29,7 @@ try{base=await new Promise((ok,no)=>{let s='';srv.stdout.on('data',d=>{s+=d;cons
   await phones[0].waitForSelector('#cine .skip');await phones[0].waitForTimeout(3300);await shot(phones[0],'p5climb');await shot(host,'h3climb');
   await host.waitForSelector('#cine',{state:'detached',timeout:25000});await phones[0].waitForSelector('#cine',{state:'detached',timeout:12000});await host.waitForTimeout(500);await shot(host,'h4reveal');await shot(phones[0],'p6reveal');
   assert.equal(await phones[0].textContent('.pts'),'+'+top.pts*2);
-  assert.deepEqual(await host.$$eval('.tp .big',l=>l.map(e=>e.textContent)),['+'+top.pts*2,'+'+Math.round((near.a.pts+65)/2)]);
+  assert.deepEqual(await host.$$eval('.tp .big',l=>l.slice(0,2).map(e=>e.textContent)),['+'+top.pts*2,'+'+Math.round((near.a.pts+65)/2)]);
   /* kicked players are out, and the end screen comes */
   await host.click('[data-do=next]');await host.click('#quit');await host.click('#quit');await host.waitForSelector('[data-do=resume]');await host.click('[data-do=start]');await host.waitForSelector('.nm');await host.locator('.nm').first().click();await phones[0].waitForSelector('#nm',{timeout:5000});
   assert.deepEqual(errs,[]);console.log('game played: host + 3 phones, no page error');
