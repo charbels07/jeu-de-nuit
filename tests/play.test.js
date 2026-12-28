@@ -13,7 +13,7 @@ try{base=await new Promise((ok,no)=>{let s='';srv.stdout.on('data',d=>{s+=d;cons
   const open=async(o,url,n)=>{const p=await(await br.newContext(o)).newPage();p.on('pageerror',e=>errs.push(n+': '+e.message));await p.goto(url);return p};
   const host=await open({viewport:{width:1366,height:768}},base+'/host','host');
   await host.evaluate(()=>{for(let i=0;i<3;i++)document.querySelector('[data-do=del]').click()});
-  await host.click('[data-do=start]');await host.waitForSelector('#qr svg');
+  await host.click('#mode-phone');await host.click('[data-do=start]');await host.waitForSelector('#qr svg');
   const phones=await Promise.all(['Rita','Karim','Lea'].map(async(n,i)=>{const p=await open(devices[i?'Pixel 7':'iPhone SE'],base+'/',n);await p.waitForSelector('#nm');if(!i)await shot(p,'p1join');await p.fill('#nm',n);await p.locator('.pat label').nth(i?1:0).click();await p.click('#jf .go');return p}));
   await host.waitForFunction(()=>document.querySelectorAll('.nm').length===3);await host.waitForTimeout(700);await shot(host,'h1lobby');await shot(phones[0],'p2wait');
   await host.click('[data-do=launch]');await host.click('[data-joker="0"]');await host.waitForTimeout(500);await shot(host,'h2ready');
