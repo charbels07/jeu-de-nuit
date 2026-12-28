@@ -22,7 +22,7 @@ function pages(){const B='const BANK='+JSON.stringify(bank())+';',fonts=read('sr
 <meta name="description" content="Jeu de culture générale pour patrouilles scoutes : plus la réponse est rare, plus on grimpe.">
 <style>${fonts}${read('src/host.css')}</style></head><body>
 ${read('src/host.body.html')}
-${js(read('src/qrcode.js'),B,art([...PICS,'scene'],'big'),read('src/match.js'),read('src/fx.js'),read('src/totem.js'),read('src/cine.js'),read('src/host.js'))}
+${js(read('src/qrcode.js'),B,art(PICS,'big'),read('src/match.js'),read('src/fx.js'),read('src/totem.js'),read('src/cine.js'),read('src/host.js'))}
 </body></html>
 `;
   const phone=`<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Scoutillion</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071a3a">
