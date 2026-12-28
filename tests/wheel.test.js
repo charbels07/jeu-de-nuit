@@ -10,6 +10,9 @@ await say(L[0].fr);await say(L[0].fr);assert.equal((await st()).teams[0].s,10);a
 /* a wrong answer: X, next patrol; undo gives the turn back */
 await p.waitForFunction(()=>JSON.parse(localStorage.getItem('scoutillion-v2')).turn===1);await open();await p.click('#un');assert.equal((await st()).turn,0);
 await say(L[2].en);assert.equal((await st()).teams[0].s,40);await p.click('#un');assert.equal((await st()).teams[0].s,10);await say(L[2].fr);await p.waitForTimeout(700);await shot('w5board');
+/* true, but not one of the 10: X as well */
+const off=await p.evaluate(()=>{const s=JSON.parse(localStorage.getItem('scoutillion-v2')),q=BANK.map(parse).find(q=>q.id===s.qs[s.i]),l=s.rd.l.map(a=>a.fr);return q.ans.find(a=>!l.includes(a.fr))?.fr});
+if(off){await say(off);await p.waitForSelector('.cross');assert.equal((await st()).teams[0].s,40);await p.waitForFunction(()=>JSON.parse(localStorage.getItem('scoutillion-v2')).turn===1);await open();await p.click('#un');assert.equal((await st()).turn,0)}
 /* points can go to another patrol, before or after */
 await p.click('[data-to="1"]');await say(L[1].fr);assert.deepEqual((await st()).teams.map(e=>e.s),[40,20]);await p.click('[data-by="1"]');assert.deepEqual((await st()).teams.map(e=>e.s),[60,0]);
 /* the clock runs out: the next patrol takes over, and what was being typed still counts */

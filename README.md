@@ -7,7 +7,7 @@ Jeu de culture générale pour patrouilles, en français et en anglais. Plus la 
 1. Une patrouille tourne la roue et tombe sur un thème.
 2. Une question apparaît avec 10 réponses cachées, de la plus connue (10 points) à la plus rare (100 points).
 3. Les scouts répondent à voix haute, chacun à son tour. Le chef tape ce qu'il entend et appuie sur Entrée.
-4. Mauvaise réponse (grand X rouge) ou temps écoulé : la main passe à la patrouille suivante, sur le même tableau. « Annuler » corrige une faute de frappe.
+4. Réponse fausse ou absente des 10 (grand X rouge) ou temps écoulé : la main passe à la patrouille suivante, sur le même tableau. « Annuler » corrige une faute de frappe.
    En bas de l'écran, « Points pour » choisit la patrouille qui reçoit les points. Clique sur la pastille d'une réponse trouvée pour donner ses points à une autre.
 5. Quand les 10 réponses sont trouvées, la patrouille suivante tourne la roue. Si toutes les patrouilles passent deux fois de suite sans rien trouver, le jeu montre ce qui manque.
 
