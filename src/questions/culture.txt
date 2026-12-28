@@ -1,0 +1,207 @@
+# Un plat de pâtes | A pasta dish
+10: Bolognaise~Bolognese/spaghetti bolognaise/pates bolognaise; Carbonara~Carbonara; Lasagnes~Lasagna/lasagne
+25: Mac and cheese~Mac and cheese/macaroni au fromage/mac n cheese; Pesto~Pesto pasta/pates au pesto; Alfredo~Fettuccine Alfredo/fettuccine; Pâtes sauce tomate~Pasta with tomato sauce/sauce tomate/sauce rouge/napolitaine; Arrabbiata~Penne arrabbiata/arabiata; Raviolis~Ravioli
+45: Cannelloni~Cannelloni; Gnocchis~Gnocchi; Spaghettis aux boulettes~Spaghetti and meatballs/boulettes/meatballs; Quatre fromages~Four cheese pasta/4 fromages; Pâtes au thon~Tuna pasta/thon/tuna; Tortellinis~Tortellini; Salade de pâtes~Pasta salad; Vongole~Spaghetti alle vongole
+65: Cacio e pepe~Cacio e pepe; Aglio e olio~Aglio e olio; Amatriciana~Amatriciana; Puttanesca~Puttanesca; Penne à la vodka~Penne alla vodka/vodka; Primavera~Pasta primavera; Alla Norma~Pasta alla Norma/norma; Macaronis à la béchamel~Macaroni bechamel/bechamel
+85: Frutti di mare~Seafood pasta/fruits de mer; Orecchiette aux brocolis~Orecchiette with broccoli/orecchiette; Pasta e fagioli~Pasta e fagioli; Stroganoff~Stroganoff; Boscaiola~Boscaiola; Timballo~Timballo; Encre de seiche~Squid ink pasta/nero di seppia
+100: Gricia~Pasta alla gricia; Pastitsio~Pastitsio; Fideuà~Fideua; Koshari~Koshari/kochari; Spätzle~Spaetzle; Pasta con le sarde~Pasta con le sarde/sardines; Pizzoccheri~Pizzoccheri; Rechta~Rishta
+
+# Une partie de la tête | A part of the human head
+10: Nez~Nose; Yeux~Eyes/oeil/eye; Bouche~Mouth
+25: Oreilles~Ears/oreille/ear; Cheveux~Hair; Front~Forehead; Menton~Chin; Joue~Cheek/joues; Dents~Teeth/dent; Langue~Tongue
+45: Sourcils~Eyebrows/sourcil; Cils~Eyelashes/cil; Lèvres~Lips/levre; Mâchoire~Jaw; Crâne~Skull; Cerveau~Brain
+65: Paupière~Eyelid; Tempe~Temple; Narine~Nostril; Lobe~Earlobe; Barbe~Beard; Moustache~Moustache; Pupille~Pupil; Iris~Iris; Gencive~Gum/gums
+85: Tympan~Eardrum; Rétine~Retina; Cornée~Cornea; Pommette~Cheekbone; Palais~Palate; Fossette~Dimple; Sinus~Sinus; Cuir chevelu~Scalp; Molaire~Molar; Mandibule~Mandible
+100: Philtrum~Philtrum; Glabelle~Glabella; Tragus~Tragus; Luette~Uvula; Étrier~Stapes/stirrup; Cochlée~Cochlea; Vomer~Vomer; Hypophyse~Pituitary gland; Occiput~Occiput; Fontanelle~Fontanelle
+
+# Quelque chose sur quoi on se déplace debout | Something you ride standing up
+10: Skateboard~Skateboard/skate; Trottinette~Scooter/kick scooter/e-scooter; Surf~Surfboard/planche de surf
+25: Skis~Skis/ski; Snowboard~Snowboard; Rollers~Roller skates/patins a roulettes/rollerblades; Patins à glace~Ice skates; Hoverboard~Hoverboard
+45: Segway~Segway; Paddle~Paddleboard/stand up paddle/sup; Ski nautique~Water skis/water ski; Bus~Bus/autobus; Métro~Subway/metro/underground; Escalator~Escalator; Ascenseur~Elevator/lift
+65: Wakeboard~Wakeboard; Kitesurf~Kitesurf/kiteboard; Planche à voile~Windsurf/windsurfing; Téléski~Ski tow/tire-fesses; Tapis roulant~Moving walkway/travelator; Tramway~Tram; Gyroroue~Electric unicycle/monoroue; Longboard~Longboard
+85: Char romain~Chariot/char; Gondole~Gondola; Radeau~Raft; Traîneau à chiens~Dog sled/traineau; Skimboard~Skimboard; Téléphérique~Cable car/teleferique; Vélo elliptique~Elliptical bike; Échasses~Stilts
+100: E-foil~E-foil/efoil/hydrofoil; Mountainboard~Mountainboard; Flyboard~Flyboard/jetpack; Voltige à cheval~Trick riding/voltige; Tapis volant~Magic carpet; Camion poubelle~Garbage truck; Sandboard~Sandboard; Pogo stick~Pogo stick/pogo; Transpalette~Pallet truck/pallet jack
+
+# Une mer, un golfe ou une baie | A sea, gulf or bay
+10: Méditerranée~Mediterranean/mer mediterranee; Mer Rouge~Red Sea; Mer Morte~Dead Sea
+25: Mer Noire~Black Sea; Mer des Caraïbes~Caribbean Sea/caraibes/caribbean; Golfe Persique~Persian Gulf/golfe arabique/arabian gulf/golfe; Golfe du Mexique~Gulf of Mexico; Mer du Nord~North Sea
+45: Adriatique~Adriatic Sea; Mer Égée~Aegean Sea/egee; Baltique~Baltic Sea; Caspienne~Caspian Sea; Golfe d'Aden~Gulf of Aden; Baie de Jounieh~Bay of Jounieh/jounieh; Mer d'Arabie~Arabian Sea/mer d oman
+65: Mer Ionienne~Ionian Sea/ionienne; Tyrrhénienne~Tyrrhenian Sea; Mer de Chine~China Sea/south china sea; Mer du Japon~Sea of Japan; Baie d'Hudson~Hudson Bay; Golfe d'Aqaba~Gulf of Aqaba/aqaba; Mer de Marmara~Sea of Marmara/marmara; Baie d'Along~Ha Long Bay/halong; Golfe du Bengale~Bay of Bengal/bengale; Mer de Corail~Coral Sea
+85: Mer de Béring~Bering Sea; Mer de Tasman~Tasman Sea; Mer des Sargasses~Sargasso Sea; Mer de Barents~Barents Sea; Baie de San Francisco~San Francisco Bay; Golfe de Suez~Gulf of Suez; Golfe de Gascogne~Bay of Biscay; Mer d'Azov~Sea of Azov; Mer d'Aral~Aral Sea; Golfe de Finlande~Gulf of Finland
+100: Mer de Weddell~Weddell Sea; Mer de Laptev~Laptev Sea; Mer de Kara~Kara Sea; Mer de Ross~Ross Sea; Golfe de Botnie~Gulf of Bothnia; Baie de Fundy~Bay of Fundy; Golfe de Carpentarie~Gulf of Carpentaria; Mer d'Okhotsk~Sea of Okhotsk; Baie de Baffin~Baffin Bay; Mer de Timor~Timor Sea
+
+# Un animal qui mange du poisson | An animal that eats fish
+10: Requin~Shark; Chat~Cat; Ours~Bear/grizzli/ours polaire/polar bear
+25: Dauphin~Dolphin; Pingouin~Penguin/manchot; Phoque~Seal; Pélican~Pelican; Mouette~Seagull/goeland
+45: Orque~Orca/killer whale; Aigle~Eagle; Crocodile~Crocodile/alligator; Loutre~Otter; Baleine~Whale; Héron~Heron; Humain~Human/homme
+65: Martin-pêcheur~Kingfisher; Cormoran~Cormorant; Otarie~Sea lion/lion de mer; Thon~Tuna; Espadon~Swordfish; Barracuda~Barracuda; Pieuvre~Octopus/poulpe; Raton laveur~Raccoon; Méduse~Jellyfish; Piranha~Piranha
+85: Balbuzard~Osprey; Vison~Mink; Narval~Narwhal; Murène~Moray eel; Brochet~Pike; Macareux~Puffin; Anémone de mer~Sea anemone; Calmar~Squid; Fou de Bassan~Gannet; Cigogne~Stork; Serpent de mer~Sea snake
+100: Gavial~Gharial; Chat pêcheur~Fishing cat; Baudroie~Anglerfish/lotte; Bec-en-sabot~Shoebill; Tortue alligator~Alligator snapping turtle; Araignée pêcheuse~Fishing spider/dolomede; Léopard de mer~Leopard seal; Cœlacanthe~Coelacanth; Hibou pêcheur~Fish owl; Cône géographe~Cone snail
+
+# Un objet qui a une lentille optique | An object that has a lens
+10: Appareil photo~Camera; Lunettes~Glasses; Téléphone~Phone/smartphone/iphone
+25: Microscope~Microscope; Télescope~Telescope; Jumelles~Binoculars; Loupe~Magnifying glass; Caméscope~Camcorder/video camera
+45: Projecteur~Projector/videoprojecteur; Lentilles de contact~Contact lenses/lentilles; Webcam~Webcam; Lampe torche~Torch/flashlight/lampe; Ordinateur~Laptop/pc/computer; Tablette~Tablet/ipad
+65: Judas de porte~Peephole/judas; Phare~Lighthouse; Scanner~Scanner; Lunettes de soleil~Sunglasses; Drone~Drone; Lecteur CD~CD player/dvd player/lecteur dvd; Casque VR~VR headset/vr; Caméra de surveillance~Security camera/cctv
+85: Endoscope~Endoscope; Périscope~Periscope; GoPro~GoPro; Photocopieuse~Photocopier; Phare de voiture~Car headlight/headlight; Longue-vue~Spyglass; Lecteur de code-barres~Barcode scanner; Souris optique~Optical mouse/souris; Polaroid~Polaroid
+100: Monocle~Monocle; Sextant~Sextant; Théodolite~Theodolite; Ophtalmoscope~Ophthalmoscope; Loupe de bijoutier~Jeweller's loupe; Sonnette vidéo~Video doorbell/sonnette; Satellite~Satellite; Feu de circulation~Traffic light; Niveau de chantier~Surveyor's level/niveau; Lanterne magique~Magic lantern
+
+# Un vampire, un loup-garou ou un fantôme de fiction | A fictional vampire, werewolf or ghost
+10: Dracula~Dracula; Casper~Casper; Edward Cullen~Edward Cullen/edward
+25: Jacob Black~Jacob Black/jacob; Bella Swan~Bella Swan/bella; Boo~Boo/boo de mario/king boo; Nick Quasi-Sans-Tête~Nearly Headless Nick/nick
+45: Damon Salvatore~Damon Salvatore/damon; Stefan Salvatore~Stefan Salvatore/stefan; Mavis~Mavis; Professeur Lupin~Professor Lupin/lupin/remus; Mimi Geignarde~Moaning Myrtle/mimi/myrtle; Slimer~Slimer; Comte von Count~Count von Count
+65: Nosferatu~Nosferatu/orlok; Blade~Blade; Angel~Angel; Klaus Mikaelson~Klaus Mikaelson/klaus; Scott McCall~Scott McCall; Alice Cullen~Alice Cullen/alice; Baron Sanglant~Bloody Baron; Beetlejuice~Beetlejuice; Lestat~Lestat; Danny Phantom~Danny Phantom; Gengar~Gengar
+85: Fantôme de Canterville~The Canterville Ghost/canterville; Selene~Selene; Carmilla~Carmilla; Marceline~Marceline; Peeves~Peeves; Sadako~Sadako/samara; Fenrir Greyback~Fenrir Greyback/fenrir; Alucard~Alucard; Morbius~Morbius; Père d'Hamlet~Hamlet's father/hamlet
+100: Jacob Marley~Jacob Marley/marley; Banquo~Banquo; Count Duckula~Count Duckula/duckula; Bunnicula~Bunnicula; Lucy Westenra~Lucy Westenra; Varney~Varney; Petit Vampire~Little Vampire; Dame Grise~The Grey Lady/helena serdaigle; Pinky~Pinky/blinky/inky/clyde
+
+# Un endroit où on paie pour dormir | A place you pay to stay overnight
+10: Hôtel~Hotel; Airbnb~Airbnb; Auberge de jeunesse~Hostel/auberge
+25: Motel~Motel; Camping~Campsite; Resort~Resort; Maison d'hôtes~Guest house/guesthouse/bed and breakfast
+45: Chalet~Chalet; Bateau de croisière~Cruise ship/croisiere/cruise; Villa~Villa; Appartement~Apartment/studio; Refuge de montagne~Mountain hut/refuge; Ferme~Farm
+65: Bungalow~Bungalow; Yourte~Yurt; Cabane dans les arbres~Treehouse/tree house; Tente de glamping~Glamping tent/glamping/tente/tent; Train de nuit~Night train/sleeper train/train; Hôtel capsule~Capsule hotel/capsule; Camping-car~Motorhome/rv/caravane/caravan; Château~Castle; Yacht~Yacht
+85: Monastère~Monastery/couvent/convent; Igloo~Igloo; Hôpital~Hospital; Riad~Riad; Ryokan~Ryokan; Tipi~Teepee; Péniche~Houseboat; Hôtel de glace~Ice hotel; Foyer universitaire~Student dorm/dorm/foyer/internat; Lodge de safari~Safari lodge/lodge
+100: Station spatiale~Space station; Grotte~Cave; Moulin~Windmill; Hôtel sous-marin~Underwater hotel; Bulle transparente~Bubble dome/bulle; Roulotte~Gypsy wagon; Phare~Lighthouse; Ancienne prison~Former prison/prison; Avion transformé~Converted plane/avion
+
+# Un animal de la ferme | A farm animal
+10: Vache~Cow; Mouton~Sheep/brebis/belier; Poule~Chicken/hen/poulet
+25: Cheval~Horse; Cochon~Pig; Chèvre~Goat; Âne~Donkey; Canard~Duck
+45: Lapin~Rabbit; Dinde~Turkey; Coq~Rooster; Chien~Dog; Chat~Cat; Oie~Goose; Taureau~Bull; Agneau~Lamb; Veau~Calf
+65: Poney~Pony; Mule~Mule; Poussin~Chick; Pigeon~Pigeon; Abeille~Bee; Bœuf~Ox; Buffle~Buffalo; Chameau~Camel; Souris~Mouse; Chevreau~Kid goat
+85: Caille~Quail; Pintade~Guinea fowl; Paon~Peacock; Lama~Llama; Autruche~Ostrich; Alpaga~Alpaca; Faisan~Pheasant; Rat~Rat; Poulain~Foal
+100: Émeu~Emu; Ver à soie~Silkworm; Escargot~Snail; Yak~Yak; Renne~Reindeer; Bison~Bison; Zébu~Zebu; Ver de terre~Earthworm; Truite~Trout; Bardot~Hinny
+
+# Une des sept merveilles du monde (antiques ou nouvelles) | One of the seven wonders of the world (ancient or new)
+10: Pyramide de Gizeh~Pyramid of Giza/pyramides/pyramids/pyramide/kheops; Grande Muraille de Chine~Great Wall of China/muraille/great wall; Taj Mahal~Taj Mahal
+25: Pétra~Petra; Colisée~Colosseum; Machu Picchu~Machu Picchu
+45: Christ Rédempteur~Christ the Redeemer/christ de rio; Chichén Itzá~Chichen Itza; Jardins suspendus de Babylone~Hanging Gardens of Babylon/babylone/babylon/jardins suspendus
+65: Phare d'Alexandrie~Lighthouse of Alexandria/alexandrie/alexandria; Colosse de Rhodes~Colossus of Rhodes/rhodes
+85: Statue de Zeus~Statue of Zeus/zeus; Temple d'Artémis~Temple of Artemis/artemis
+100: Mausolée d'Halicarnasse~Mausoleum at Halicarnassus/halicarnasse/mausolee/mausoleum
+
+# Un mammifère plus petit qu'un chat | A mammal smaller than a house cat
+10: Souris~Mouse; Rat~Rat; Hamster~Hamster
+25: Écureuil~Squirrel; Lapin~Rabbit/bunny; Hérisson~Hedgehog; Chauve-souris~Bat
+45: Cochon d'Inde~Guinea pig/cobaye; Taupe~Mole; Chinchilla~Chinchilla; Tamia~Chipmunk; Furet~Ferret; Belette~Weasel
+65: Gerbille~Gerbil; Musaraigne~Shrew; Hermine~Stoat/ermine; Phalanger volant~Sugar glider; Campagnol~Vole; Suricate~Meerkat; Chihuahua~Chihuahua; Loir~Dormouse
+85: Ouistiti~Marmoset; Lemming~Lemming; Gerboise~Jerboa; Écureuil volant~Flying squirrel; Vison~Mink; Chien de prairie~Prairie dog; Pika~Pika; Tarsier~Tarsier; Ornithorynque~Platypus; Tamarin~Tamarin
+100: Rat-taupe nu~Naked mole-rat/rat taupe; Quokka~Quokka; Degu~Degu; Galago~Bush baby/galago; Microcèbe~Mouse lemur; Desman~Desman; Numbat~Numbat; Tenrec~Tenrec; Quoll~Quoll/chat marsupial; Bilby~Bilby; Kinkajou~Kinkajou; Tupaïa~Treeshrew/tree shrew/toupaye; Fennec~Fennec; Opossum nain~Pygmy possum/possum; Rat-kangourou~Kangaroo rat; Solénodon~Solenodon
+
+# Un animal qui boit du sang | An animal that feeds on blood
+10: Moustique~Mosquito; Chauve-souris~Vampire bat/bat/chauve souris vampire; Tique~Tick
+25: Sangsue~Leech; Puce~Flea; Punaise de lit~Bed bug
+45: Pou~Louse/lice/poux; Taon~Horsefly/deer fly; Mouche~Fly; Lamproie~Lamprey
+65: Mouche tsé-tsé~Tsetse fly/tse tse; Phlébotome~Sandfly/sand fly; Moucheron piqueur~Biting midge/midge/moucheron; Mouche noire~Black fly/simulie
+85: Réduve~Kissing bug/assassin bug; Candiru~Candiru; Acarien rouge~Red mite/mite/acarien; Mouche des étables~Stable fly; Ankylostome~Hookworm/ver; Mélophage~Louse fly/ked
+100: Pinson vampire~Vampire finch/vampire ground finch; Papillon vampire~Vampire moth/calyptra; Pique-bœuf~Oxpecker; Escargot vampire~Vampire snail; Gnathie~Gnathiid; Pou de baleine~Sea louse/pou de mer; Schistosome~Schistosome/bilharzia; Moqueur des Galápagos~Hood mockingbird
+
+# Un pays où des ours vivent en liberté | A country where bears live in the wild
+10: Canada~Canada; États-Unis~United States/usa/etats unis/america; Russie~Russia
+25: Chine~China; Norvège~Norway; Roumanie~Romania; Japon~Japan; Finlande~Finland; Suède~Sweden
+45: Italie~Italy; Espagne~Spain; Inde~India; Grèce~Greece; France~France; Turquie~Turkey; Pologne~Poland; Groenland~Greenland
+65: Croatie~Croatia; Slovénie~Slovenia; Bulgarie~Bulgaria; Slovaquie~Slovakia; Mexique~Mexico; Pérou~Peru; Ukraine~Ukraine; Iran~Iran; Vietnam~Vietnam; Serbie~Serbia; Corée du Sud~South Korea/coree/korea; Thaïlande~Thailand; Mongolie~Mongolia
+85: Géorgie~Georgia; Arménie~Armenia; Colombie~Colombia; Équateur~Ecuador; Bolivie~Bolivia; Venezuela~Venezuela; Népal~Nepal; Pakistan~Pakistan; Indonésie~Indonesia; Malaisie~Malaysia; Albanie~Albania; Estonie~Estonia; Cambodge~Cambodia; Bosnie~Bosnia; Monténégro~Montenegro; Autriche~Austria; Kazakhstan~Kazakhstan
+100: Bhoutan~Bhutan; Laos~Laos; Myanmar~Myanmar/birmanie/burma; Sri Lanka~Sri Lanka; Azerbaïdjan~Azerbaijan; Tadjikistan~Tajikistan; Kirghizistan~Kyrgyzstan; Macédoine du Nord~North Macedonia/macedonia; Kosovo~Kosovo; Bangladesh~Bangladesh; Brunei~Brunei; Lettonie~Latvia; Biélorussie~Belarus; Taïwan~Taiwan; Corée du Nord~North Korea; Afghanistan~Afghanistan; Ouzbékistan~Uzbekistan; Irak~Iraq
+
+# Un pays d'Afrique de l'Est | A country in East Africa
+10: Kenya~Kenya; Éthiopie~Ethiopia; Madagascar~Madagascar
+25: Tanzanie~Tanzania; Somalie~Somalia; Soudan~Sudan
+45: Ouganda~Uganda; Rwanda~Rwanda; Mozambique~Mozambique
+65: Zambie~Zambia; Zimbabwe~Zimbabwe; Soudan du Sud~South Sudan; Djibouti~Djibouti
+85: Burundi~Burundi; Érythrée~Eritrea; Maurice~Mauritius/ile maurice; Seychelles~Seychelles
+100: Malawi~Malawi; Comores~Comoros
+
+# Un pays qui a du noir ou de l'orange sur son drapeau | A country with black or orange on its flag
+10: Allemagne~Germany; Belgique~Belgium; Irlande~Ireland; Inde~India
+25: Palestine~Palestine; Syrie~Syria; Égypte~Egypt; Jordanie~Jordan; Irak~Iraq; Émirats arabes unis~United Arab Emirates/uae/emirats; Côte d'Ivoire~Ivory Coast
+45: Afrique du Sud~South Africa; Koweït~Kuwait; Jamaïque~Jamaica; Yémen~Yemen; Soudan~Sudan; Kenya~Kenya; Ghana~Ghana; Afghanistan~Afghanistan; Corée du Sud~South Korea; Arménie~Armenia
+65: Libye~Libya; Angola~Angola; Ouganda~Uganda; Tanzanie~Tanzania; Niger~Niger; Sri Lanka~Sri Lanka; Bhoutan~Bhutan; Zimbabwe~Zimbabwe; Estonie~Estonia; Chypre~Cyprus
+85: Mozambique~Mozambique; Botswana~Botswana; Bahamas~Bahamas; Barbade~Barbados; Trinité-et-Tobago~Trinidad and Tobago/trinidad; Zambie~Zambia; Papouasie-Nouvelle-Guinée~Papua New Guinea; Malawi~Malawi; Soudan du Sud~South Sudan; Albanie~Albania; Guinée-Bissau~Guinea-Bissau
+100: Brunei~Brunei; Sainte-Lucie~Saint Lucia; Vanuatu~Vanuatu; Saint-Christophe-et-Niévès~Saint Kitts and Nevis/saint kitts; Antigua-et-Barbuda~Antigua and Barbuda/antigua; Timor oriental~East Timor/timor leste/timor; Dominique~Dominica; São Tomé-et-Principe~Sao Tome and Principe/sao tome; Eswatini~Eswatini/swaziland; Lesotho~Lesotho; Marshall~Marshall Islands/iles marshall
+
+# Un désert ou une chaîne de montagnes | A desert or mountain range
+10: Sahara~Sahara; Himalaya~Himalayas; Alpes~Alps
+25: Andes~Andes; Rocheuses~Rocky Mountains/rockies/montagnes rocheuses; Pyrénées~Pyrenees; Gobi~Gobi; Mont-Liban~Mount Lebanon/chaine du mont liban
+45: Anti-Liban~Anti-Lebanon; Oural~Ural Mountains/urals; Kalahari~Kalahari; Atacama~Atacama; Appalaches~Appalachians/appalachian mountains; Mojave~Mojave; Néguev~Negev; Sinaï~Sinai; Atlas~Atlas Mountains
+65: Carpates~Carpathians; Namib~Namib; Caucase~Caucasus; Désert d'Arabie~Arabian Desert/rub al khali; Jura~Jura; Apennins~Apennines; Dolomites~Dolomites; Taurus~Taurus Mountains; Zagros~Zagros; Wadi Rum~Wadi Rum; Antarctique~Antarctica/antarctic; Vosges~Vosges
+85: Karakoram~Karakoram; Sierra Nevada~Sierra Nevada; Désert de Syrie~Syrian Desert; Hindou Kouch~Hindu Kush; Sonora~Sonoran Desert; Massif central~Massif Central; Balkans~Balkan Mountains; Désert de Thar~Thar Desert; Taklamakan~Taklamakan; Patagonie~Patagonian Desert; Altaï~Altai; Cascades~Cascade Range; Désert de Libye~Libyan Desert; Rif~Rif
+100: Drakensberg~Drakensberg; Karakoum~Karakum; Tian Shan~Tian Shan; Pamir~Pamirs; Great Sandy~Great Sandy Desert; Danakil~Danakil; Simpson~Simpson Desert; Tibesti~Tibesti; Hoggar~Hoggar/ahaggar; Kyzylkoum~Kyzylkum; Chihuahua~Chihuahuan Desert; Tatras~Tatra; Cordillère australienne~Great Dividing Range; Elbourz~Alborz; Karoo~Karoo; Sierra Madre~Sierra Madre; Pinde~Pindus; Ghats occidentaux~Western Ghats/ghats
+
+# Une langue parlée en Asie du Sud ou du Sud-Est | A language of South or Southeast Asia
+10: Hindi~Hindi; Vietnamien~Vietnamese; Thaï~Thai
+25: Ourdou~Urdu; Indonésien~Indonesian/bahasa; Bengali~Bengali/bangla; Anglais~English
+45: Tagalog~Tagalog/filipino; Malais~Malay; Tamoul~Tamil; Pendjabi~Punjabi; Népalais~Nepali
+65: Khmer~Khmer/cambodgien/cambodian; Birman~Burmese; Lao~Lao/laotien; Télougou~Telugu; Marathi~Marathi; Gujarati~Gujarati; Cinghalais~Sinhala/sinhalese; Sanskrit~Sanskrit
+85: Malayalam~Malayalam; Kannada~Kannada; Javanais~Javanese; Pachto~Pashto; Cebuano~Cebuano; Cachemiri~Kashmiri; Dzongkha~Dzongkha; Sindhi~Sindhi; Maldivien~Dhivehi/divehi
+100: Odia~Odia/oriya; Assamais~Assamese; Soundanais~Sundanese; Balinais~Balinese; Hmong~Hmong; Tétoum~Tetum; Karen~Karen; Shan~Shan; Santali~Santali; Konkani~Konkani; Ilocano~Ilocano; Madurais~Madurese; Baloutche~Balochi; Bhojpuri~Bhojpuri; Manipuri~Meitei/manipuri; Minangkabau~Minangkabau
+
+# Une monnaie, actuelle ou ancienne | A currency, past or present
+10: Dollar~Dollar/dollar americain; Euro~Euro; Livre libanaise~Lebanese pound/lira/livre
+25: Livre sterling~British pound/pound sterling/pound; Yen~Yen; Franc suisse~Swiss franc; Bitcoin~Bitcoin; Franc~French franc
+45: Dinar~Dinar; Riyal~Riyal/riyal saoudien; Dirham~Dirham; Yuan~Yuan/renminbi; Rouble~Ruble; Roupie~Rupee; Peso~Peso; Won~Won; Livre turque~Turkish lira
+65: Réal~Brazilian real/real; Couronne~Krone/krona/crown; Shekel~Shekel; Mark~Mark/deutsche mark; Drachme~Drachma; Baht~Baht; Rand~Rand; Peseta~Peseta; Forint~Forint; Zloty~Zloty; Rial iranien~Rial; Lire italienne~Italian lira/lire
+85: Dong~Dong; Ringgit~Ringgit; Naira~Naira; Shilling~Shilling; Sesterce~Sesterce; Denier~Denarius; Ducat~Ducat; Escudo~Escudo; Florin~Guilder/florin; Leu~Leu; Lev~Lev; Birr~Birr; Afghani~Afghani; Ethereum~Ethereum; Hryvnia~Hryvnia; Sol~Sol
+100: Quetzal~Quetzal; Lempira~Lempira; Ngultrum~Ngultrum; Kwacha~Kwacha; Dram~Dram; Lari~Lari; Tugrik~Tugrik; Cedi~Cedi; Talent~Talent; Doublon~Doubloon; Vatu~Vatu; Dalasi~Dalasi; Ariary~Ariary; Kina~Kina; Tenge~Tenge; Gourde~Gourde; Colon~Colon; Bolivar~Bolivar; Kwanza~Kwanza; Statère~Stater; Cauri~Cowrie; Écu~Ecu; Louis d'or~Louis d'or
+
+# Quelqu'un qui a vécu avant Jésus-Christ | Someone who lived before Jesus Christ
+10: Moïse~Moses; Cléopâtre~Cleopatra; Jules César~Julius Caesar/cesar/caesar
+25: Alexandre le Grand~Alexander the Great/alexander/alexandre; Abraham~Abraham; Toutânkhamon~Tutankhamun/king tut; Aristote~Aristotle; Socrate~Socrates; Platon~Plato; David~King David
+45: Pythagore~Pythagoras; Ramsès~Ramses/ramesses; Salomon~Solomon; Noé~Noah; Bouddha~Buddha; Archimède~Archimedes; Adam et Ève~Adam/eve; Homère~Homer; Hannibal~Hannibal; Confucius~Confucius
+65: Néfertiti~Nefertiti; Hammourabi~Hammurabi; Nabuchodonosor~Nebuchadnezzar; Jézabel~Jezebel; Isaïe~Isaiah; Élie~Elijah; Spartacus~Spartacus; Euclide~Euclid; Hippocrate~Hippocrates; Brutus~Brutus; Cicéron~Cicero; Cyrus le Grand~Cyrus the Great/cyrus; Isaac~Isaac; Jacob~Jacob; Marc Antoine~Mark Antony/marc antoine; Léonidas~Leonidas; Khéops~Khufu/kheops/cheops
+85: Hatchepsout~Hatshepsut; Vercingétorix~Vercingetorix; Didon~Dido/elissa; Hiram~Hiram; Périclès~Pericles; Darius~Darius; Xerxès~Xerxes; Sophocle~Sophocles; Hérodote~Herodotus; Ésope~Aesop; Thalès~Thales; Akhenaton~Akhenaten; Sappho~Sappho; Virgile~Virgil; Pompée~Pompey; Esther~Esther; Imhotep~Imhotep; Qin Shi Huang~Qin Shi Huang; Diogène~Diogenes
+100: Ötzi~Otzi/oetzi; Sargon~Sargon; Ahiram~Ahiram; Gilgamesh~Gilgamesh; Sun Tzu~Sun Tzu; Philippe de Macédoine~Philip II of Macedon; Ashoka~Ashoka; Enheduanna~Enheduanna; Sanchoniathon~Sanchuniathon; Zénon~Zeno; Milon de Crotone~Milo of Croton/milon; Démocrite~Democritus; Assourbanipal~Ashurbanipal; Eratosthène~Eratosthenes; Mithridate~Mithridates; Scipion~Scipio; Lao Tseu~Laozi/lao tzu; Lucy~Lucy; Crésus~Croesus; Narmer~Narmer; Zarathoustra~Zoroaster; Solon~Solon
+
+# Une partie du corps qu'on n'a qu'en un seul exemplaire | A body part you have only one of
+10: Nez~Nose; Cœur~Heart; Bouche~Mouth; Tête~Head
+25: Langue~Tongue; Cerveau~Brain; Estomac~Stomach/ventre; Cou~Neck; Nombril~Belly button/navel; Front~Forehead
+45: Foie~Liver; Menton~Chin; Dos~Back; Colonne vertébrale~Spine/backbone; Crâne~Skull; Gorge~Throat; Peau~Skin; Mâchoire~Jaw
+65: Pancréas~Pancreas; Vessie~Bladder; Rate~Spleen; Vésicule biliaire~Gallbladder; Appendice~Appendix; Intestin~Intestine/colon/bowel; Œsophage~Esophagus; Sternum~Sternum/breastbone; Poitrine~Chest; Derrière~Butt/fesses
+85: Diaphragme~Diaphragm; Trachée~Trachea/windpipe; Thyroïde~Thyroid; Aorte~Aorta; Luette~Uvula; Larynx~Larynx; Moelle épinière~Spinal cord; Pomme d'Adam~Adam's apple; Bassin~Pelvis; Coccyx~Tailbone/coccyx; Palais~Palate
+100: Os hyoïde~Hyoid bone/hyoide; Philtrum~Philtrum; Hypophyse~Pituitary gland; Épiglotte~Epiglottis; Thymus~Thymus; Cervelet~Cerebellum; Glabelle~Glabella; Hypothalamus~Hypothalamus; Sacrum~Sacrum; Duodénum~Duodenum; Glande pinéale~Pineal gland; Atlas~Atlas; Vomer~Vomer; Columelle~Columella; Corps calleux~Corpus callosum; Mandibule~Mandible
+
+# Un personnage de fiction qui porte un masque ou un casque | A fictional character who wears a mask or helmet
+10: Spider-Man~Spiderman; Batman~Batman; Dark Vador~Darth Vader/vader
+25: Iron Man~Iron Man; Zorro~Zorro; Deadpool~Deadpool; Black Panther~Black Panther; Captain America~Captain America
+45: Le Fantôme de l'Opéra~Phantom of the Opera; Catwoman~Catwoman; Robin~Robin; Bane~Bane; Kakashi~Kakashi/naruto; Ghostface~Ghostface/scream; Les Tortues Ninja~Ninja Turtles/tortues ninja/tmnt; Ant-Man~Ant-Man; Stormtrooper~Stormtrooper; The Mask~The Mask
+65: Jason Voorhees~Jason/jason voorhees; Flash~The Flash; V~V for Vendetta/v pour vendetta; Kylo Ren~Kylo Ren; The Mandalorian~Mandalorian/din djarin; Boba Fett~Boba Fett; Ladybug~Ladybug/miraculous; Chat Noir~Cat Noir; Les Indestructibles~The Incredibles/mr incredible; Star-Lord~Star-Lord; Daredevil~Daredevil; Power Rangers~Power Rangers; Le Joueur de Squid Game~Squid Game guard/squid game; Michael Myers~Michael Myers; Masque de fer~Man in the Iron Mask
+85: Thor~Thor; Magneto~Magneto; Docteur Fatalis~Doctor Doom; Westley~Westley/dread pirate roberts; Tuxedo Mask~Tuxedo Mask/homme masque; Hannibal Lecter~Hannibal Lecter; Wolverine~Wolverine; Green Lantern~Green Lantern; Nightwing~Nightwing; Tobi~Tobi/obito; Master Chief~Master Chief; Le Limier~The Hound/sandor clegane/limier; Buzz l'Éclair~Buzz Lightyear; Nacho Libre~Nacho Libre; Sub-Zero~Sub-Zero/scorpion; Daft Punk~Daft Punk; Maskass~Shy Guy
+100: Majora~Majora's Mask/skull kid; Rorschach~Rorschach; Sans-Visage~No-Face; Lone Ranger~Lone Ranger; Fantômas~Fantomas; Princesse Mononoké~Princess Mononoke/mononoke; Inosuke~Inosuke; Red Hood~Red Hood; Corvo~Corvo; Mysterio~Mysterio; Zero~Zero; Cubone~Cubone/osselait; Leatherface~Leatherface; Fantomette~Fantomette; Meta Knight~Meta Knight; Mouron Rouge~Scarlet Pimpernel; Capitaine Phasma~Captain Phasma/phasma; Amon~Amon; Hiccup~Hiccup/harold; Le Fantôme~The Phantom
+
+# Un personnage non humain de Star Wars, de Marvel ou du Seigneur des anneaux | A non-human character from Star Wars, Marvel or The Lord of the Rings
+10: Yoda~Yoda; Chewbacca~Chewbacca/chewie; Groot~Groot; Thor~Thor
+25: R2-D2~R2-D2/r2d2; Gollum~Gollum/smeagol; Rocket Raccoon~Rocket/rocket raccoon; Thanos~Thanos; C-3PO~C-3PO/c3po; Legolas~Legolas; Loki~Loki
+45: Frodon~Frodo; Gimli~Gimli; Sauron~Sauron; Grogu~Grogu/baby yoda; Vision~Vision; Ultron~Ultron; Gamora~Gamora; Venom~Venom; Jabba~Jabba the Hutt/jabba; BB-8~BB-8/bb8; Gandalf~Gandalf; Jar Jar Binks~Jar Jar Binks/jar jar; Drax~Drax
+65: Samsagace~Samwise/sam/samsagace gamegie; Arwen~Arwen; Galadriel~Galadriel; Elrond~Elrond; Dark Maul~Darth Maul/maul; Ahsoka~Ahsoka; Nebula~Nebula; Mantis~Mantis; Pippin~Pippin; Merry~Merry; Bilbon~Bilbo; Balrog~Balrog; Un Ewok~Ewok/wicket; Saroumane~Saruman; Hela~Hela; Smaug~Smaug; Jarvis~Jarvis
+85: Sylvebarbe~Treebeard; Arachne~Shelob; Amiral Ackbar~Admiral Ackbar/ackbar; Greedo~Greedo; Korg~Korg; Ronan~Ronan; K-2SO~K-2SO/k2so; Valkyrie~Valkyrie; Général Grievous~Grievous; Heimdall~Heimdall; Odin~Odin; Grand Nazgûl~Witch-king/nazgul; Galactus~Galactus; Nien Nunb~Nien Nunb; Yondu~Yondu; Howard le canard~Howard the Duck/howard; Morgoth~Morgoth
+100: Gripoil~Shadowfax; Tom Bombadil~Tom Bombadil/bombadil; Ungoliant~Ungoliant; Max Rebo~Max Rebo; Salacious Crumb~Salacious Crumb; Cosmo~Cosmo; Ego~Ego; Fëanor~Feanor; Uglúk~Ugluk; Gothmog~Gothmog; Plo Koon~Plo Koon; Kit Fisto~Kit Fisto; Miek~Miek; Lockjaw~Lockjaw; Watto~Watto; Bossk~Bossk; Goose le chat~Goose/flerken; IG-88~IG-88/ig 11; Rancor~Rancor; Haldir~Haldir; Beta Ray Bill~Beta Ray Bill; Morris~Morris; Babu Frik~Babu Frik
+
+# Une marque de voitures de sport | A brand that makes sports cars
+10: Ferrari~Ferrari; Lamborghini~Lamborghini/lambo; Porsche~Porsche
+25: Bugatti~Bugatti; BMW~BMW; Ford~Ford/mustang; McLaren~McLaren; Mercedes~Mercedes/amg; Audi~Audi
+45: Maserati~Maserati; Chevrolet~Chevrolet/corvette/camaro; Aston Martin~Aston Martin; Nissan~Nissan/gtr; Dodge~Dodge; Toyota~Toyota/supra; Jaguar~Jaguar; Tesla~Tesla
+65: Lotus~Lotus; Pagani~Pagani; Koenigsegg~Koenigsegg; Alfa Romeo~Alfa Romeo/alfa; Mazda~Mazda; Honda~Honda; Subaru~Subaru; Lexus~Lexus; Alpine~Alpine; Bentley~Bentley; Mitsubishi~Mitsubishi; Hyundai~Hyundai; Volkswagen~Volkswagen/golf gti; W Motors~W Motors/lykan
+85: Rimac~Rimac; Lancia~Lancia; Hennessey~Hennessey; Cadillac~Cadillac; Acura~Acura; Abarth~Abarth; Shelby~Shelby; Pontiac~Pontiac; Genesis~Genesis; Mini~Mini/john cooper; Renault~Renault; Peugeot~Peugeot; Morgan~Morgan; Cupra~Cupra; Polestar~Polestar; Infiniti~Infiniti; Kia~Kia
+100: DeLorean~DeLorean; Caterham~Caterham; TVR~TVR; Pininfarina~Pininfarina; Saleen~Saleen; Noble~Noble; Ariel~Ariel/ariel atom; KTM~KTM; Donkervoort~Donkervoort; Gumpert~Gumpert/apollo; Spyker~Spyker; De Tomaso~De Tomaso; Zenvo~Zenvo; Lister~Lister; Ruf~RUF; SSC~SSC; Wiesmann~Wiesmann; Venturi~Venturi; Matra~Matra; Triumph~Triumph; Datsun~Datsun; Ligier~Ligier
+
+# Une fonction d'Instagram | An Instagram feature
+10: Story~Stories/story; Like~Like/likes/j aime; Reels~Reels; Messages~DM/direct messages/message/messagerie
+25: Commentaires~Comments/comment; Filtres~Filters; Live~Live; Abonnements~Follow/followers/abonnes; Publication~Post/posts/photo
+45: Note~Notes; Explorer~Explore/search/recherche; Hashtag~Hashtags; Partager~Share/partage; Épingles à la une~Highlights; Bio~Bio; Enregistrer~Save/saved/enregistrement; Bloquer~Block; Appel vidéo~Video call/appel; Amis proches~Close friends
+65: Compte privé~Private account/prive; Identifier~Tag/tagging/mention; Repartager~Repost; Sondage~Poll/polls; Archiver~Archive; Carrousel~Carousel; Localisation~Location; Musique~Music; Photo de profil~Profile picture/profil; Autocollants~Stickers/gifs; Boîte à questions~Question box/question; Épingler~Pin/pinned post; Restreindre~Restrict
+85: Mettre en sourdine~Mute; Boutique~Shop/shopping; Compte à rebours~Countdown; Mode éphémère~Vanish mode; Statistiques~Insights/analytics; Badge vérifié~Verified badge/blue tick/verification; Collaboration~Collab post/collab; Légende~Caption; Quiz~Quiz; Signaler~Report; Groupe~Group chat; Publicités~Ads/sponsored; Statut en ligne~Activity status/online; Message vocal~Voice message; Double tap~Double tap
+100: Texte alternatif~Alt text; Boomerang~Boomerang; Layout~Layout; Add Yours~Add Yours/a ton tour; Canal de diffusion~Broadcast channel; Carte~Instagram Map/map/friend map; Threads~Threads; Brouillons~Drafts; QR code~QR code/nametag; Remix~Remix; Dons~Donation/fundraiser; Mots masqués~Hidden words; Mode silencieux~Quiet mode; Superzoom~Superzoom; Curseur emoji~Emoji slider; Programmer~Schedule post; Masquer les likes~Hide likes; Dual~Dual camera; Frames~Frames sticker
+
+# Une cérémonie ou une étape importante de la vie | A ceremony or milestone in life
+10: Mariage~Wedding/marriage; Anniversaire~Birthday; Diplôme~Graduation/remise des diplomes; Baptême~Baptism/christening
+25: Première communion~First communion/communion; Funérailles~Funeral/enterrement; Fiançailles~Engagement; Naissance~Birth/baby/bebe; Bal de promo~Prom
+45: Confirmation~Confirmation; Bar-mitsvah~Bar mitzvah/bat mitzvah; Premier jour d'école~First day of school/ecole; Retraite~Retirement; Premier emploi~First job/travail/job; Permis de conduire~Driver's license/permis/driving; Baby shower~Baby shower; Majorité~Turning 18/18 ans
+65: Promesse scoute~Scout promise/promesse; Ordination~Ordination/pretre; Noces d'or~Golden anniversary/50 ans de mariage; Quinceañera~Quinceañera/quince; Gender reveal~Gender reveal; Sweet sixteen~Sweet sixteen/sweet 16; Pèlerinage~Pilgrimage/hajj; Premiers pas~First steps; Première dent~First tooth/snayniye/dent; Pendaison de crémaillère~Housewarming/maison; Enterrement de vie de garçon~Bachelor party/bachelorette
+85: Bac~Baccalaureate/bac/brevet; Divorce~Divorce; Service militaire~Military service; Totémisation~Totem ceremony/totem; Rentrée à l'université~Starting college/universite/college; Vœux religieux~Religious vows/voeux/vows; Circoncision~Circumcision; Renouvellement des vœux~Vow renewal; Couronnement~Coronation; Devenir grand-parent~Becoming a grandparent; Montée en troupe~Crossing over/montee; Henné~Henna night/zaffe; Commémoration~Memorial/arbaïn/quarantieme; Naturalisation~Citizenship ceremony
+100: Seijin no Hi~Coming of Age Day/seijin; Relevailles~Churching; Adoubement~Knighting/chevalier; Upanayana~Upanayana; Saut de vaches~Bull jumping/cow jumping; Debutante ball~Debutante ball/bal des debutantes; Soutenance de thèse~PhD defense/these; Onction des malades~Anointing of the sick/extreme onction; Rumspringa~Rumspringa; Walkabout~Walkabout; Noces de diamant~Diamond anniversary; Doljanchi~Doljanchi; Aqiqa~Aqiqah; Nagol~Land diving; Shinbyu~Shinbyu; Feu de promesse~Vigil/veillee d armes
+
+# Une appli ou un logiciel d'appel vidéo | An app or service for video calls
+10: Zoom~Zoom; WhatsApp~WhatsApp; FaceTime~FaceTime
+25: Instagram~Instagram; Messenger~Messenger/facebook messenger/facebook; Snapchat~Snapchat; Teams~Microsoft Teams/teams; Skype~Skype
+45: Google Meet~Google Meet/meet; Discord~Discord; Telegram~Telegram; Google Duo~Google Duo/duo; Viber~Viber
+65: Signal~Signal; Webex~Webex/cisco webex; Slack~Slack; Omegle~Omegle; TikTok~TikTok; Botim~Botim; imo~imo; Houseparty~Houseparty
+85: WeChat~WeChat; Line~Line; Hangouts~Google Hangouts/hangouts; KakaoTalk~KakaoTalk/kakao; GoToMeeting~GoToMeeting; Azar~Azar; Marco Polo~Marco Polo; Chatroulette~Chatroulette; ToTok~ToTok
+100: Jitsi~Jitsi; BigBlueButton~BigBlueButton; Whereby~Whereby; Zalo~Zalo; Tango~Tango; ooVoo~ooVoo; Gather~Gather; ICQ~ICQ; Element~Element/matrix; Google Allo~Allo; Doctolib~Doctolib; BlueJeans~BlueJeans; Yahoo Messenger~Yahoo Messenger; MSN~MSN Messenger/msn; Wire~Wire; Threema~Threema; TeamSpeak~TeamSpeak; Lifesize~Lifesize

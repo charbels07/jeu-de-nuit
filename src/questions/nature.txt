@@ -1,0 +1,55 @@
+# Un animal sauvage qu'on trouve au Liban (ou dans sa mer) | A wild animal found in Lebanon (or its sea)
+10: Renard~Fox; Serpent~Snake/vipere/viper; Oiseau~Bird/pigeon/moineau
+25: Loup~Wolf; Hyène~Hyena/dabe3; Sanglier~Wild boar/boar/cochon sauvage; Lapin ou lièvre~Rabbit or hare/lapin/lievre/rabbit/hare; Hérisson~Hedgehog
+45: Écureuil~Squirrel; Aigle~Eagle; Chauve-souris~Bat; Tortue~Turtle/tortoise; Lézard~Lizard; Scorpion~Scorpion; Grenouille~Frog; Poisson~Fish
+65: Porc-épic~Porcupine; Chacal~Jackal; Chouette~Owl/hibou; Blaireau~Badger; Dauphin~Dolphin; Pieuvre~Octopus/poulpe; Taupe~Mole; Méduse~Jellyfish
+85: Caméléon~Chameleon; Salamandre~Salamander; Chat sauvage~Wildcat; Fouine~Marten/martre; Pélican~Pelican; Cigogne~Stork; Tortue marine~Sea turtle/caretta; Crabe~Crab; Perdrix~Partridge/hajal
+100: Phoque moine~Monk seal/phoque/seal; Daman des rochers~Rock hyrax/daman/hyrax/tabsoun; Mangouste~Mongoose; Loutre~Otter; Belette~Weasel; Vautour~Vulture; Ibis chauve~Bald ibis; Flamant rose~Flamingo
+
+# Un arbre qui pousse au Liban | A tree that grows in Lebanon
+10: Cèdre~Cedar; Olivier~Olive tree/olive/zaytoun; Pin~Pine/snoubar
+25: Oranger~Orange tree/orange; Citronnier~Lemon tree/lemon/citron; Pommier~Apple tree/apple/pomme; Chêne~Oak/sindyan; Figuier~Fig tree/fig/figue/tine
+45: Sapin~Fir; Cyprès~Cypress; Amandier~Almond tree/almond/loz; Noyer~Walnut tree/walnut/jouz; Cerisier~Cherry tree/cherry/karaz; Grenadier~Pomegranate/remmen; Bananier~Banana tree/banana; Palmier~Palm
+65: Caroubier~Carob/kharroub; Eucalyptus~Eucalyptus; Mûrier~Mulberry/toot; Laurier~Bay laurel/laurel/ghar; Peuplier~Poplar; Abricotier~Apricot/mechmoch; Pêcher~Peach/derra2; Avocatier~Avocado/avocat; Néflier~Loquat/akidinya
+85: Genévrier~Juniper/lezzeb; Platane~Plane tree/delb; Érable~Maple; Saule~Willow/safsaf; Prunier~Plum/janerik; Poirier~Pear/njas; Jacaranda~Jacaranda; Pistachier~Pistachio
+100: Arbre de Judée~Judas tree; Arbousier~Strawberry tree/arbutus/2otlob; Aubépine~Hawthorn/zaarour; Sumac~Sumac/semmek; Micocoulier~Hackberry/mays; Styrax~Styrax/storax; Frêne~Ash; Térébinthe~Terebinth/botm; Charme~Hornbeam/hop hornbeam
+
+# Un plat facile à préparer au camp | A dish that's easy to cook at camp
+10: Pâtes~Pasta/spaghetti; Burger~Burger/hamburger; Barbecue~Barbecue/bbq/mechoui/grillades
+25: Noodles~Noodles/indomie; Riz~Rice; Œufs~Eggs/omelette; Hot-dog~Hot dog/saucisse/sausage; Mankouché~Manakish/manouche; Sandwich~Sandwich/zwan
+45: Soupe~Soup; Frites~Fries/chips; Pommes de terre en papillote~Foil potatoes/pommes de terre/potatoes/patates; Marshmallows~Marshmallows/chamallow/smores; Hommos~Hummus; Pizza~Pizza; Salade~Salad
+65: Mjaddara~Mujaddara; Lentilles~Lentils/adas; Foul~Fava beans/ful; Thon~Tuna; Labné~Labneh/labne; Poulet grillé~Grilled chicken/poulet/chicken/taouk; Crêpes~Pancakes/crepe; Riz w lahmé~Rice with meat/riz lahme; Croque-monsieur~Toastie/grilled cheese
+85: Pain trappeur~Damper/bannock/pain de trappeur; Kafta~Kafta/kefta; Maïs grillé~Grilled corn/mais/corn; Chakchouka~Shakshuka; Banane au chocolat~Chocolate banana/banane; Halloumi grillé~Grilled halloumi/halloumi; Quesadilla~Quesadilla; Bolognaise~Bolognese
+100: Œuf dans une orange~Egg in an orange; Borghol w banadoura~Bulgur with tomato/bourghol/burghul; Porridge~Porridge/oatmeal; Ragoût~Stew; Pomme au four sur la braise~Baked apple/pomme; Fondue~Fondue; Risotto~Risotto; Chili~Chili; Curry~Curry
+
+# Quelque chose qui tient chaud en hiver | Something that keeps you warm in winter
+10: Couverture~Blanket; Manteau~Coat/veste/jacket; Feu~Fire/cheminee/fireplace; Chocolat chaud~Hot chocolate
+25: Chauffage~Heater/sobia/radiateur; Gants~Gloves; Bonnet~Beanie/hat; Écharpe~Scarf/foulard; Chaussettes~Socks; Thé~Tea; Soupe~Soup
+45: Pull~Sweater/hoodie/jumper; Sac de couchage~Sleeping bag; Café~Coffee; Câlin~Hug; Bottes~Boots; Soleil~Sun; Lit~Bed
+65: Bouillotte~Hot water bottle; Courir~Running/sport/exercise/bouger; Laine~Wool; Douche chaude~Hot shower/bain/bath; Climatisation~Air conditioning/ac; Danser~Dancing/dance; Cagoule~Balaclava
+85: Collants~Thermal underwear/thermal/leggings/damart; Chat ou chien~A cat or dog/chat/chien/cat/dog; Couverture électrique~Electric blanket; Polaire~Fleece; Marrons chauds~Hot chestnuts/marrons; Plusieurs couches~Layers/couches; Doudoune~Puffer jacket/duvet
+100: Couverture de survie~Survival blanket; Chaufferettes~Hand warmers; Cache-oreilles~Earmuffs; Sauna~Sauna; Igloo~Igloo; Sahlab~Sahlab; Peau de mouton~Sheepskin; Isolation~Insulation/isolant; Piment~Chilli pepper/chili
+
+# Une constellation | A constellation
+10: Grande Ourse~Ursa Major/big dipper/great bear; Orion~Orion
+25: Petite Ourse~Ursa Minor/little dipper/little bear; Lion~Leo; Cassiopée~Cassiopeia
+45: Scorpion~Scorpius/scorpio; Gémeaux~Gemini; Taureau~Taurus; Poissons~Pisces; Croix du Sud~Southern Cross/crux; Balance~Libra; Bélier~Aries; Verseau~Aquarius
+65: Cygne~Cygnus/swan; Pégase~Pegasus; Andromède~Andromeda; Vierge~Virgo; Cancer~Cancer; Capricorne~Capricornus/capricorn; Sagittaire~Sagittarius; Dragon~Draco; Grand Chien~Canis Major
+85: Lyre~Lyra; Aigle~Aquila; Persée~Perseus; Hercule~Hercules; Bouvier~Boötes/bootes; Centaure~Centaurus; Petit Chien~Canis Minor; Phénix~Phoenix; Baleine~Cetus
+100: Céphée~Cepheus; Cocher~Auriga; Dauphin~Delphinus; Ophiuchus~Ophiuchus/serpentaire; Couronne boréale~Corona Borealis; Licorne~Monoceros; Girafe~Camelopardalis; Lynx~Lynx; Chevelure de Bérénice~Coma Berenices; Hydre~Hydra; Lièvre~Lepus; Corbeau~Corvus
+
+# Un moyen de s'orienter ou de retrouver son chemin | A way to find your direction
+10: Boussole~Compass; GPS~GPS/telephone/phone/google maps/waze; Carte~Map
+25: Soleil~Sun; Étoiles~Stars; Étoile polaire~North Star/polaris; Demander à quelqu'un~Ask someone/demander/ask
+45: Panneaux~Signs/road signs; Mousse sur les arbres~Moss on trees/mousse/moss; Balises de sentier~Trail markers/balises; Lune~Moon; Traces de pas~Footprints/traces
+65: Montre à aiguilles~Analogue watch/montre/watch; Ombre d'un bâton~Shadow stick/ombre/shadow/baton; Montagne repère~Landmark/repere/montagne/mountain; Signes de piste~Tracking signs; La mer~The sea/mer/cote/coast
+85: Suivre une rivière~Follow a river/riviere/river; Phare~Lighthouse; Monter en hauteur~Climb high/hauteur; Altimètre~Altimeter; Azimut~Bearing/azimuth; Clocher~Church tower/eglise/church; Fumée~Smoke; Suivre une route~Follow a road/route
+100: Croix du Sud~Southern Cross; Ceinture d'Orion~Orion's Belt/orion; Aiguille aimantée~Magnetised needle/aiguille/needle; Orientation des églises~Which way churches face; Vent dominant~Prevailing wind/vent/wind; Sextant~Sextant; Triangulation~Triangulation; Cassiopée~Cassiopeia; Souches d'arbres~Tree rings
+
+# Un bruit qu'on entend la nuit au camp | A sound you hear at night at camp
+10: Ronflement~Snoring/ronfler/snore; Vent~Wind; Chien~Dog barking/chiens/dogs/dog
+25: Pluie~Rain; Rires~Laughing/rire/laughter; Criquets~Crickets/insectes; Chuchotements~Whispering/parler/talking; Pas~Footsteps
+45: Feu qui crépite~Crackling fire/feu/fire; Sifflet du chef~Chief's whistle/sifflet/whistle; Tonnerre~Thunder; Chef qui crie~Chief shouting/chef/shouting; Fermeture éclair~Zip/zipper; Chouette~Owl/hibou
+65: Vagues~Waves/mer/sea; Chacals~Jackals/jackal/loup/wolf; Voiture~Car/voitures; Générateur~Generator/moteur; Moustique~Mosquito; Toux~Coughing/cough; Porte qui grince~Creaking door/porte/door; Guitare~Guitar
+85: Papier de chips~Crisp packet/chips; Grenouilles~Frogs/grenouille; Réveil~Alarm clock/alarm; Pet~Fart; Chasse d'eau~Toilet flush/toilette; Cloches~Bells/cloche; Branche qui craque~Snapping branch/branche; Chat~Cat
+100: Quelqu'un qui parle en dormant~Sleep talking; Estomac qui gargouille~Stomach rumbling/ventre; Dents qui grincent~Teeth grinding/dents; Goutte d'eau~Dripping tap/robinet/goutte; Avion ou drone~Plane or drone/avion/drone/plane; Coq~Rooster; Lit qui grince~Creaking bed/lit; Sac de couchage qui glisse~Sleeping bag rustling

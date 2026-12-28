@@ -1,0 +1,70 @@
+# Un personnage ou élément de la crèche | Someone or something in the Nativity scene
+10: Jésus~Jesus/enfant jesus/yasou3; Marie~Mary/vierge marie/maryam; Joseph~Joseph/saint joseph
+25: Rois mages~Three wise men/mages/wise men/kings/rois; Âne~Donkey; Bœuf~Ox/vache/cow; Berger~Shepherd/bergers/shepherds; Ange~Angel; Mouton~Sheep/agneau/lamb
+45: Étoile~Star; Mangeoire~Manger; Chameau~Camel; Étable~Stable/grotte/cave
+65: Melchior~Melchior; Gaspard~Caspar/gaspar; Balthazar~Balthazar; Paille~Straw/foin/hay; Or, encens, myrrhe~Gold, frankincense, myrrh/or/gold/encens/incense/myrrhe/myrrh; Sapin~Tree/arbre
+85: Gabriel~Gabriel; Chien du berger~Sheepdog/chien/dog; Poule~Hen/coq/rooster; Pont ou rivière~Bridge or river/pont/riviere; Maisons du village~Village houses/maison/village; Mousse~Moss
+100: Éléphant~Elephant; Aubergiste~Innkeeper; Moulin~Mill/meunier/miller; Joueur de tambour~Drummer boy/tambour/drummer; Puits~Well; Blé de la Sainte-Barbe~Sprouted wheat/ble/wheat/lentilles; Pages des rois~Kings' pages/chamelier/camel driver
+
+# Un chant ou une chanson de Noël | A Christmas carol or song
+10: Jingle Bells~Jingle Bells/vive le vent; Petit Papa Noël~Petit Papa Noël; Douce nuit~Silent Night/laylat eid/stille nacht
+25: We Wish You a Merry Christmas~We Wish You a Merry Christmas; Last Christmas~Last Christmas; Mon beau sapin~O Christmas Tree; All I Want for Christmas Is You~All I Want for Christmas Is You/all i want for christmas; Laylet Eid (Fairouz)~Laylet Eid (Fairuz)/laylet eid/leilet eid
+45: Il est né le divin enfant~Il est né le divin enfant/divin enfant; Les anges dans nos campagnes~Angels We Have Heard on High/gloria; Adeste Fideles~O Come All Ye Faithful/adeste; Rudolph le renne~Rudolph the Red-Nosed Reindeer/rudolph; Let It Snow~Let It Snow; Feliz Navidad~Feliz Navidad
+65: Minuit, chrétiens~O Holy Night; Entre le bœuf et l'âne gris~Entre le bœuf et l'âne gris; Joy to the World~Joy to the World; L'enfant au tambour~Little Drummer Boy; Talj talj (Fairouz)~Talj Talj (Fairuz)/talj talj/telj telj; Jingle Bell Rock~Jingle Bell Rock; Santa Claus Is Coming to Town~Santa Claus Is Coming to Town; Santa Tell Me~Santa Tell Me
+85: Carol of the Bells~Carol of the Bells; The First Noel~The First Noel/first noel; Hark! The Herald Angels Sing~Hark! The Herald Angels Sing/hark; God Rest Ye Merry Gentlemen~God Rest Ye Merry Gentlemen; White Christmas~White Christmas/noel blanc; The Twelve Days of Christmas~The Twelve Days of Christmas/12 days of christmas; Do They Know It's Christmas~Do They Know It's Christmas
+100: La marche des rois~March of the Kings; Venez divin Messie~Venez divin Messie; D'où viens-tu bergère~D'où viens-tu bergère; Good King Wenceslas~Good King Wenceslas; Coventry Carol~Coventry Carol; In the Bleak Midwinter~In the Bleak Midwinter; In dulci jubilo~In dulci jubilo; Away in a Manger~Away in a Manger
+
+# Quelque chose qu'on mange à Noël | Something people eat at Christmas
+10: Dinde~Turkey; Bûche~Yule log/buche de noel; Chocolat~Chocolate
+25: Biscuits~Cookies/sables; Meghli~Meghli/moghli; Riz à la dinde~Rice/riz; Pain d'épices~Gingerbread; Poulet~Chicken
+45: Marrons~Chestnuts/chataignes/kastana; Sucre d'orge~Candy cane; Kebbé~Kibbeh/kebbe; Tabboulé~Tabbouleh; Hommos~Hummus; Purée~Mashed potatoes/pommes de terre/potatoes
+65: Foie gras~Foie gras; Saumon fumé~Smoked salmon/saumon/salmon; Panettone~Panettone; Fromage~Cheese; Clémentines~Clementines/mandarine/orange; Gigot~Leg of lamb/agneau/lamb; Jambon~Ham; Noix~Nuts/amandes/almonds
+85: Huîtres~Oysters; Dragées~Sugared almonds/mlabbas; Nougat~Nougat; Marrons glacés~Candied chestnuts; Christmas pudding~Christmas pudding/pudding; Sauce aux canneberges~Cranberry sauce/canneberge/cranberry; Dattes~Dates; Oie~Goose
+100: Chapon~Capon; Treize desserts~Thirteen desserts/13 desserts; Stollen~Stollen; Mince pies~Mince pies; Canard~Duck; Choux de Bruxelles~Brussels sprouts; Escargots~Snails; Caille~Quail
+
+# Quelque chose qu'on accroche ou pose sur un sapin | Something you put on a Christmas tree
+10: Boules~Baubles/ornaments/balls/boule; Étoile~Star; Lumières~Lights/guirlande lumineuse/lampes
+25: Guirlande~Tinsel/garland; Ange~Angel; Nœuds~Bows/rubans/ribbon; Cadeaux~Presents/gifts; Père Noël~Santa/papa noel
+45: Cloches~Bells; Flocons~Snowflakes/flocon; Pommes de pin~Pine cones; Sucres d'orge~Candy canes/candy cane; Fausse neige~Fake snow/neige/snow; Bonhomme de neige~Snowman
+65: Bougies~Candles; Chaussettes~Stockings/socks; Renne~Reindeer; Photos~Photos/cadre; Chocolats~Chocolates; Petit train~Train; Bonhommes en pain d'épices~Gingerbread men/pain d epices
+85: Pop-corn~Popcorn; Oranges séchées~Dried oranges/orange; Casse-noisette~Nutcracker; Origami~Origami/papier/paper; Houx~Holly; Plumes~Feathers; Pommes~Apples
+100: Bâtons de cannelle~Cinnamon sticks/cannelle; Foulard scout~Scout scarf/foulard; Cornichon~Pickle; Toile d'araignée~Spider web; Perles~Beads; Noix dorées~Golden walnuts/noix; Cheveux d'ange~Angel hair
+
+# Un film ou dessin animé de Noël | A Christmas film or cartoon
+10: Maman, j'ai raté l'avion~Home Alone; Le Grinch~The Grinch/grinch
+25: Le Pôle express~The Polar Express/polar express; Elfe~Elf
+45: L'Étrange Noël de M. Jack~The Nightmare Before Christmas/etrange noel; Super Noël~The Santa Clause/santa clause; Un chant de Noël~A Christmas Carol/drole de noel de scrooge/scrooge; Klaus~Klaus
+65: The Christmas Chronicles~The Christmas Chronicles/chroniques de noel; Mission : Noël~Arthur Christmas; Gremlins~Gremlins; Piège de cristal~Die Hard; The Holiday~The Holiday; Love Actually~Love Actually; La Reine des neiges~Frozen
+85: Le Miracle de la 34e rue~Miracle on 34th Street/miracle; La Course au jouet~Jingle All the Way; Les Cinq Légendes~Rise of the Guardians; La vie est belle~It's a Wonderful Life; Red One~Red One; Casse-Noisette~The Nutcracker/nutcracker; Mickey, il était une fois Noël~Mickey's Once Upon a Christmas/mickey
+100: White Christmas~White Christmas; Joyeux Noël~Merry Christmas (2005); Frère Noël~Fred Claus; La Nativité~The Nativity Story/nativity; Noël chez les Muppets~The Muppet Christmas Carol/muppets; A Charlie Brown Christmas~A Charlie Brown Christmas/charlie brown; The Star~The Star/l etoile de noel; Niko le petit renne~Niko/niko
+
+# Un renne du Père Noël | One of Santa's reindeer
+10: Rudolph~Rudolph/rodolphe
+45: Comète~Comet; Danseur~Dancer/danseuse
+65: Cupidon~Cupid; Éclair~Blitzen
+85: Tornade~Dasher; Tonnerre~Donner/donder
+100: Furie~Prancer; Fringant~Vixen
+
+# Une valeur chrétienne de Noël | A Christian value of Christmas
+10: Amour~Love; Partage~Sharing/share; Paix~Peace
+25: Joie~Joy; Famille~Family; Foi~Faith; Espérance~Hope/espoir
+45: Générosité~Generosity/don/giving; Pardon~Forgiveness; Humilité~Humility; Solidarité~Solidarity/entraide/helping
+65: Charité~Charity; Gratitude~Gratitude/reconnaissance/merci; Prière~Prayer; Fraternité~Brotherhood; Respect~Respect; Unité~Unity
+85: Simplicité~Simplicity; Lumière~Light; Service~Service; Patience~Patience; Bonté~Kindness/gentillesse; Confiance~Trust; Tendresse~Tenderness
+100: Miséricorde~Mercy; Silence~Silence; Émerveillement~Wonder; Hospitalité~Hospitality/accueil; Réconciliation~Reconciliation; Obéissance~Obedience; Compassion~Compassion; Pauvreté~Poverty
+
+# Un nom ou un lieu du récit de la naissance de Jésus | A name or place in the story of Jesus' birth
+10: Marie~Mary; Joseph~Joseph; Bethléem~Bethlehem/beit lahem
+25: Rois mages~Wise men/mages; Nazareth~Nazareth; Bergers~Shepherds/berger
+45: Hérode~Herod; Gabriel~Gabriel; Jérusalem~Jerusalem; Égypte~Egypt
+65: Emmanuel~Emmanuel; Orient~The East/east; Judée~Judea; Galilée~Galilee; Le Temple~The Temple/temple
+85: Élisabeth~Elizabeth; Zacharie~Zechariah/zacharias; Jean-Baptiste~John the Baptist/jean baptiste; César Auguste~Caesar Augustus/auguste/augustus/cesar; David~David
+100: Quirinius~Quirinius/cyrinus; Siméon~Simeon; Anne la prophétesse~Anna the prophetess/anne/anna/hanna; Syrie~Syria; Archélaüs~Archelaus; Isaïe~Isaiah; Michée~Micah; Rama~Ramah
+
+# Un saint ou une sainte | A saint
+10: Saint Charbel~Saint Charbel/charbel/mar charbel; Marie~Mary/vierge marie; Joseph~Joseph/mar youssef; Sainte Rita~Saint Rita/rita
+25: Sainte Rafqa~Saint Rafqa/rafqa/rafka; Saint Georges~Saint George/georges/george/mar gerges/jirjis; Saint Antoine~Saint Anthony/antoine/antonios/mar antonios; Saint Pierre~Saint Peter/pierre/boutros/peter; Saint Paul~Saint Paul/paul/boulos; Sainte Thérèse~Saint Therese/therese
+45: Saint Nehmatallah~Saint Nimatullah/hardini/nehmatallah/nimatullah; Saint Élie~Saint Elias/elie/elias/mar elias; Saint Nicolas~Saint Nicholas/nicolas; Sainte Barbe~Saint Barbara/barbe/barbara; Saint Jean~Saint John/jean/john/youhanna; Saint François~Saint Francis/francois/francis; Saint Christophe~Saint Christopher/christophe
+65: Saint Maroun~Saint Maron/maroun/maron; Don Bosco~Don Bosco/jean bosco; Padre Pio~Padre Pio; Saint Michel~Saint Michael/michel/michael; Carlo Acutis~Carlo Acutis/carlo; Mère Teresa~Mother Teresa/teresa; Jean-Paul II~John Paul II/jean paul 2; Jeanne d'Arc~Joan of Arc/jeanne
+85: Saint Ignace~Saint Ignatius/ignace/ignatius; Saint Augustin~Saint Augustine/augustin; Saint Benoît~Saint Benedict/benoit/benedict; Saint Dominique~Saint Dominic/dominique; Sainte Bernadette~Saint Bernadette/bernadette; Saint Étienne~Saint Stephen/etienne/stephane/stephen; Sainte Catherine~Saint Catherine/catherine; Saint Vincent de Paul~Saint Vincent de Paul/vincent
+100: Marcellin Champagnat~Marcellin Champagnat/champagnat/marcellin; Sainte Takla~Saint Thecla/takla/thecla; Saint Siméon le Stylite~Saint Simeon Stylites/stylite/simeon; Sainte Marina~Saint Marina/marina; Saint Éphrem~Saint Ephrem/ephrem; Sainte Aquilina~Saint Aquilina/aquilina; Saint Tarcisius~Saint Tarcisius/tarcisius; Saint Cyprien~Saint Cyprian/cyprien

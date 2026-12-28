@@ -1,0 +1,87 @@
+# Un aliment qu'on mange en purée ou écrasé | A food eaten mashed or puréed
+10: Pomme de terre~Potato/patate/puree de pommes de terre; Avocat~Avocado/guacamole; Pois chiches~Chickpeas/hommos/hummus
+25: Carotte~Carrot; Banane~Banana; Tomate~Tomato/ketchup/sauce tomate; Pomme~Apple/compote/applesauce; Potiron~Pumpkin/citrouille/courge/squash
+45: Aubergine~Eggplant/moutabal/baba ghanouj/aubergine; Pois~Peas/petits pois; Haricots~Beans/refried beans; Fraise~Strawberry/confiture; Fèves~Fava beans/foul/ful; Lentilles~Lentils/adas
+65: Patate douce~Sweet potato; Brocoli~Broccoli; Chou-fleur~Cauliflower; Épinards~Spinach; Mangue~Mango; Ail~Garlic/toum; Olives~Olives/tapenade; Cacahuètes~Peanuts/peanut butter/beurre de cacahuete
+85: Céleri-rave~Celeriac/celeri; Panais~Parsnip; Navet~Turnip; Betterave~Beetroot/beet; Marrons~Chestnuts/chataignes; Poire~Pear; Courgette~Zucchini/courgette; Dattes~Dates
+100: Topinambour~Jerusalem artichoke; Plantain~Plantain/mofongo; Taro~Taro/poi; Manioc~Cassava/yuca/fufu; Rutabaga~Swede/rutabaga; Igname~Yam; Morue~Salt cod/brandade; Coing~Quince; Fenouil~Fennel
+
+# Un aliment qu'il faut casser, décortiquer ou écailler pour le manger | A food you have to crack or shell to eat
+10: Œuf~Egg; Noix~Walnut/nuts; Pistache~Pistachio
+25: Cacahuète~Peanut/arachide; Crabe~Crab; Amande~Almond; Noix de coco~Coconut; Crevette~Shrimp/prawn
+45: Noisette~Hazelnut; Homard~Lobster; Graines de tournesol~Sunflower seeds/bizr/pepins; Huître~Oyster; Marron~Chestnut/chataigne; Petits pois~Peas; Moule~Mussel
+65: Noix de cajou~Cashew; Fèves~Fava beans/broad beans/foul; Escargot~Snail; Palourde~Clam/palourdes; Langouste~Spiny lobster; Écrevisse~Crayfish/crawfish; Graines de courge~Pumpkin seeds
+85: Noix de pécan~Pecan; Noix du Brésil~Brazil nut; Langoustine~Langoustine/scampi; Pignon de pin~Pine nut/snoubar; Coquille Saint-Jacques~Scallop; Œuf de caille~Quail egg; Graines de pastèque~Watermelon seeds; Edamame~Edamame/soja
+100: Macadamia~Macadamia; Oursin~Sea urchin; Bulot~Whelk; Bigorneau~Periwinkle; Ormeau~Abalone; Couteau de mer~Razor clam/couteau; Litchi~Lychee; Cacao~Cocoa pod/cabosse; Œuf d'autruche~Ostrich egg; Praire~Warty venus
+
+# Un fruit, un légume ou un aliment orange | An orange fruit, vegetable or food
+10: Orange~Orange; Carotte~Carrot; Clémentine~Clementine/mandarine/mandarin/tangerine
+25: Citrouille~Pumpkin/potiron/courge; Abricot~Apricot; Mangue~Mango; Patate douce~Sweet potato; Pêche~Peach
+45: Melon~Cantaloupe/melon; Kaki~Persimmon/kaki; Papaye~Papaya; Saumon~Salmon; Cheddar~Cheddar/fromage/cheese; Doritos~Doritos/cheetos/chips
+65: Nectarine~Nectarine; Poivron orange~Orange bell pepper/poivron; Kumquat~Kumquat; Néflier~Loquat/nefle/akidinia; Lentilles corail~Red lentils/lentilles; Crevette~Shrimp/prawn; Curcuma~Turmeric
+85: Butternut~Butternut squash; Œufs de saumon~Salmon roe/ikura/caviar; Potimarron~Red kuri squash; Mimolette~Mimolette; Pamplemousse~Grapefruit; Jaune d'œuf~Egg yolk; Bouillabaisse~Bouillabaisse
+100: Physalis~Physalis/groseille du cap/cape gooseberry; Argousier~Sea buckthorn; Habanero~Habanero/piment; Tamarillo~Tamarillo; Chanterelle~Chanterelle/girolle; Tangelo~Tangelo; Corail d'oursin~Sea urchin roe/oursin; Kiwano~Kiwano/horned melon; Satsuma~Satsuma; Djezarieh~Jazarieh/jazariyeh
+
+# Un fruit, un légume ou un aliment jaune | A yellow fruit, vegetable or food
+10: Banane~Banana; Citron~Lemon; Maïs~Corn/sweetcorn
+25: Ananas~Pineapple; Mangue~Mango; Pomme~Apple/golden; Poivron jaune~Yellow pepper/poivron; Fromage~Cheese/kachkaval/emmental
+45: Pomme de terre~Potato; Moutarde~Mustard; Beurre~Butter; Melon~Melon; Pêche jaune~Yellow peach/peche; Poire~Pear; Jaune d'œuf~Egg yolk/oeuf/egg; Pâtes~Pasta
+65: Miel~Honey; Courgette jaune~Yellow squash/courgette; Pamplemousse~Grapefruit; Curry~Curry; Popcorn~Popcorn; Prune jaune~Yellow plum/prune; Frites~Fries; Fruit de la passion~Passion fruit; Omelette~Omelette
+85: Coing~Quince/sfarjal; Tomate jaune~Yellow tomato; Carambole~Starfruit; Haricot beurre~Wax bean/yellow bean; Mirabelle~Mirabelle plum; Cerise jaune~Yellow cherry; Polenta~Polenta; Betterave jaune~Golden beet; Kiwi jaune~Golden kiwi
+100: Jacquier~Jackfruit; Cédrat~Citron fruit/etrog/kabbad; Yuzu~Yuzu; Pastèque jaune~Yellow watermelon; Pitaya jaune~Yellow dragon fruit; Pâtisson~Pattypan squash; Main de Bouddha~Buddha's hand; Lupin~Lupin/termos; Courge spaghetti~Spaghetti squash
+
+# Une sauce ou un condiment blanc | A white sauce or condiment
+10: Mayonnaise~Mayonnaise/mayo; Crème à l'ail~Garlic sauce/toum/ail; Ranch~Ranch
+25: Béchamel~Bechamel; Sauce Alfredo~Alfredo; Crème fraîche~Sour cream/cream/creme; Yaourt~Yogurt/laban; Sel~Salt
+45: Tahini~Tahini/tarator/tahina; Tzatziki~Tzatziki; Sauce tartare~Tartar sauce/tartare; Labné~Labneh/labne; Sauce césar~Caesar dressing/caesar; Sucre~Sugar
+65: Sauce blanche~White kebab sauce/sauce kebab; Raifort~Horseradish; Sauce au poivre blanc~White pepper sauce/poivre blanc; Aïoli~Aioli; Sauce au fromage~Cheese sauce/blue cheese/bleu; Cream cheese~Cream cheese/philadelphia
+85: Beurre blanc~Beurre blanc; Mornay~Mornay; Raïta~Raita; Sauce soubise~Soubise; Crème anglaise au chocolat blanc~White chocolate sauce/chocolat blanc; Chantilly~Whipped cream; Marshmallow fluff~Marshmallow fluff/fluff
+100: Velouté~Velouté; Sauce gribiche~Gribiche; Skyr~Skyr; Sauce Alabama~Alabama white sauce/alabama; Suprême~Sauce suprême; Crema mexicaine~Mexican crema/crema; Ajo blanco~Ajo blanco; Smetana~Smetana; Kewpie~Kewpie; Skordalia~Skordalia
+
+# Une sauce ou un assaisonnement de la cuisine asiatique | A sauce or seasoning used in Asian cooking
+10: Sauce soja~Soy sauce/soja; Sauce piquante~Hot sauce/sriracha/piment; Sauce aigre-douce~Sweet and sour sauce/aigre douce
+25: Wasabi~Wasabi; Curry~Curry; Teriyaki~Teriyaki; Mayonnaise épicée~Spicy mayo
+45: Sauce d'huître~Oyster sauce/huitre; Gingembre~Ginger; Sauce poisson~Fish sauce/nuoc mam; Huile de sésame~Sesame oil/sesame; Sweet chili~Sweet chili sauce/chili doux
+65: Hoisin~Hoisin; Miso~Miso; Vinaigre de riz~Rice vinegar; Sauce satay~Satay/peanut sauce/cacahuete; Lait de coco~Coconut milk; Unagi~Eel sauce/unagi; Curcuma~Turmeric
+85: Mirin~Mirin; Gochujang~Gochujang; Ponzu~Ponzu; Tamarin~Tamarind; Sambal~Sambal; Cinq épices~Five spice/5 epices; Citronnelle~Lemongrass; Saké~Sake
+100: Dashi~Dashi; Doubanjiang~Doubanjiang; Yuzu kosho~Yuzu kosho/yuzu; Tonkatsu~Tonkatsu sauce; Galanga~Galangal; Garam masala~Garam masala; Furikake~Furikake; Poivre du Sichuan~Sichuan pepper/sichuan; XO~XO sauce/sauce xo; Belacan~Belacan/shrimp paste; Togarashi~Togarashi
+
+# Un plat d'Amérique latine | A Latin American dish
+10: Tacos~Taco; Burrito~Burrito; Nachos~Nachos
+25: Quesadilla~Quesadilla; Fajitas~Fajitas; Guacamole~Guacamole; Enchiladas~Enchiladas; Chili con carne~Chilli con carne/chili
+45: Empanadas~Empanadas; Ceviche~Ceviche; Churros~Churros; Tamales~Tamales; Asado~Asado/barbecue argentin/argentinian barbecue; Tortilla~Tortilla
+65: Arepas~Arepas; Feijoada~Feijoada; Chimichanga~Chimichanga; Pozole~Pozole; Mole~Mole; Tostadas~Tostada; Churrasco~Churrasco; Riz et haricots~Rice and beans/gallo pinto; Elote~Elote/street corn
+85: Pupusas~Pupusa; Lomo saltado~Lomo saltado; Pão de queijo~Pao de queijo/cheese bread; Chilaquiles~Chilaquiles; Birria~Birria; Ropa vieja~Ropa vieja; Tres leches~Tres leches; Chimichurri~Chimichurri; Milanesa~Milanesa
+100: Moqueca~Moqueca; Anticuchos~Anticuchos; Bandeja paisa~Bandeja paisa; Ajiaco~Ajiaco; Cachapa~Cachapa; Pastel de choclo~Pastel de choclo; Sancocho~Sancocho; Salteña~Salteña; Choripán~Choripan; Locro~Locro; Cuy~Cuy/cochon d inde/guinea pig; Coxinha~Coxinha; Pabellón criollo~Pabellon criollo; Tacacá~Tacaca
+
+# Une chaîne de restauration rapide présente dans plusieurs pays | A fast food chain found in several countries
+10: McDonald's~McDonald's/macdo/mcdo/mc do/mcdonalds; KFC~KFC/kentucky; Burger King~Burger King
+25: Subway~Subway; Pizza Hut~Pizza Hut; Domino's~Domino's/dominos; Starbucks~Starbucks
+45: Dunkin'~Dunkin Donuts/dunkin; Taco Bell~Taco Bell; Popeyes~Popeyes; Five Guys~Five Guys; Hardee's~Hardee's/hardees; Papa John's~Papa John's; Zaatar w Zeit~Zaatar w Zeit/zwz
+65: Wendy's~Wendy's; Shake Shack~Shake Shack; Quick~Quick; Little Caesars~Little Caesars; Roadster~Roadster/roadster diner; Krispy Kreme~Krispy Kreme; Baskin-Robbins~Baskin Robbins; O'Tacos~O'Tacos; Chipotle~Chipotle
+85: Tim Hortons~Tim Hortons; Carl's Jr.~Carl's Jr; Dairy Queen~Dairy Queen; Texas Chicken~Texas Chicken/church s chicken; Nando's~Nando's; Panda Express~Panda Express; Wingstop~Wingstop; Cinnabon~Cinnabon; Arby's~Arby's; Auntie Anne's~Auntie Anne's
+100: Jollibee~Jollibee; A&W~A&W/a w; Max Burgers~Max/max hamburgare; MOS Burger~MOS Burger; Lotteria~Lotteria; Hesburger~Hesburger; Wimpy~Wimpy; Herfy~Herfy; Nordsee~Nordsee; Sbarro~Sbarro; Pret A Manger~Pret A Manger/pret; Kudu~Kudu; Pollo Campero~Pollo Campero
+
+# Un chocolat ou un gâteau avec une gaufrette ou un biscuit dedans | A chocolate bar or snack with a wafer or biscuit inside
+10: KitKat~Kit Kat/kitkat; Twix~Twix; Oreo~Oreo
+25: Kinder Bueno~Kinder Bueno/bueno; Ferrero Rocher~Ferrero Rocher/ferrero; Tutti~Tutti/gandour tutti; Unica~Unica
+45: Tarboush~Tarboush/ras el abed/tete de choco; Kinder Country~Kinder Country; Loacker~Loacker; Prince~Prince; Lion~Lion; Safari~Safari/gandour safari; 555~555
+65: Pocky~Pocky/mikado; Hanuta~Hanuta; Ulker~Ulker; Knoppers~Knoppers; Nutella biscuits~Nutella biscuits/b-ready/nutella b ready; Time Out~Time Out/timeout; Lotus~Lotus/speculoos; Petit écolier~Petit ecolier/schoolboy
+85: Tim Tam~Tim Tam; Penguin~Penguin; Balconi~Balconi; Digestive~Digestive/mcvities; Manner~Manner; Quadratini~Quadratini; Milka Oreo~Milka Oreo; Hobnobs~Hobnobs/hobnob; Pepito~Pepito
+100: Choco Prince Star~Choco Prince Star; Club~Club biscuit; Tunnock's~Tunnock's; Trio~Trio biscuit; Biskrem~Biskrem; Nestlé Crunch gaufrette~Crunch wafer/crunch; Princess~Princessa/prince polo; Coffee Crisp~Coffee Crisp; Blue Riband~Blue Riband; Duplo~Duplo; Gaufrette Ghandour~Ghandour wafer/gandour wafer
+
+# Une soupe | A soup
+10: Soupe aux lentilles~Lentil soup/lentilles/adas; Soupe de légumes~Vegetable soup/legumes; Soupe à la tomate~Tomato soup/tomate
+25: Soupe au poulet~Chicken soup/poulet/chicken noodle/djej; Soupe de champignons~Mushroom soup/champignons; Soupe de potiron~Pumpkin soup/potiron/citrouille; Soupe à l'oignon~Onion soup/oignon
+45: Ramen~Ramen; Minestrone~Minestrone; Soupe de pommes de terre~Potato soup/pommes de terre; Soupe de brocoli~Broccoli soup/brocoli; Soupe aux nouilles~Noodle soup/vermicelles; Miso~Miso soup; Soupe de carottes~Carrot soup/carotte
+65: Gaspacho~Gazpacho; Soupe de poisson~Fish soup/poisson; Pho~Pho; Kichk~Kishk/keshek; Soupe à l'orge~Barley soup/orge; Soupe de pois~Pea soup/pois; Harira~Harira; Bisque de homard~Lobster bisque/bisque; Freekeh~Freekeh soup/frikeh
+85: Bortsch~Borscht; Clam chowder~Clam chowder/chowder; Bouillabaisse~Bouillabaisse; Vichyssoise~Vichyssoise; Tom yam~Tom yum; Soupe won-ton~Wonton soup/wonton; Goulash~Goulash; Velouté d'asperges~Asparagus soup/asperges; Makhlouta~Makhlouta
+100: Avgolemono~Avgolemono; Laksa~Laksa; Soupe au pistou~Pistou soup/pistou; Mulligatawny~Mulligatawny; Cullen skink~Cullen skink; Caldo verde~Caldo verde; Garbure~Garbure; Adas bi hamod~Adas bi hamod/lentilles au citron; Solyanka~Solyanka; Chorba~Shorba/chorba; Ribollita~Ribollita; Cock-a-leekie~Cock-a-leekie
+
+# Quelque chose qu'on met dans un sandwich ou un burger | Something you put in a sandwich or burger
+10: Fromage~Cheese/cheddar; Tomate~Tomato; Laitue~Lettuce/salade/khass
+25: Ketchup~Ketchup; Mayonnaise~Mayonnaise/mayo; Cornichons~Pickles/pickle/kabis; Viande~Meat/steak/patty/beef; Oignon~Onion; Jambon~Ham; Poulet~Chicken
+45: Moutarde~Mustard; Frites~Fries; Œuf~Egg; Thon~Tuna; Bacon~Bacon; Avocat~Avocado; Concombre~Cucumber; Dinde~Turkey; Labné~Labneh
+65: Champignons~Mushrooms; Olives~Olives; Halloumi~Halloumi; Coleslaw~Coleslaw/chou/cabbage; Sauce barbecue~BBQ sauce/barbecue; Beurre~Butter; Beurre de cacahuète~Peanut butter; Nutella~Nutella/chocolat; Salami~Salami; Falafel~Falafel; Menthe~Mint
+85: Roquette~Arugula/rocket; Jalapeño~Jalapeno/piment; Pesto~Pesto; Rosbif~Roast beef; Mozzarella~Mozzarella; Maïs~Corn; Saumon fumé~Smoked salmon/saumon; Confiture~Jam; Mortadelle~Mortadella; Rondelles d'oignon frites~Onion rings
+100: Betterave~Beetroot; Ananas~Pineapple; Kimchi~Kimchi; Marmite~Marmite/vegemite; Cresson~Watercress; Truffe~Truffle; Langue~Tongue/lsenet; Chips~Crisps; Câpres~Capers; Germes de soja~Bean sprouts/soja; Pastirma~Basterma/pastirma/pastrami; Foie gras~Foie gras; Cervelle~Brain/nkhaat; Banane~Banana

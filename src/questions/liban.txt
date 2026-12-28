@@ -1,0 +1,55 @@
+# Une ville ou un village de la côte libanaise | A town or village on Lebanon's coast
+10: Beyrouth~Beirut; Jbeil~Byblos; Tripoli~Tripoli/trablos
+25: Batroun~Batroun; Saïda~Sidon/saida; Tyr~Tyre/sour; Jounieh~Jounieh
+45: Amchit~Amchit/amsheet; Dbayé~Dbayeh/dbaye; Damour~Damour; Chekka~Chekka; Anfeh~Anfeh/enfeh; Naqoura~Naqoura
+65: Kaslik~Kaslik; Antelias~Antelias; Khaldé~Khaldeh/khalde; Tabarja~Tabarja; Jiyeh~Jiyeh/jiye; El Mina~El Mina/mina; Maameltein~Maameltein; Safra~Safra
+85: Halat~Halat; Fidar~Fidar; Bouar~Bouar; Okaibé~Okaibe; Kfaraabida~Kfaraabida/kfarabida; Zouk Mosbeh~Zouk Mosbeh/zouk; Rmeilé~Rmeileh/rmeile; Jal el Dib~Jal el Dib; Dora~Dora
+100: Sarafand~Sarafand; Selaata~Selaata; Adloun~Adloun; Héri~Heri; Abdé~Abdeh; Barbara~Barbara; Ghazieh~Ghazieh; Qalamoun~Qalamoun; Nahr Ibrahim~Nahr Ibrahim; Mansouri~Mansouri; Arida~Arida
+
+# Un plat libanais salé | A savoury Lebanese dish
+10: Taboulé~Tabbouleh/tabbouli; Hommos~Hummus; Kebbé~Kibbeh/kebbe
+25: Mankouché~Manakish/manouche; Fattouche~Fattoush; Chawarma~Shawarma; Falafel~Falafel; Kafta~Kafta; Taouk~Shish taouk/chich taouk/tawouk; Labné~Labneh/labne
+45: Mouloukhié~Mulukhiyah/mloukhieh; Warak enab~Stuffed vine leaves/feuilles de vigne/warak 3enab; Moutabbal~Moutabal/baba ghanouj/baba ghannouge; Mjaddara~Mujaddara; Koussa mehchi~Stuffed courgettes/koussa/kousa; Moghrabieh~Moghrabieh; Foul~Ful medames/ful; Batata harra~Spicy potatoes
+65: Chich barak~Shish barak; Daoud bacha~Daoud basha; Fatté~Fatteh/fatte; Sayadieh~Sayadieh/siyadieh; Bamié~Bamieh/okra; Loubié bzeit~Loubieh bzeit/loubieh; Samké harra~Samke harra; Fatayer~Fatayer; Lahm bi ajin~Lahm bi ajine/lahmajoun/sfiha
+85: Kebbé nayé~Kibbeh nayyeh/kebbe nayye; Makdous~Makdous; Fassolia~Fasolia/fasoulia; Malfouf mehchi~Stuffed cabbage/malfouf; Makanek~Makanek; Sujuk~Sujuk/soujouk; Riz a djej~Rice with chicken/riz aa djej; Chanklich~Shanklish; Kebbé labnié~Kibbeh labanieh
+100: Kichk~Kishk/keshek; Hrissé~Harissa/hrisseh/harisseh; Frikeh~Freekeh/frikeh; Ablama~Ablama; Ghammé~Ghammeh; Kebbé arnabieh~Kibbeh arnabieh/arnabieh; Awarma~Awarma/qawarma; Laban emmo~Laban emmo; Makhlouta~Makhlouta; Mdardara~Mdardara; Rechta~Rishta
+
+# Un lieu à visiter au Liban | A place to visit in Lebanon
+10: Baalbek~Baalbek; Grotte de Jeita~Jeita Grotto/jeita; Harissa~Harissa; Raouché~Pigeon Rocks/raouche
+25: Les Cèdres~The Cedars/cedres/cedars/arz; Byblos~Byblos/jbeil/citadelle de jbeil; Beiteddine~Beiteddine/beit ed dine; Faraya~Faraya/mzaar
+45: Annaya~Annaya/saint charbel; Qadisha~Qadisha Valley/kadisha/qannoubine; Château de mer de Saïda~Sidon Sea Castle; Gouffre de Balaa~Baatara gorge/baatara/balaa; Musée national~National Museum; Deir el Qamar~Deir el Qamar; Téléphérique~Teleferique/telepherique
+65: Anjar~Anjar; Ruines de Tyr~Ruins of Tyre/tyr/tyre; Château de Tripoli~Tripoli Castle/saint gilles; Chouwen~Chouwen/jabal moussa; Mur phénicien de Batroun~Phoenician wall/batroun; Musée Gibran~Gibran Museum/gibran; Lac de Qaraoun~Lake Qaraoun/qaraoun
+85: Moussaylha~Mseilha Fort/mseilha/mousseilha; Afqa~Afqa; Temple d'Echmoun~Temple of Eshmun/echmoun/eshmun; Faqra~Faqra; Château de Moussa~Moussa Castle/moussa; Château de Beaufort~Beaufort Castle/beaufort/chkif; Réserve du Chouf~Shouf Reserve/chouf/barouk; Ammiq~Ammiq
+100: Forteresse de Niha~Niha Fortress/niha; Qozhaya~Qozhaya/kozhaya; Cascade de Kfarhelda~Kfarhelda waterfall/kfarhelda; Île des Palmiers~Palm Islands/iles des palmiers; Stèles de Nahr el Kalb~Nahr el Kalb stelae/nahr el kalb; Yanouh~Yanouh; Yammouné~Yammouneh/yammoune; Smar Jbeil~Smar Jbeil; Bnachii~Bnachii/bnachii
+
+# Un chanteur, une chanteuse ou un groupe libanais | A Lebanese singer or band
+10: Fairouz~Fairuz/feyrouz; Nancy Ajram~Nancy Ajram/nancy
+25: Ragheb Alama~Ragheb Alama/ragheb; Elissa~Elissa; Wael Kfoury~Wael Kfoury/wael; Haifa Wehbe~Haifa Wehbe/haifa; Majida El Roumi~Majida El Roumi/majida
+45: Wadih El Safi~Wadih El Safi/wadih; Sabah~Sabah; Najwa Karam~Najwa Karam/najwa; Assi El Hallani~Assi El Hallani/assi; Fares Karam~Fares Karam/fares; Ramy Ayach~Ramy Ayach; Myriam Fares~Myriam Fares/myriam
+65: Marcel Khalife~Marcel Khalife/marcel; Melhem Zein~Melhem Zein; Joseph Attieh~Joseph Attieh; Ziad Rahbani~Ziad Rahbani/ziad; Julia Boutros~Julia Boutros/julia; Carole Samaha~Carole Samaha; Mika~Mika; Adonis~Adonis
+85: Melhem Barakat~Melhem Barakat; Nasri Chamseddine~Nasri Shamseddine/nasri; Yara~Yara; Hiba Tawaji~Hiba Tawaji/hiba; Abeer Nehme~Abeer Nehme/abeer; Marwan Khoury~Marwan Khoury; Nawal El Zoghbi~Nawal El Zoghbi/nawal; Tania Kassis~Tania Kassis; Diana Haddad~Diana Haddad
+100: Zaki Nassif~Zaki Nassif; Salwa Katrib~Salwa Katrib; Tony Hanna~Tony Hanna; Samir Yazbek~Samir Yazbek; Yasmine Hamdan~Yasmine Hamdan; Sammy Clark~Sammy Clark; Ghassan Saliba~Ghassan Saliba; Joseph Azar~Joseph Azar; Tanjaret Daghet~Tanjaret Daghet; Philémon Wehbé~Philemon Wehbe
+
+# Un fleuve ou une rivière du Liban | A river in Lebanon
+10: Litani~Litani; Nahr Ibrahim~Nahr Ibrahim/adonis/ibrahim; Nahr el Kalb~Nahr el Kalb/kalb/dog river
+25: Fleuve de Beyrouth~Beirut River/nahr beirut; Oronte~Orontes/assi/nahr el assi/3assi
+45: Awali~Awali; Damour~Damour; Nahr el Bared~Nahr el Bared/bared; Qadisha~Kadisha/abou ali/abu ali
+65: Nahr el Jaouz~Nahr el Jaouz/jaouz/joz/jawz; Hasbani~Hasbani; Berdaouni~Berdawni/bardouni/berdawni; Zahrani~Zahrani
+85: Nahr el Kebir~Nahr el Kebir/kebir; Ostouane~Ostouene/ostuan; Arqa~Arka/arqa/akkar; Barouk~Barouk; Safa~Safa; Qasmieh~Qasmieh/kasmieh
+100: Siniq~Siniq/sayniq; Wazzani~Wazzani; Ghzayel~Ghzayel/ghozayel; Bisri~Bisri; Nahr el Fidar~Nahr el Fidar/fidar; Ghadir~Ghadir; Nahr el Mott~Nahr el Mott/mot; Yahfoufa~Yahfoufa
+
+# Un dessert ou une douceur libanaise | A Lebanese dessert or sweet
+10: Knéfé~Knefeh/kunafa/knafeh/knefe; Baklawa~Baklava/baklawa; Maamoul~Maamoul
+25: Namoura~Namoura/nammoura/basboussa; Halawet el jibn~Halawet el jibn/halawet jeben; Meghli~Meghli/moghli; Ghraybé~Ghraybeh/ghraybe; Riz au lait~Rice pudding/riz bi halib; Sfouf~Sfouf
+45: Awamat~Awameh/ouwaymat/awwamat/3weimet; Atayef~Qatayef/atayef; Barazek~Barazek; Halawa~Halva/halawa; Achta~Ashta/ashta bi asal; Glace arabe~Arabic ice cream/bouza/glace/ice cream
+65: Znoud el sit~Znoud el sit/znoud; Mhallabié~Muhallebi/mhallabieh/mouhalabieh; Osmallié~Osmalieh/osmallieh; Chaaybiyat~Shaabiyat/chaaybiyat; Ghazl el banat~Cotton candy/ghazel el banet; Loukoum~Turkish delight/raha/rahat/lokum; Kellaj~Kellaj/kallaj
+85: Maakroun~Maakaroun/maakroun; Debs w tahini~Molasses and tahini/debs/debs kharroub; Semsemié~Sesame brittle/semsemieh; Mlabbas~Sugared almonds/mlabbas/dragees; Kaak el eid~Kaak/kaak bi halib; Karabij~Karabij/natef; Layali Loubnan~Layali Lebnan/layali; Mafrouké~Mafroukeh/mafrouke
+100: Moufattaka~Moufataka/moufattaka; Jazarieh~Jazarieh/jazarye; Snayniyé~Snayniyeh/snayniye/ble/wheat; Tamrieh~Tamriyeh/tamrieh; Hedef~Hadef/haddef; Zalabia~Zalabieh/zlebye/zalabia; Booza halabieh~Halewet el rez/halawet el riz; Sahlab~Sahlab; Bassma~Basma/bassma
+
+# Un village de montagne libanais | A Lebanese mountain village
+10: Faraya~Faraya; Bcharré~Bsharri/bcharre/becharreh; Ehden~Ehden; Broummana~Broummana/brumana
+25: Laqlouq~Laqlouq/laklouk; Bikfaya~Bikfaya; Aley~Aley; Beit Méry~Beit Mery; Kfardebian~Kfardebian/kfar debian; Annaya~Annaya
+45: Tannourine~Tannourine; Douma~Douma; Deir el Qamar~Deir el Qamar; Jezzine~Jezzine; Hammana~Hammana; Baskinta~Baskinta; Ehmej~Ehmej/ehmij; Bhamdoun~Bhamdoun; Zaarour~Zaarour
+65: Barouk~Barouk; Hasroun~Hasroun; Aaqoura~Akoura/aqoura/akoura; Falougha~Falougha; Qartaba~Qartaba/kartaba; Dhour el Choueir~Dhour el Choueir/choueir; Ajaltoun~Ajaltoun; Mayrouba~Mayrouba; Reyfoun~Reyfoun/rayfoun; Ghosta~Ghosta
+85: Jaj~Jaj; Mtein~Mtein; Tarchich~Tarchich; Bqaa Kafra~Bqaa Kafra/bekaa kafra; Maasser el Chouf~Maasser el Chouf/maaser; Hadath el Jebbé~Hadath el Jebbeh; Hrajel~Hrajel; Achqout~Ashqout/achkout; Kfour~Kfour; Mechmech~Mechmech
+100: Hardine~Hardine; Lassa~Lassa; Fneideq~Fneideq/fnaydek; Niha~Niha; Yammouné~Yammouneh; Bqaatouta~Bqaatouta/bekaatouta; Sir el Danniyé~Sir el Danniyeh/sir; Chabtine~Chabtine; Bentaël~Bentael; Kfarsghab~Kfarsghab; Bazaoun~Bazaoun

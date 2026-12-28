@@ -1,0 +1,63 @@
+# Un sport qui se joue sur l'herbe | A sport played on grass
+10: Football~Football/foot/soccer; Rugby~Rugby; Golf~Golf
+25: Tennis~Tennis; Baseball~Baseball; Football américain~American football/nfl
+45: Cricket~Cricket; Hockey sur gazon~Field hockey/hockey; Athlétisme~Athletics/course/running/track; Ultimate~Ultimate frisbee/frisbee; Volley sur herbe~Grass volleyball/volley
+65: Polo~Polo; Lacrosse~Lacrosse; Tir à l'arc~Archery; Équitation~Horse riding/equitation/jumping; Croquet~Croquet; Badminton~Badminton; Softball~Softball; Lancer du javelot~Javelin/javelot
+85: Cross-country~Cross country/cross; Football gaélique~Gaelic football/gaelique; Boules~Bowls/lawn bowls/petanque; Football australien~Australian rules football/afl; Disc golf~Disc golf; Courses hippiques~Horse racing/course de chevaux; Tir à la corde~Tug of war; Lancer du disque~Discus/disque; Quidditch~Quidditch/quadball
+100: Hurling~Hurling; Camogie~Camogie; Shinty~Shinty; Bouzkachi~Buzkashi/bouzkachi; Lancer de tronc~Caber toss/tronc; Ski sur herbe~Grass skiing; Footgolf~Footgolf; Agility~Dog agility; Kabaddi~Kabaddi; Rounders~Rounders; Lutte suisse~Schwingen; Pesäpallo~Pesapallo
+
+# Un sport où on fait des saltos ou des acrobaties | A sport with flips or acrobatics
+10: Gymnastique~Gymnastics/gym; Plongeon~Diving; Parkour~Parkour/freerun
+25: Trampoline~Trampoline; Cheerleading~Cheerleading/pom pom girls; Snowboard~Snowboarding; Skateboard~Skateboarding/skate
+45: BMX~BMX/velo; Ski freestyle~Freestyle skiing/ski acrobatique/ski; Motocross~Motocross/fmx/moto; Patinage artistique~Figure skating/patinage; Cirque~Circus/acrobatie/acrobatics; Breakdance~Breakdancing/breaking; Danse~Dance
+65: Capoeira~Capoeira; Catch~Wrestling/wwe; Surf~Surfing; Natation synchronisée~Artistic swimming/synchronized swimming/natation artistique; Wakeboard~Wakeboarding; Kitesurf~Kitesurfing; Trapèze~Trapeze; Tumbling~Tumbling
+85: Taekwondo~Taekwondo; Football freestyle~Freestyle football/bicyclette/retourne; Parachutisme~Skydiving/parachute; Slackline~Slackline; Voltige équestre~Equestrian vaulting/voltige; Wushu~Wushu/kung fu; Roller~Roller skating/inline skating; Trottinette freestyle~Freestyle scooter/trottinette; Rock acrobatique~Acrobatic rock and roll/rock
+100: Sepak takraw~Sepak takraw; Bossaball~Bossaball; Gymnastique aérobic~Aerobic gymnastics; Tricking~Tricking; Voltige aérienne~Aerobatics/avion; Mât chinois~Chinese pole/malkhamb/mallakhamb; Slamball~Slamball; Kayak freestyle~Freestyle kayaking/kayak; Roue Cyr~Cyr wheel/german wheel/roue allemande; Highline~Highline; Flyboard~Flyboard; Ski nautique figures~Trick water skiing/ski nautique
+
+# Un sport qu'on pratique assis | A sport you do sitting down
+10: Formule 1~Formula 1/f1/course automobile/racing; Cyclisme~Cycling/velo/bike; Équitation~Horse riding/cheval/jumping
+25: Aviron~Rowing/rameur; Kayak~Kayaking; Échecs~Chess; Moto~Motorcycle racing/motogp/motocross
+45: Karting~Go-karting; Basket fauteuil~Wheelchair basketball/basket en fauteuil; Rallye~Rally; Polo~Polo; E-sport~Esports/jeux video/video games; Luge~Luge/sledding
+65: Bobsleigh~Bobsleigh/bobsled; Voile~Sailing; Tennis fauteuil~Wheelchair tennis; Poker~Poker/cartes/cards; Canoë~Canoeing; Jet-ski~Jet ski; Volley assis~Sitting volleyball; Quad~Quad biking/atv
+85: Rugby fauteuil~Wheelchair rugby/murderball; Développé couché~Bench press/powerlifting; Bras de fer~Arm wrestling; Parapente~Paragliding; Boccia~Boccia; Planeur~Gliding; Ski assis~Sit-ski/para ski; Escrime fauteuil~Wheelchair fencing/escrime; Nascar~NASCAR
+100: Kayak-polo~Canoe polo; Para hockey sur glace~Sledge hockey/para ice hockey/hockey luge; Course attelée~Harness racing/trot attele; Rodéo~Rodeo; Handbike~Handcycling/handbike; Bateau-dragon~Dragon boat; Monster truck~Monster truck; Course de tondeuses~Lawnmower racing/tondeuse; Polo à dos d'éléphant~Elephant polo; Montgolfière~Hot air ballooning; Vélo couché~Recumbent cycling; Speedway~Speedway
+
+# Un objet qui sert à frapper une balle, un ballon ou un volant | Something used to hit a ball or shuttlecock
+10: Raquette de tennis~Tennis racket/raquette; Batte de baseball~Baseball bat/batte; Pied~Foot
+25: Club de golf~Golf club/golf; Main~Hand/bras/arm; Raquette de ping-pong~Table tennis bat/ping pong/tennis de table; Tête~Head
+45: Crosse de hockey~Hockey stick/hockey; Queue de billard~Pool cue/billard/cue; Raquette de badminton~Badminton racket/badminton; Batte de cricket~Cricket bat/cricket; Raquette de padel~Padel racket/padel; Gant de gardien~Goalkeeper glove/gants/poing/fist
+65: Maillet de polo~Polo mallet/polo; Raquette de squash~Squash racket/squash; Maillet de croquet~Croquet mallet/croquet; Pagaie de pickleball~Pickleball paddle/pickleball; Genou~Knee; Flipper~Pinball flipper/flippers; Raquette de plage~Beach racket/matkot
+85: Crosse de lacrosse~Lacrosse stick/lacrosse; Putter~Putter; Batte de softball~Softball bat; Poitrine~Chest/torse; Driver~Driver/wood; Épaule~Shoulder; Manche à balai~Broomstick/balai/broom; Baby-foot~Foosball/baby foot
+100: Hurley~Hurley/hurling; Chistera~Xistera/pelote basque/cesta; Tambourin~Tamburello/tambourin; Caman~Caman/shinty; Bracciale~Bracciale; Crosse de bandy~Bandy stick/bandy; Raquette de racquetball~Racquetball racket; Batte de Quidditch~Beater's bat/quidditch; Paddle de kayak-polo~Canoe polo paddle/pagaie; Pala~Pala; Fer 7~7 iron/iron/fer
+
+# Un joueur de foot qui a été coéquipier de Messi ou de Ronaldo | A footballer who was a teammate of Messi or Ronaldo
+10: Neymar~Neymar; Karim Benzema~Benzema; Kylian Mbappé~Mbappe; Luis Suárez~Luis Suarez/suarez
+25: Andrés Iniesta~Iniesta; Xavi~Xavi; Sergio Ramos~Sergio Ramos/ramos; Marcelo~Marcelo; Gareth Bale~Bale; Luka Modrić~Modric
+45: Gerard Piqué~Pique; Jordi Alba~Jordi Alba/alba; Ronaldinho~Ronaldinho; Ángel Di María~Di Maria; Toni Kroos~Kroos; Sergio Busquets~Busquets; Casemiro~Casemiro; Paulo Dybala~Dybala; Pepe~Pepe; Emiliano Martínez~Emiliano Martinez/dibu martinez
+65: Dani Alves~Dani Alves; Carles Puyol~Puyol; Wayne Rooney~Rooney; Sadio Mané~Mane; Marc-André ter Stegen~Ter Stegen; Iker Casillas~Casillas; Sergio Agüero~Aguero; Bruno Fernandes~Bruno Fernandes; Thierry Henry~Henry; Julián Álvarez~Julian Alvarez; Antoine Griezmann~Griezmann; Keylor Navas~Navas; Kaká~Kaka
+85: Samuel Eto'o~Eto'o; Zlatan Ibrahimović~Ibrahimovic/zlatan; Gianluigi Buffon~Buffon; Paul Scholes~Scholes; Ryan Giggs~Giggs; Mesut Özil~Ozil; Nani~Nani; Rio Ferdinand~Ferdinand; Rodrigo De Paul~De Paul; Achraf Hakimi~Hakimi; Pedro~Pedro; Ivan Rakitić~Rakitic; Raphaël Varane~Varane; João Félix~Joao Felix; Marco Verratti~Verratti
+100: Deco~Deco; Luís Figo~Figo; Park Ji-sung~Park Ji Sung; Edwin van der Sar~Van der Sar; Seydou Keita~Keita; Bojan Krkić~Bojan; Éric Abidal~Abidal; Otávio~Otavio; Gonzalo Higuaín~Higuain; Ricardo Quaresma~Quaresma; Javier Mascherano~Mascherano; Carlos Tévez~Tevez; Ludovic Giuly~Giuly; Rafael van der Vaart~Van der Vaart; Anderson Talisca~Talisca; Juan Román Riquelme~Riquelme; Emmanuel Adebayor~Adebayor
+
+# Un jeu de société | A board game
+10: Monopoly~Monopoly; Échecs~Chess; Uno~Uno
+25: Scrabble~Scrabble; Cluedo~Clue/cluedo; Risk~Risk; Dames~Checkers/draughts; Backgammon~Backgammon/tawle/tawleh/trictrac
+45: Catan~Catan/settlers; Jenga~Jenga; Pictionary~Pictionary; Trivial Pursuit~Trivial Pursuit; Ludo~Ludo/petits chevaux/parchisi; Serpents et échelles~Snakes and ladders; Domino~Dominoes; Puissance 4~Connect four/connect 4; Bataille navale~Battleship/touche coule
+65: La Bonne Paye~Payday; Destins~The Game of Life/game of life; Qui est-ce ?~Guess Who; Docteur Maboul~Operation; Stratego~Stratego; Dixit~Dixit; Codenames~Codenames; Les Aventuriers du rail~Ticket to Ride; Loup-garou~Werewolf/loups garous; Taboo~Taboo; Exploding Kittens~Exploding Kittens; Othello~Othello/reversi
+85: Carcassonne~Carcassonne; 7 Wonders~7 Wonders/seven wonders; Pandemic~Pandemic/pandemie; Mille Bornes~Mille Bornes; Go~Go game/jeu de go; Azul~Azul; Rummikub~Rummikub; Mikado~Pick-up sticks; Abalone~Abalone; Jeu de l'oie~Game of the Goose; Blokus~Blokus; Splendor~Splendor; Mastermind~Mastermind
+100: Wingspan~Wingspan; Terraforming Mars~Terraforming Mars; Agricola~Agricola; Diplomacy~Diplomacy; Gloomhaven~Gloomhaven; Awalé~Mancala/oware/awale; Quoridor~Quoridor; Hive~Hive; Senet~Senet; Twister~Twister; Small World~Small World; Dune~Dune; Shogi~Shogi; Mah-jong~Mahjong; Scythe~Scythe; Quarto~Quarto
+
+# Un jeu de cartes | A card game
+10: Uno~Uno; Poker~Poker; Bataille~War
+25: Blackjack~Blackjack/21; Solitaire~Solitaire/patience/reussite; Tarnib~Tarneeb/tarnib/trnb; Likha~Likha/leekha/lekha
+45: Belote~Belote; Quatorze~Fourteen/14/arba3tash; Président~President/trou du cul; Tarot~Tarot; Pouilleux~Old Maid/pouilleux massacreur; Le Menteur~Cheat/bluff/menteur; Sept familles~Happy Families/7 familles/go fish; Basra~Basra
+65: Rami~Rummy/rami/konkan; Bridge~Bridge; Spider~Spider solitaire/spider; Pokémon~Pokemon tcg; Skip-Bo~Skip-Bo; Yu-Gi-Oh!~Yu-Gi-Oh/yugioh; Speed~Speed/spit; Huit américain~Crazy eights/8 americain; Whist~Whist; Jungle Speed~Jungle Speed
+85: Coinche~Coinche/contree; Baccara~Baccarat; Dame de pique~Hearts; Phase 10~Phase 10; Magic~Magic the gathering/magic l assemblee; Canasta~Canasta; Dobble~Spot it/dobble; Six qui prend~6 nimmt/6 qui prend; Trex~Trix/trex; Virus~Virus; Sushi Go~Sushi Go
+100: Cribbage~Cribbage; Pinochle~Pinochle; Euchre~Euchre; Skat~Skat; Gin rami~Gin rummy/gin; Briscola~Briscola; Scopa~Scopa; Durak~Durak; Hanafuda~Hanafuda/koi koi; Écarté~Écarté; Piquet~Piquet; FreeCell~FreeCell; Nain jaune~Pope Joan; Schnapsen~Schnapsen; Pan~Pan; Tichu~Tichu
+
+# Un sport olympique d'hiver ou un sport qui se fait sur la neige ou la glace | A sport done on snow or ice
+10: Ski~Skiing/ski alpin; Snowboard~Snowboarding; Hockey sur glace~Ice hockey/hockey
+25: Patinage artistique~Figure skating/patin/ice skating/patinage; Luge~Luge/sledding; Bobsleigh~Bobsleigh/bobsled; Ski de fond~Cross-country skiing
+45: Curling~Curling; Patinage de vitesse~Speed skating; Saut à ski~Ski jumping; Raquettes~Snowshoeing/raquette; Biathlon~Biathlon
+65: Slalom~Slalom; Skeleton~Skeleton; Motoneige~Snowmobiling/skidoo/snowmobile; Ski freestyle~Freestyle skiing/ski acrobatique/bosses/moguls; Ski de randonnée~Ski touring/ski mountaineering; Chiens de traîneau~Dog sledding/traineau; Escalade sur glace~Ice climbing
+85: Short-track~Short track; Combiné nordique~Nordic combined; Slopestyle~Slopestyle; Half-pipe~Half-pipe; Télémark~Telemark; Descente~Downhill; Danse sur glace~Ice dancing; Pêche sur glace~Ice fishing; Super-G~Super-G; Snowkite~Snowkiting; Bataille de boules de neige~Snowball fight/yukigassen
+100: Bandy~Bandy; Skijoring~Skijoring; Ringuette~Ringette; Eisstock~Ice stock sport; Speed riding~Speed riding/speedriding; Voile sur glace~Ice sailing/ice boating; Ballon-balai~Broomball; Snowscoot~Snowscoot; Crashed Ice~Ice cross downhill/ice cross; Snow polo~Snow polo/polo; Vitesse à ski~Speed skiing/kilometre lance; Airboard~Airboard; Yooner~Yooner/paret
