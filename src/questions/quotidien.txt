@@ -7,9 +7,9 @@
 100: Empiècement~Yoke; Patte de boutonnage~Placket; Baleine de col~Collar stay/baleine; Pince~Dart; Gousset~Gusset; Pied de col~Collar stand; Plastron~Bib front/plastron/jabot; Bord-côte~Ribbing; Bouton de rechange~Spare button; Aisselle~Armpit; Galon~Trim/galon; Passepoil~Piping
 
 # Un symptôme du rhume ou de la grippe | A cold or flu symptom
-10: Fièvre~Fever/temperature; Toux~Cough/coughing; Nez qui coule~Runny nose/nez
-25: Éternuements~Sneezing/eternuer/sneeze; Mal de gorge~Sore throat/gorge; Mal de tête~Headache/migraine/tete; Fatigue~Tiredness/fatigue/tired; Nez bouché~Stuffy nose/congestion/blocked nose
-45: Vomissements~Vomiting/vomir; Frissons~Chills/shivering; Courbatures~Muscle aches/body aches/muscles; Mal au ventre~Stomach ache/ventre; Diarrhée~Diarrhea; Nausée~Nausea
+10: Fièvre~Fever/temperature; Toux~Cough/coughing; Nez qui coule~Runny nose/nez/nose; Éternuements~Sneezing/eternuer/sneeze
+25: Mal de gorge~Sore throat/gorge/throat; Mal de tête~Headache/migraine/tete/head; Fatigue~Tiredness/fatigue/tired; Nez bouché~Stuffy nose/congestion/blocked nose; Frissons~Chills/shivering; Courbatures~Muscle aches/body aches/muscles
+45: Vomissements~Vomiting/vomir; Mal au ventre~Stomach ache/ventre; Diarrhée~Diarrhea; Nausée~Nausea
 65: Perte d'appétit~Loss of appetite/appetit; Faiblesse~Weakness; Voix enrouée~Hoarse voice/voix/perte de voix; Transpiration~Sweating/sueur/sweat; Perte du goût~Loss of taste/gout/taste; Perte de l'odorat~Loss of smell/odorat/smell; Yeux qui pleurent~Watery eyes/yeux/larmes; Mal d'oreille~Earache/oreille
 85: Vertiges~Dizziness/dizzy; Ganglions gonflés~Swollen glands/ganglions; Glaires~Phlegm/mucus/morve; Essoufflement~Shortness of breath/souffle; Insomnie~Insomnia; Nez rouge~Red nose; Yeux rouges~Red eyes; Pâleur~Paleness/pale; Respiration sifflante~Wheezing
 100: Déshydratation~Dehydration; Sensibilité à la lumière~Sensitivity to light/photophobie/lumiere; Délire~Delirium; Irritabilité~Irritability; Bouffées de chaleur~Hot flushes; Pression aux sinus~Sinus pressure/sinus/sinusite; Écoulement dans la gorge~Post-nasal drip; Saignement de nez~Nosebleed; Peau sensible~Sensitive skin; Lèvres sèches~Chapped lips/levres; Douleur derrière les yeux~Pain behind the eyes; Claquement de dents~Chattering teeth
@@ -40,8 +40,8 @@
 
 # Un véhicule qui n'a pas de roues | A vehicle without wheels
 10: Bateau~Boat/ship/navire; Sous-marin~Submarine; Hélicoptère~Helicopter
-25: Jet-ski~Jet ski; Traîneau~Sled/sleigh/luge; Fusée~Rocket/spaceship; Kayak~Kayak/canoe; Montgolfière~Hot air balloon
-45: Voilier~Sailboat/voile/yacht; Téléphérique~Cable car/teleferique; Motoneige~Snowmobile/skidoo; Radeau~Raft; Char d'assaut~Tank; Ferry~Ferry; Skis~Skis/snowboard
+25: Jet-ski~Jet ski; Traîneau~Sled/sleigh/luge; Fusée~Rocket/spaceship; Kayak~Kayak/canoe/kayaking; Montgolfière~Hot air balloon
+45: Voilier~Sailboat/voile/yacht/sailing; Téléphérique~Cable car/teleferique; Motoneige~Snowmobile/skidoo; Radeau~Raft; Char d'assaut~Tank; Ferry~Ferry; Skis~Skis/snowboard
 65: Aéroglisseur~Hovercraft; Gondole~Gondola; Télésiège~Chairlift; Barque~Rowboat; Soucoupe volante~UFO/ovni; Parapente~Paraglider/parachute; Hydravion~Seaplane; Ascenseur~Elevator/lift; Tapis volant~Magic carpet/flying carpet; Cheval~Horse/chameau/ane; Pédalo~Pedal boat
 85: Dirigeable~Airship/zeppelin/blimp; Train magnétique~Maglev; Catamaran~Catamaran; Porte-avions~Aircraft carrier; Bulldozer~Bulldozer/excavator/pelleteuse; Deltaplane~Hang glider; Pirogue~Pirogue/dugout canoe; Jetpack~Jetpack; Traîneau à chiens~Dog sled; Paquebot~Cruise ship; Paddle~Paddleboard; Planche de surf~Surfboard; Drone~Drone
 100: Bathyscaphe~Bathyscaphe; Hydroptère~Hydrofoil; Chaise à porteurs~Sedan chair/litter/palanquin; Drakkar~Longship/viking ship; Faucon Millenium~Millennium Falcon; Trirème~Trireme/galere/galley; Balai volant~Flying broomstick/balai; Felouque~Felucca; Dameuse~Snow groomer/ratrac; Bobsleigh~Bobsleigh; Péniche~Barge; Autogire~Autogyro; Jonque~Junk; TARDIS~TARDIS; Module lunaire~Lunar module; Ekranoplan~Ekranoplan; Travois~Travois
@@ -72,14 +72,14 @@
 
 # Quelque chose qu'on exprime en pourcentage | Something expressed as a percentage
 10: Note d'examen~Grade/exam/note/test score; Batterie~Battery; Réduction~Discount/sale/soldes/promo
-25: Humidité~Humidity; Taxe~Tax/tva/vat; Alcool~Alcohol; Intérêts~Interest rate/interet; Probabilité~Probability/chance; Pluie~Chance of rain/meteo
+25: Humidité~Humidity; Taxe~Tax/tva/vat; Alcool~Alcohol; Intérêts~Interest rate/interet; Probabilité~Probability/chance; Pluie~Chance of rain/meteo/rain
 45: Pourboire~Tip/service; Sondage~Poll/election/vote; Statistiques~Statistics; Cacao du chocolat~Cocoa/chocolat/chocolate; Téléchargement~Download/progress/loading; Masse grasse~Body fat/fat; Population~Population; Coton d'un vêtement~Cotton/fabric/tissu
 65: Inflation~Inflation; Présence~Attendance; Luminosité~Brightness; Volume~Volume; Profit~Profit/benefice/marge; Commission~Commission; Oxygène dans l'air~Oxygen/oxygene; Possession de balle~Ball possession/possession; Chômage~Unemployment; Zoom~Zoom; Matière grasse du lait~Milk fat/lait
 85: Pente~Slope/gradient; Taux de réussite~Success rate; Héritage~Inheritance; ADN en commun~DNA/adn; Pureté de l'or~Purity/gold; Tirs réussis~Free throw percentage/shooting; Actions en Bourse~Stocks/shares/bourse; Croissance~Growth/pib/gdp; Erreur~Margin of error; Dose recommandée~Daily value/vitamines; Dîme~Tithe
 100: Opacité~Opacity; Taux d'hydratation du pain~Dough hydration; Saturation du sang~Blood oxygen/spo2; Albédo~Albedo; Brûlures du corps~Burns/brulures; Taux de natalité~Birth rate; Taux d'occupation~Occupancy rate; Hématocrite~Hematocrit; Dépréciation~Depreciation; Rotten Tomatoes~Rotten Tomatoes; Taux de clics~Click-through rate; Taux de conversion~Conversion rate; Audimat~Audience share/audience; Salinité~Salinity; Rendement~Efficiency/yield
 
 # Un réglage qu'on active ou désactive sur un téléphone | A phone setting you can turn on or off
-10: Wi-Fi~Wi-Fi/wifi/internet; Bluetooth~Bluetooth; Mode avion~Airplane mode/flight mode/avion
+10: Wi-Fi~Wi-Fi/wifi/internet; Bluetooth~Bluetooth; Mode avion~Airplane mode/flight mode/avion/airplane/plane
 25: Silencieux~Silent mode/mute/silent/vibreur; Données mobiles~Mobile data/cellular/3g/4g/data; Localisation~Location/gps; Lampe torche~Flashlight/torch/flash; Notifications~Notifications
 45: Ne pas déranger~Do not disturb/dnd; Mode sombre~Dark mode/night mode; Partage de connexion~Hotspot/personal hotspot; Rotation de l'écran~Screen rotation/rotation; Économie d'énergie~Low power mode/battery saver/batterie; Vibration~Vibration/haptic; Alarme~Alarm
 65: Face ID~Face ID/face recognition; AirDrop~AirDrop/quick share; Luminosité automatique~Auto-brightness/luminosite; Empreinte digitale~Fingerprint/touch id; Correction automatique~Autocorrect; Siri~Siri/google assistant/assistant; Code~Passcode/password/mot de passe; Enregistrement d'écran~Screen recording; Mises à jour automatiques~Automatic updates/updates; NFC~NFC/apple pay
@@ -112,8 +112,8 @@
 
 # Quelque chose qui a des boutons avec des chiffres | Something with numbered buttons
 10: Téléphone~Phone; Télécommande~Remote control/remote; Calculatrice~Calculator
-25: Ascenseur~Elevator/lift; Clavier~Keyboard/ordinateur/computer; Distributeur de billets~ATM/cash machine/dab; Micro-ondes~Microwave
-45: Coffre-fort~Safe; Digicode~Door keypad/code/door lock/porte; Terminal de paiement~Card reader/payment terminal/pos; Distributeur automatique~Vending machine/distributeur; Alarme de maison~House alarm/security system/alarme; Caisse~Cash register
+25: Ascenseur~Elevator/lift; Clavier~Keyboard/ordinateur/computer/laptop; Distributeur de billets~ATM/cash machine/dab; Micro-ondes~Microwave
+45: Coffre-fort~Safe; Digicode~Door keypad/code/door lock/porte/passcode; Terminal de paiement~Card reader/payment terminal/pos; Distributeur automatique~Vending machine/distributeur; Alarme de maison~House alarm/security system/alarme; Caisse~Cash register
 65: Télécopieur~Fax machine/fax; Photocopieuse~Photocopier/printer/imprimante; Interphone~Intercom; Four~Oven; Ventilateur~Fan; Plaque à induction~Induction cooker/stove; Cadenas~Padlock; Pompe à essence~Gas pump; Tapis de course~Treadmill; Minuteur~Timer
 85: Téléphone public~Payphone; Voiture~Car/car radio; Radio-réveil~Clock radio/reveil; Machine à laver~Washing machine; Balance~Scale; Jukebox~Jukebox; Jouet pour bébé~Baby toy/jouet; Manette de jeu ancienne~Atari/intellivision; Loterie~Lottery terminal; Mixeur~Blender; Talkie-walkie~Walkie-talkie; Calculatrice scientifique~Graphing calculator
 100: Ordinateur d'Apollo~Apollo Guidance Computer/apollo; Machine Enigma~Enigma machine/enigma; Machine à écrire~Typewriter; Bombe de film~Movie bomb/bombe; Pompe à perfusion~Infusion pump; Cockpit d'avion~Airplane cockpit/avion/transponder; Rubik~Rubik's; Billetterie de métro~Ticket machine; Étiqueteuse~Label maker; Machine à voter~Voting machine; Orgue~Organ; Traceur GPS de bateau~Marine radio; Multimètre~Multimeter; Boîte à rythmes~Drum machine

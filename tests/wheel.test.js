@@ -7,7 +7,9 @@ await p.goto('file://'+path.join(__dirname,'../dist/ScoutFeud.html'));await p.wa
 assert.deepEqual(await p.$$eval('.teams b',l=>l.map(b=>b.textContent)),['Requins','Faucons','Bisons','Pandas','Léopards']);assert.equal(await p.$('.teams input,.teams button'),null);await p.click('#wr-1');await p.click('[data-do=start]');await p.evaluate(()=>{const k='scoutillion-v2',s=JSON.parse(localStorage.getItem(k));s.teams.length=2;localStorage.setItem(k,JSON.stringify(s))});await p.reload();await p.waitForTimeout(700);await shot('w2wheel');
 await p.click('#sp');await p.waitForTimeout(6000);await shot('w3land');await open();let s=await st();
 assert.equal(s.turn,0);assert(s.rd.l.length<=10);const L=s.rd.l,sum=L.reduce((n,_,i)=>n+(i+1)*10,0);
-await say(L[0].fr);await say(L[0].fr);assert.equal((await st()).teams[0].s,10);await say('zzqqwwkk');await p.waitForTimeout(400);await shot('w4no');
+/* the board is the 10 most common answers; an English word opens a French answer */
+assert.deepEqual(L.map(a=>a.fr),await p.evaluate(()=>{const s=JSON.parse(localStorage.getItem('scoutillion-v2'));return BANK.map(parse).find(q=>q.id===s.qs[s.i]).ans.slice(0,10).map(a=>a.fr)}));
+await say(L[0].en);await say(L[0].fr);assert.equal((await st()).teams[0].s,10);await say('zzqqwwkk');await p.waitForTimeout(400);await shot('w4no');
 /* a wrong answer: X, next patrol; undo gives the turn back */
 await p.waitForFunction(()=>JSON.parse(localStorage.getItem('scoutillion-v2')).turn===1);await open();await p.click('#un');assert.equal((await st()).turn,0);
 await say(L[2].en);assert.equal((await st()).teams[0].s,40);await p.click('#un');assert.equal((await st()).teams[0].s,10);await say(L[2].fr);await p.waitForTimeout(700);await shot('w5board');

@@ -14,13 +14,15 @@ try{const url=await new Promise((ok,no)=>{let s='';srv.stdout.on('data',d=>{cons
   for(const s of[{...old,scr:'think',mode:'phone',pv:3},{...old,scr:'ready',pv:2},{...old,scr:'setup',mode:'paper',pv:3,save:{...old,scr:'reveal',mode:'paper'}},{...old,scr:'lobby',mode:'phone',qs:[]}]){await load(s);const n=await st();assert.equal(n.scr,'setup');assert.equal(n.cust.length,1);assert.deepEqual(n.off,['x']);assert.equal(n.mode,undefined);assert.equal(await p.$$eval('.teams b',l=>l.length),5);assert.equal(await p.$('[data-do=resume]'),null)}
   /* the removed scouting category: its games stop, the chief's questions in it move to "Ma Troupe" */
   await load({...old,pv:3,scr:'setup',packs:['scout'],cust:[{...own,pack:'scout'}]});{const n=await st();assert.equal(n.cust[0].pack,'mine');assert(!n.packs.includes('scout')&&n.packs.length);assert.equal(await p.$('#pack-scout'),null)}
-  await load({...old,pv:3,scr:'setup',mode:'paper'});
+  await load({...old,pv:3,scr:'setup',mode:'paper',off:['own:1']});
   /* write a question, then play it */
-  await p.click('[data-do=edit]');await p.click('[data-do=newq]');await p.fill('#ff','Un jeu de nuit');await p.fill('#ft0','Drapeau / le drapeau');await p.fill('#ft1','Contrebandiers');if(pics)await p.screenshot({path:pics+'/s1form.png'});await p.click('[data-do=savq]');assert.equal((await st()).cust.length,2);if(pics)await p.screenshot({path:pics+'/s2edit.png'});await p.click('[data-do=home2]');
+  await p.click('[data-do=edit]');await p.click('[data-do=newq]');await p.fill('#ff','Un jeu de nuit');await p.fill('#ft0','Drapeau / le drapeau');await p.fill('#ft1','Cheval');if(pics)await p.screenshot({path:pics+'/s1form.png'});await p.click('[data-do=savq]');assert.equal((await st()).cust.length,2);if(pics)await p.screenshot({path:pics+'/s2edit.png'});await p.click('[data-do=home2]');
   for(const c of(await st()).packs)if(c!=='mine')await p.click('#pack-'+c);await p.click('[data-do=start]');await p.click('[data-cat=mine]');await p.waitForSelector('#bi:enabled',{timeout:16000});const n=await st();assert.equal(n.rd.pack,'mine');await p.fill('#bi',n.rd.l[0].fr);await p.press('#bi','Enter');assert.equal((await st()).teams[0].s,10);
+  /* only written in French, found in English */
+  assert.equal(n.rd.l[1].fr,'Cheval');await p.fill('#bi','horses');await p.press('#bi','Enter');assert.equal((await st()).teams[0].s,30)
   assert.equal(await p.textContent('#snd'),'Son coupé');
   /* stop, then take the game up again */
-  await p.click('#quit');await p.click('#quit');await p.click('[data-do=resume]');assert.equal((await st()).teams[0].s,10);await p.waitForSelector('.tile.open');
+  await p.click('#quit');await p.click('#quit');await p.click('[data-do=resume]');assert.equal((await st()).teams[0].s,30);await p.waitForSelector('.tile.open');
   /* no category at all */
   await p.click('#quit');await p.click('#quit');await p.click('#pack-mine');assert.match(await p.textContent('#msg'),/catégorie/);await p.click('[data-do=start]');assert.equal((await st()).scr,'setup');
   /* the last screen */

@@ -23,17 +23,17 @@
 100: Œuf dans une orange~Egg in an orange; Borghol w banadoura~Bulgur with tomato/bourghol/burghul; Porridge~Porridge/oatmeal; Ragoût~Stew; Pomme au four sur la braise~Baked apple/pomme; Fondue~Fondue; Risotto~Risotto; Chili~Chili; Curry~Curry
 
 # Quelque chose qui tient chaud en hiver | Something that keeps you warm in winter
-10: Couverture~Blanket; Manteau~Coat/veste/jacket; Feu~Fire/cheminee/fireplace; Chocolat chaud~Hot chocolate
-25: Chauffage~Heater/sobia/radiateur; Gants~Gloves; Bonnet~Beanie/hat; Écharpe~Scarf/foulard; Chaussettes~Socks; Thé~Tea; Soupe~Soup
-45: Pull~Sweater/hoodie/jumper; Sac de couchage~Sleeping bag; Café~Coffee; Câlin~Hug; Bottes~Boots; Soleil~Sun; Lit~Bed
+10: Couverture~Blanket; Manteau~Coat/veste/jacket; Chauffage~Heater/sobia/radiateur; Feu~Fire/cheminee/fireplace
+25: Chocolat chaud~Hot chocolate; Pull~Sweater/hoodie/jumper; Gants~Gloves; Écharpe~Scarf/foulard; Bonnet~Beanie/hat; Chaussettes~Socks
+45: Thé~Tea; Soupe~Soup; Sac de couchage~Sleeping bag; Café~Coffee; Câlin~Hug; Bottes~Boots; Soleil~Sun; Lit~Bed
 65: Bouillotte~Hot water bottle; Courir~Running/sport/exercise/bouger; Laine~Wool; Douche chaude~Hot shower/bain/bath; Climatisation~Air conditioning/ac; Danser~Dancing/dance; Cagoule~Balaclava
 85: Collants~Thermal underwear/thermal/leggings/damart; Chat ou chien~A cat or dog/chat/chien/cat/dog; Couverture électrique~Electric blanket; Polaire~Fleece; Marrons chauds~Hot chestnuts/marrons; Plusieurs couches~Layers/couches; Doudoune~Puffer jacket/duvet
 100: Couverture de survie~Survival blanket; Chaufferettes~Hand warmers; Cache-oreilles~Earmuffs; Sauna~Sauna; Igloo~Igloo; Sahlab~Sahlab; Peau de mouton~Sheepskin; Isolation~Insulation/isolant; Piment~Chilli pepper/chili
 
 # Une constellation | A constellation
-10: Grande Ourse~Ursa Major/big dipper/great bear; Orion~Orion
-25: Petite Ourse~Ursa Minor/little dipper/little bear; Lion~Leo; Cassiopée~Cassiopeia
-45: Scorpion~Scorpius/scorpio; Gémeaux~Gemini; Taureau~Taurus; Poissons~Pisces; Croix du Sud~Southern Cross/crux; Balance~Libra; Bélier~Aries; Verseau~Aquarius
+10: Grande Ourse~Ursa Major/big dipper/great bear; Orion~Orion; Petite Ourse~Ursa Minor/little dipper/little bear; Lion~Leo
+25: Cassiopée~Cassiopeia; Scorpion~Scorpius/scorpio; Gémeaux~Gemini; Taureau~Taurus/bull; Poissons~Pisces; Balance~Libra/scale/scales
+45: Croix du Sud~Southern Cross/crux; Bélier~Aries; Verseau~Aquarius
 65: Cygne~Cygnus/swan; Pégase~Pegasus; Andromède~Andromeda; Vierge~Virgo; Cancer~Cancer; Capricorne~Capricornus/capricorn; Sagittaire~Sagittarius; Dragon~Draco; Grand Chien~Canis Major
 85: Lyre~Lyra; Aigle~Aquila; Persée~Perseus; Hercule~Hercules; Bouvier~Boötes/bootes; Centaure~Centaurus; Petit Chien~Canis Minor; Phénix~Phoenix; Baleine~Cetus
 100: Céphée~Cepheus; Cocher~Auriga; Dauphin~Delphinus; Ophiuchus~Ophiuchus/serpentaire; Couronne boréale~Corona Borealis; Licorne~Monoceros; Girafe~Camelopardalis; Lynx~Lynx; Chevelure de Bérénice~Coma Berenices; Hydre~Hydra; Lièvre~Lepus; Corbeau~Corvus
@@ -47,9 +47,9 @@
 100: Croix du Sud~Southern Cross; Ceinture d'Orion~Orion's Belt/orion; Aiguille aimantée~Magnetised needle/aiguille/needle; Orientation des églises~Which way churches face; Vent dominant~Prevailing wind/vent/wind; Sextant~Sextant; Triangulation~Triangulation; Cassiopée~Cassiopeia; Souches d'arbres~Tree rings
 
 # Un bruit qu'on entend la nuit au camp | A sound you hear at night at camp
-10: Ronflement~Snoring/ronfler/snore; Vent~Wind; Chien~Dog barking/chiens/dogs/dog
-25: Pluie~Rain; Rires~Laughing/rire/laughter; Criquets~Crickets/insectes; Chuchotements~Whispering/parler/talking; Pas~Footsteps
-45: Feu qui crépite~Crackling fire/feu/fire; Sifflet du chef~Chief's whistle/sifflet/whistle; Tonnerre~Thunder; Chef qui crie~Chief shouting/chef/shouting; Fermeture éclair~Zip/zipper; Chouette~Owl/hibou
+10: Criquets~Crickets/insectes; Ronflement~Snoring/ronfler/snore; Vent~Wind; Rires~Laughing/rire/laughter
+25: Chuchotements~Whispering/parler/talking; Pas~Footsteps; Feu qui crépite~Crackling fire/feu/fire; Chouette~Owl/hibou; Chien~Dog barking/chiens/dogs/dog; Pluie~Rain
+45: Sifflet du chef~Chief's whistle/sifflet/whistle; Tonnerre~Thunder; Chef qui crie~Chief shouting/chef/shouting; Fermeture éclair~Zip/zipper
 65: Vagues~Waves/mer/sea; Chacals~Jackals/jackal/loup/wolf; Voiture~Car/voitures; Générateur~Generator/moteur; Moustique~Mosquito; Toux~Coughing/cough; Porte qui grince~Creaking door/porte/door; Guitare~Guitar
 85: Papier de chips~Crisp packet/chips; Grenouilles~Frogs/grenouille; Réveil~Alarm clock/alarm; Pet~Fart; Chasse d'eau~Toilet flush/toilette; Cloches~Bells/cloche; Branche qui craque~Snapping branch/branche; Chat~Cat
 100: Quelqu'un qui parle en dormant~Sleep talking; Estomac qui gargouille~Stomach rumbling/ventre; Dents qui grincent~Teeth grinding/dents; Goutte d'eau~Dripping tap/robinet/goutte; Avion ou drone~Plane or drone/avion/drone/plane; Coq~Rooster; Lit qui grince~Creaking bed/lit; Sac de couchage qui glisse~Sleeping bag rustling

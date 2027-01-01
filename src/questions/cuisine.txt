@@ -31,7 +31,7 @@
 100: Jacquier~Jackfruit; Cédrat~Citron fruit/etrog/kabbad; Yuzu~Yuzu; Pastèque jaune~Yellow watermelon; Pitaya jaune~Yellow dragon fruit; Pâtisson~Pattypan squash; Main de Bouddha~Buddha's hand; Lupin~Lupin/termos; Courge spaghetti~Spaghetti squash
 
 # Une sauce ou un condiment blanc | A white sauce or condiment
-10: Mayonnaise~Mayonnaise/mayo; Crème à l'ail~Garlic sauce/toum/ail; Ranch~Ranch
+10: Mayonnaise~Mayonnaise/mayo; Crème à l'ail~Garlic sauce/toum/ail/garlic; Ranch~Ranch
 25: Béchamel~Bechamel; Sauce Alfredo~Alfredo; Crème fraîche~Sour cream/cream/creme; Yaourt~Yogurt/laban; Sel~Salt
 45: Tahini~Tahini/tarator/tahina; Tzatziki~Tzatziki; Sauce tartare~Tartar sauce/tartare; Labné~Labneh/labne; Sauce césar~Caesar dressing/caesar; Sucre~Sugar
 65: Sauce blanche~White kebab sauce/sauce kebab; Raifort~Horseradish; Sauce au poivre blanc~White pepper sauce/poivre blanc; Aïoli~Aioli; Sauce au fromage~Cheese sauce/blue cheese/bleu; Cream cheese~Cream cheese/philadelphia
@@ -39,9 +39,9 @@
 100: Velouté~Velouté; Sauce gribiche~Gribiche; Skyr~Skyr; Sauce Alabama~Alabama white sauce/alabama; Suprême~Sauce suprême; Crema mexicaine~Mexican crema/crema; Ajo blanco~Ajo blanco; Smetana~Smetana; Kewpie~Kewpie; Skordalia~Skordalia
 
 # Une sauce ou un assaisonnement de la cuisine asiatique | A sauce or seasoning used in Asian cooking
-10: Sauce soja~Soy sauce/soja; Sauce piquante~Hot sauce/sriracha/piment; Sauce aigre-douce~Sweet and sour sauce/aigre douce
+10: Sauce soja~Soy sauce/soja; Sauce piquante~Hot sauce/sriracha/piment/chilli pepper/chili/chilli/pepper; Sauce aigre-douce~Sweet and sour sauce/aigre douce
 25: Wasabi~Wasabi; Curry~Curry; Teriyaki~Teriyaki; Mayonnaise épicée~Spicy mayo
-45: Sauce d'huître~Oyster sauce/huitre; Gingembre~Ginger; Sauce poisson~Fish sauce/nuoc mam; Huile de sésame~Sesame oil/sesame; Sweet chili~Sweet chili sauce/chili doux
+45: Sauce d'huître~Oyster sauce/huitre/oyster; Gingembre~Ginger; Sauce poisson~Fish sauce/nuoc mam; Huile de sésame~Sesame oil/sesame; Sweet chili~Sweet chili sauce/chili doux
 65: Hoisin~Hoisin; Miso~Miso; Vinaigre de riz~Rice vinegar; Sauce satay~Satay/peanut sauce/cacahuete; Lait de coco~Coconut milk; Unagi~Eel sauce/unagi; Curcuma~Turmeric
 85: Mirin~Mirin; Gochujang~Gochujang; Ponzu~Ponzu; Tamarin~Tamarind; Sambal~Sambal; Cinq épices~Five spice/5 epices; Citronnelle~Lemongrass; Saké~Sake
 100: Dashi~Dashi; Doubanjiang~Doubanjiang; Yuzu kosho~Yuzu kosho/yuzu; Tonkatsu~Tonkatsu sauce; Galanga~Galangal; Garam masala~Garam masala; Furikake~Furikake; Poivre du Sichuan~Sichuan pepper/sichuan; XO~XO sauce/sauce xo; Belacan~Belacan/shrimp paste; Togarashi~Togarashi
@@ -71,9 +71,9 @@
 100: Choco Prince Star~Choco Prince Star; Club~Club biscuit; Tunnock's~Tunnock's; Trio~Trio biscuit; Biskrem~Biskrem; Nestlé Crunch gaufrette~Crunch wafer/crunch; Princess~Princessa/prince polo; Coffee Crisp~Coffee Crisp; Blue Riband~Blue Riband; Duplo~Duplo; Gaufrette Ghandour~Ghandour wafer/gandour wafer
 
 # Une soupe | A soup
-10: Soupe aux lentilles~Lentil soup/lentilles/adas; Soupe de légumes~Vegetable soup/legumes; Soupe à la tomate~Tomato soup/tomate
-25: Soupe au poulet~Chicken soup/poulet/chicken noodle/djej; Soupe de champignons~Mushroom soup/champignons; Soupe de potiron~Pumpkin soup/potiron/citrouille; Soupe à l'oignon~Onion soup/oignon
-45: Ramen~Ramen; Minestrone~Minestrone; Soupe de pommes de terre~Potato soup/pommes de terre; Soupe de brocoli~Broccoli soup/brocoli; Soupe aux nouilles~Noodle soup/vermicelles; Miso~Miso soup; Soupe de carottes~Carrot soup/carotte
+10: Soupe aux lentilles~Lentil soup/lentilles/adas/lentils/lentil; Soupe de légumes~Vegetable soup/legumes/vegetables/vegetable; Soupe à la tomate~Tomato soup/tomate/tomato
+25: Soupe au poulet~Chicken soup/poulet/chicken noodle/djej/chicken; Soupe de champignons~Mushroom soup/champignons/mushroom/mushrooms; Soupe de potiron~Pumpkin soup/potiron/citrouille/pumpkin; Soupe à l'oignon~Onion soup/oignon/onion
+45: Ramen~Ramen; Minestrone~Minestrone; Soupe de pommes de terre~Potato soup/pommes de terre/potato/potatoes; Soupe de brocoli~Broccoli soup/brocoli; Soupe aux nouilles~Noodle soup/vermicelles; Miso~Miso soup; Soupe de carottes~Carrot soup/carotte
 65: Gaspacho~Gazpacho; Soupe de poisson~Fish soup/poisson; Pho~Pho; Kichk~Kishk/keshek; Soupe à l'orge~Barley soup/orge; Soupe de pois~Pea soup/pois; Harira~Harira; Bisque de homard~Lobster bisque/bisque; Freekeh~Freekeh soup/frikeh
 85: Bortsch~Borscht; Clam chowder~Clam chowder/chowder; Bouillabaisse~Bouillabaisse; Vichyssoise~Vichyssoise; Tom yam~Tom yum; Soupe won-ton~Wonton soup/wonton; Goulash~Goulash; Velouté d'asperges~Asparagus soup/asperges; Makhlouta~Makhlouta
 100: Avgolemono~Avgolemono; Laksa~Laksa; Soupe au pistou~Pistou soup/pistou; Mulligatawny~Mulligatawny; Cullen skink~Cullen skink; Caldo verde~Caldo verde; Garbure~Garbure; Adas bi hamod~Adas bi hamod/lentilles au citron; Solyanka~Solyanka; Chorba~Shorba/chorba; Ribollita~Ribollita; Cock-a-leekie~Cock-a-leekie

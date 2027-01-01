@@ -15,8 +15,8 @@
 100: Philtrum~Philtrum; Glabelle~Glabella; Tragus~Tragus; Luette~Uvula; Étrier~Stapes/stirrup; Cochlée~Cochlea; Vomer~Vomer; Hypophyse~Pituitary gland; Occiput~Occiput; Fontanelle~Fontanelle
 
 # Quelque chose sur quoi on se déplace debout | Something you ride standing up
-10: Skateboard~Skateboard/skate; Trottinette~Scooter/kick scooter/e-scooter; Surf~Surfboard/planche de surf
-25: Skis~Skis/ski; Snowboard~Snowboard; Rollers~Roller skates/patins a roulettes/rollerblades; Patins à glace~Ice skates; Hoverboard~Hoverboard
+10: Skateboard~Skateboard/skate/skateboarding; Trottinette~Scooter/kick scooter/e-scooter; Surf~Surfboard/planche de surf/surfing
+25: Skis~Skis/ski/skiing; Snowboard~Snowboard/snowboarding; Rollers~Roller skates/patins a roulettes/rollerblades; Patins à glace~Ice skates; Hoverboard~Hoverboard
 45: Segway~Segway; Paddle~Paddleboard/stand up paddle/sup; Ski nautique~Water skis/water ski; Bus~Bus/autobus; Métro~Subway/metro/underground; Escalator~Escalator; Ascenseur~Elevator/lift
 65: Wakeboard~Wakeboard; Kitesurf~Kitesurf/kiteboard; Planche à voile~Windsurf/windsurfing; Téléski~Ski tow/tire-fesses; Tapis roulant~Moving walkway/travelator; Tramway~Tram; Gyroroue~Electric unicycle/monoroue; Longboard~Longboard
 85: Char romain~Chariot/char; Gondole~Gondola; Radeau~Raft; Traîneau à chiens~Dog sled/traineau; Skimboard~Skimboard; Téléphérique~Cable car/teleferique; Vélo elliptique~Elliptical bike; Échasses~Stilts
@@ -40,7 +40,7 @@
 
 # Un objet qui a une lentille optique | An object that has a lens
 10: Appareil photo~Camera; Lunettes~Glasses; Téléphone~Phone/smartphone/iphone
-25: Microscope~Microscope; Télescope~Telescope; Jumelles~Binoculars; Loupe~Magnifying glass; Caméscope~Camcorder/video camera
+25: Microscope~Microscope; Télescope~Telescope; Jumelles~Binoculars; Loupe~Magnifying glass/magnifier; Caméscope~Camcorder/video camera
 45: Projecteur~Projector/videoprojecteur; Lentilles de contact~Contact lenses/lentilles; Webcam~Webcam; Lampe torche~Torch/flashlight/lampe; Ordinateur~Laptop/pc/computer; Tablette~Tablet/ipad
 65: Judas de porte~Peephole/judas; Phare~Lighthouse; Scanner~Scanner; Lunettes de soleil~Sunglasses; Drone~Drone; Lecteur CD~CD player/dvd player/lecteur dvd; Casque VR~VR headset/vr; Caméra de surveillance~Security camera/cctv
 85: Endoscope~Endoscope; Périscope~Periscope; GoPro~GoPro; Photocopieuse~Photocopier; Phare de voiture~Car headlight/headlight; Longue-vue~Spyglass; Lecteur de code-barres~Barcode scanner; Souris optique~Optical mouse/souris; Polaroid~Polaroid
@@ -63,9 +63,9 @@
 100: Station spatiale~Space station; Grotte~Cave; Moulin~Windmill; Hôtel sous-marin~Underwater hotel; Bulle transparente~Bubble dome/bulle; Roulotte~Gypsy wagon; Phare~Lighthouse; Ancienne prison~Former prison/prison; Avion transformé~Converted plane/avion
 
 # Un animal de la ferme | A farm animal
-10: Vache~Cow; Mouton~Sheep/brebis/belier; Poule~Chicken/hen/poulet
-25: Cheval~Horse; Cochon~Pig; Chèvre~Goat; Âne~Donkey; Canard~Duck
-45: Lapin~Rabbit; Dinde~Turkey; Coq~Rooster; Chien~Dog; Chat~Cat; Oie~Goose; Taureau~Bull; Agneau~Lamb; Veau~Calf
+10: Vache~Cow; Mouton~Sheep/brebis/belier; Poule~Chicken/hen/poulet; Cheval~Horse
+25: Cochon~Pig; Chèvre~Goat; Âne~Donkey; Canard~Duck; Lapin~Rabbit; Coq~Rooster
+45: Dinde~Turkey; Chien~Dog; Chat~Cat; Oie~Goose; Taureau~Bull; Agneau~Lamb; Veau~Calf
 65: Poney~Pony; Mule~Mule; Poussin~Chick; Pigeon~Pigeon; Abeille~Bee; Bœuf~Ox; Buffle~Buffalo; Chameau~Camel; Souris~Mouse; Chevreau~Kid goat
 85: Caille~Quail; Pintade~Guinea fowl; Paon~Peacock; Lama~Llama; Autruche~Ostrich; Alpaga~Alpaca; Faisan~Pheasant; Rat~Rat; Poulain~Foal
 100: Émeu~Emu; Ver à soie~Silkworm; Escargot~Snail; Yak~Yak; Renne~Reindeer; Bison~Bison; Zébu~Zebu; Ver de terre~Earthworm; Truite~Trout; Bardot~Hinny
@@ -103,10 +103,9 @@
 100: Bhoutan~Bhutan; Laos~Laos; Myanmar~Myanmar/birmanie/burma; Sri Lanka~Sri Lanka; Azerbaïdjan~Azerbaijan; Tadjikistan~Tajikistan; Kirghizistan~Kyrgyzstan; Macédoine du Nord~North Macedonia/macedonia; Kosovo~Kosovo; Bangladesh~Bangladesh; Brunei~Brunei; Lettonie~Latvia; Biélorussie~Belarus; Taïwan~Taiwan; Corée du Nord~North Korea; Afghanistan~Afghanistan; Ouzbékistan~Uzbekistan; Irak~Iraq
 
 # Un pays d'Afrique de l'Est | A country in East Africa
-10: Kenya~Kenya; Éthiopie~Ethiopia; Madagascar~Madagascar
-25: Tanzanie~Tanzania; Somalie~Somalia; Soudan~Sudan
-45: Ouganda~Uganda; Rwanda~Rwanda; Mozambique~Mozambique
-65: Zambie~Zambia; Zimbabwe~Zimbabwe; Soudan du Sud~South Sudan; Djibouti~Djibouti
+10: Kenya~Kenya; Éthiopie~Ethiopia; Madagascar~Madagascar; Tanzanie~Tanzania
+25: Somalie~Somalia; Soudan~Sudan; Ouganda~Uganda; Rwanda~Rwanda; Mozambique~Mozambique; Djibouti~Djibouti
+65: Zambie~Zambia; Zimbabwe~Zimbabwe; Soudan du Sud~South Sudan
 85: Burundi~Burundi; Érythrée~Eritrea; Maurice~Mauritius/ile maurice; Seychelles~Seychelles
 100: Malawi~Malawi; Comores~Comoros
 
@@ -152,16 +151,16 @@
 
 # Une partie du corps qu'on n'a qu'en un seul exemplaire | A body part you have only one of
 10: Nez~Nose; Cœur~Heart; Bouche~Mouth; Tête~Head
-25: Langue~Tongue; Cerveau~Brain; Estomac~Stomach/ventre; Cou~Neck; Nombril~Belly button/navel; Front~Forehead
-45: Foie~Liver; Menton~Chin; Dos~Back; Colonne vertébrale~Spine/backbone; Crâne~Skull; Gorge~Throat; Peau~Skin; Mâchoire~Jaw
+25: Langue~Tongue; Cerveau~Brain; Estomac~Stomach/ventre; Cou~Neck; Nombril~Belly button/navel; Foie~Liver
+45: Front~Forehead; Menton~Chin; Dos~Back; Colonne vertébrale~Spine/backbone; Crâne~Skull; Gorge~Throat; Peau~Skin; Mâchoire~Jaw
 65: Pancréas~Pancreas; Vessie~Bladder; Rate~Spleen; Vésicule biliaire~Gallbladder; Appendice~Appendix; Intestin~Intestine/colon/bowel; Œsophage~Esophagus; Sternum~Sternum/breastbone; Poitrine~Chest; Derrière~Butt/fesses
 85: Diaphragme~Diaphragm; Trachée~Trachea/windpipe; Thyroïde~Thyroid; Aorte~Aorta; Luette~Uvula; Larynx~Larynx; Moelle épinière~Spinal cord; Pomme d'Adam~Adam's apple; Bassin~Pelvis; Coccyx~Tailbone/coccyx; Palais~Palate
 100: Os hyoïde~Hyoid bone/hyoide; Philtrum~Philtrum; Hypophyse~Pituitary gland; Épiglotte~Epiglottis; Thymus~Thymus; Cervelet~Cerebellum; Glabelle~Glabella; Hypothalamus~Hypothalamus; Sacrum~Sacrum; Duodénum~Duodenum; Glande pinéale~Pineal gland; Atlas~Atlas; Vomer~Vomer; Columelle~Columella; Corps calleux~Corpus callosum; Mandibule~Mandible
 
 # Un personnage de fiction qui porte un masque ou un casque | A fictional character who wears a mask or helmet
-10: Spider-Man~Spiderman; Batman~Batman; Dark Vador~Darth Vader/vader
-25: Iron Man~Iron Man; Zorro~Zorro; Deadpool~Deadpool; Black Panther~Black Panther; Captain America~Captain America
-45: Le Fantôme de l'Opéra~Phantom of the Opera; Catwoman~Catwoman; Robin~Robin; Bane~Bane; Kakashi~Kakashi/naruto; Ghostface~Ghostface/scream; Les Tortues Ninja~Ninja Turtles/tortues ninja/tmnt; Ant-Man~Ant-Man; Stormtrooper~Stormtrooper; The Mask~The Mask
+10: Spider-Man~Spiderman; Batman~Batman; Dark Vador~Darth Vader/vader; Iron Man~Iron Man
+25: Zorro~Zorro; Deadpool~Deadpool; Black Panther~Black Panther; Captain America~Captain America; Les Tortues Ninja~Ninja Turtles/tortues ninja/tmnt; Catwoman~Catwoman
+45: Le Fantôme de l'Opéra~Phantom of the Opera; Robin~Robin; Bane~Bane; Kakashi~Kakashi/naruto; Ghostface~Ghostface/scream; Ant-Man~Ant-Man; Stormtrooper~Stormtrooper; The Mask~The Mask
 65: Jason Voorhees~Jason/jason voorhees; Flash~The Flash; V~V for Vendetta/v pour vendetta; Kylo Ren~Kylo Ren; The Mandalorian~Mandalorian/din djarin; Boba Fett~Boba Fett; Ladybug~Ladybug/miraculous; Chat Noir~Cat Noir; Les Indestructibles~The Incredibles/mr incredible; Star-Lord~Star-Lord; Daredevil~Daredevil; Power Rangers~Power Rangers; Le Joueur de Squid Game~Squid Game guard/squid game; Michael Myers~Michael Myers; Masque de fer~Man in the Iron Mask
 85: Thor~Thor; Magneto~Magneto; Docteur Fatalis~Doctor Doom; Westley~Westley/dread pirate roberts; Tuxedo Mask~Tuxedo Mask/homme masque; Hannibal Lecter~Hannibal Lecter; Wolverine~Wolverine; Green Lantern~Green Lantern; Nightwing~Nightwing; Tobi~Tobi/obito; Master Chief~Master Chief; Le Limier~The Hound/sandor clegane/limier; Buzz l'Éclair~Buzz Lightyear; Nacho Libre~Nacho Libre; Sub-Zero~Sub-Zero/scorpion; Daft Punk~Daft Punk; Maskass~Shy Guy
 100: Majora~Majora's Mask/skull kid; Rorschach~Rorschach; Sans-Visage~No-Face; Lone Ranger~Lone Ranger; Fantômas~Fantomas; Princesse Mononoké~Princess Mononoke/mononoke; Inosuke~Inosuke; Red Hood~Red Hood; Corvo~Corvo; Mysterio~Mysterio; Zero~Zero; Cubone~Cubone/osselait; Leatherface~Leatherface; Fantomette~Fantomette; Meta Knight~Meta Knight; Mouron Rouge~Scarlet Pimpernel; Capitaine Phasma~Captain Phasma/phasma; Amon~Amon; Hiccup~Hiccup/harold; Le Fantôme~The Phantom
@@ -184,8 +183,8 @@
 
 # Une fonction d'Instagram | An Instagram feature
 10: Story~Stories/story; Like~Like/likes/j aime; Reels~Reels; Messages~DM/direct messages/message/messagerie
-25: Commentaires~Comments/comment; Filtres~Filters; Live~Live; Abonnements~Follow/followers/abonnes; Publication~Post/posts/photo
-45: Note~Notes; Explorer~Explore/search/recherche; Hashtag~Hashtags; Partager~Share/partage; Épingles à la une~Highlights; Bio~Bio; Enregistrer~Save/saved/enregistrement; Bloquer~Block; Appel vidéo~Video call/appel; Amis proches~Close friends
+25: Commentaires~Comments/comment; Filtres~Filters; Live~Live; Abonnements~Follow/followers/abonnes; Publication~Post/posts/photo; Partager~Share/partage
+45: Note~Notes; Explorer~Explore/search/recherche; Hashtag~Hashtags; Épingles à la une~Highlights; Bio~Bio; Enregistrer~Save/saved/enregistrement; Bloquer~Block; Appel vidéo~Video call/appel; Amis proches~Close friends
 65: Compte privé~Private account/prive; Identifier~Tag/tagging/mention; Repartager~Repost; Sondage~Poll/polls; Archiver~Archive; Carrousel~Carousel; Localisation~Location; Musique~Music; Photo de profil~Profile picture/profil; Autocollants~Stickers/gifs; Boîte à questions~Question box/question; Épingler~Pin/pinned post; Restreindre~Restrict
 85: Mettre en sourdine~Mute; Boutique~Shop/shopping; Compte à rebours~Countdown; Mode éphémère~Vanish mode; Statistiques~Insights/analytics; Badge vérifié~Verified badge/blue tick/verification; Collaboration~Collab post/collab; Légende~Caption; Quiz~Quiz; Signaler~Report; Groupe~Group chat; Publicités~Ads/sponsored; Statut en ligne~Activity status/online; Message vocal~Voice message; Double tap~Double tap
 100: Texte alternatif~Alt text; Boomerang~Boomerang; Layout~Layout; Add Yours~Add Yours/a ton tour; Canal de diffusion~Broadcast channel; Carte~Instagram Map/map/friend map; Threads~Threads; Brouillons~Drafts; QR code~QR code/nametag; Remix~Remix; Dons~Donation/fundraiser; Mots masqués~Hidden words; Mode silencieux~Quiet mode; Superzoom~Superzoom; Curseur emoji~Emoji slider; Programmer~Schedule post; Masquer les likes~Hide likes; Dual~Dual camera; Frames~Frames sticker

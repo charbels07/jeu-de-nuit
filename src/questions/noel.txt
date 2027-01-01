@@ -38,18 +38,19 @@
 85: Le Miracle de la 34e rue~Miracle on 34th Street/miracle; La Course au jouet~Jingle All the Way; Les Cinq Légendes~Rise of the Guardians; La vie est belle~It's a Wonderful Life; Red One~Red One; Casse-Noisette~The Nutcracker/nutcracker; Mickey, il était une fois Noël~Mickey's Once Upon a Christmas/mickey
 100: White Christmas~White Christmas; Joyeux Noël~Merry Christmas (2005); Frère Noël~Fred Claus; La Nativité~The Nativity Story/nativity; Noël chez les Muppets~The Muppet Christmas Carol/muppets; A Charlie Brown Christmas~A Charlie Brown Christmas/charlie brown; The Star~The Star/l etoile de noel; Niko le petit renne~Niko/niko
 
-# Un renne du Père Noël | One of Santa's reindeer
-10: Rudolph~Rudolph/rodolphe
-45: Comète~Comet; Danseur~Dancer/danseuse
-65: Cupidon~Cupid; Éclair~Blitzen
-85: Tornade~Dasher; Tonnerre~Donner/donder
-100: Furie~Prancer; Fringant~Vixen
+# Un cadeau qu'on demande au Père Noël | A gift people ask Santa for
+10: Jouet~Toy/jouets/toys; Téléphone~Phone/iphone/portable/smartphone/mobile; Vélo~Bicycle/bike/bicyclette; Console de jeux~Game console/console/playstation/ps5/xbox/nintendo/switch/nintendo switch
+25: Poupée~Doll/barbie/poupees/dolls; Voiture télécommandée~Remote control car/voiture/car/rc car/petite voiture/toy car; Lego/legos; Vêtements~Clothes/habits/clothing/pull/sweater; Argent~Money/cash; Livre~Book/livres/books
+45: Peluche~Teddy bear/stuffed animal/plush/nounours/ours en peluche; Ballon~Ball/football/ballon de foot; Jeu de société~Board game/board games/monopoly; Chaussures~Shoes/baskets/sneakers; Chocolat~Chocolate/bonbons/candy/sweets
+65: Casque audio~Headphones/ecouteurs/airpods/earphones; Ordinateur~Computer/laptop/pc; Tablette~Tablet/ipad; Montre~Watch/smartwatch/apple watch; Trottinette~Scooter; Parfum~Perfume
+85: Chien~Dog/chiot/puppy; Skateboard/skate; Bijou~Jewellery/jewelry/bijoux/collier/necklace; Puzzle; Guitare~Guitar; Rollers~Roller skates
+100: Paix dans le monde~World peace/paix/peace; Poney~Pony/cheval/horse; Petit frère~Baby brother/petite soeur/baby sister; Drone; Télescope~Telescope
 
 # Une valeur chrétienne de Noël | A Christian value of Christmas
-10: Amour~Love; Partage~Sharing/share; Paix~Peace
-25: Joie~Joy; Famille~Family; Foi~Faith; Espérance~Hope/espoir
-45: Générosité~Generosity/don/giving; Pardon~Forgiveness; Humilité~Humility; Solidarité~Solidarity/entraide/helping
-65: Charité~Charity; Gratitude~Gratitude/reconnaissance/merci; Prière~Prayer; Fraternité~Brotherhood; Respect~Respect; Unité~Unity
+10: Amour~Love; Partage~Sharing/share; Paix~Peace; Joie~Joy
+25: Famille~Family; Foi~Faith; Espérance~Hope/espoir; Générosité~Generosity/don/giving/donation; Pardon~Forgiveness; Charité~Charity
+45: Humilité~Humility; Solidarité~Solidarity/entraide/helping
+65: Gratitude~Gratitude/reconnaissance/merci; Prière~Prayer; Fraternité~Brotherhood; Respect~Respect; Unité~Unity
 85: Simplicité~Simplicity; Lumière~Light; Service~Service; Patience~Patience; Bonté~Kindness/gentillesse; Confiance~Trust; Tendresse~Tenderness
 100: Miséricorde~Mercy; Silence~Silence; Émerveillement~Wonder; Hospitalité~Hospitality/accueil; Réconciliation~Reconciliation; Obéissance~Obedience; Compassion~Compassion; Pauvreté~Poverty
 

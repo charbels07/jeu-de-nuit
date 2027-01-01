@@ -7,23 +7,23 @@
 100: Hurling~Hurling; Camogie~Camogie; Shinty~Shinty; Bouzkachi~Buzkashi/bouzkachi; Lancer de tronc~Caber toss/tronc; Ski sur herbe~Grass skiing; Footgolf~Footgolf; Agility~Dog agility; Kabaddi~Kabaddi; Rounders~Rounders; Lutte suisse~Schwingen; Pesäpallo~Pesapallo
 
 # Un sport où on fait des saltos ou des acrobaties | A sport with flips or acrobatics
-10: Gymnastique~Gymnastics/gym; Plongeon~Diving; Parkour~Parkour/freerun
-25: Trampoline~Trampoline; Cheerleading~Cheerleading/pom pom girls; Snowboard~Snowboarding; Skateboard~Skateboarding/skate
-45: BMX~BMX/velo; Ski freestyle~Freestyle skiing/ski acrobatique/ski; Motocross~Motocross/fmx/moto; Patinage artistique~Figure skating/patinage; Cirque~Circus/acrobatie/acrobatics; Breakdance~Breakdancing/breaking; Danse~Dance
+10: Gymnastique~Gymnastics/gym; Plongeon~Diving; Parkour~Parkour/freerun; Trampoline~Trampoline
+25: Cheerleading~Cheerleading/pom pom girls; Snowboard~Snowboarding; Skateboard~Skateboarding/skate; Patinage artistique~Figure skating/patinage; Breakdance~Breakdancing/breaking; BMX~BMX/velo
+45: Ski freestyle~Freestyle skiing/ski acrobatique/ski; Motocross~Motocross/fmx/moto; Cirque~Circus/acrobatie/acrobatics; Danse~Dance
 65: Capoeira~Capoeira; Catch~Wrestling/wwe; Surf~Surfing; Natation synchronisée~Artistic swimming/synchronized swimming/natation artistique; Wakeboard~Wakeboarding; Kitesurf~Kitesurfing; Trapèze~Trapeze; Tumbling~Tumbling
 85: Taekwondo~Taekwondo; Football freestyle~Freestyle football/bicyclette/retourne; Parachutisme~Skydiving/parachute; Slackline~Slackline; Voltige équestre~Equestrian vaulting/voltige; Wushu~Wushu/kung fu; Roller~Roller skating/inline skating; Trottinette freestyle~Freestyle scooter/trottinette; Rock acrobatique~Acrobatic rock and roll/rock
 100: Sepak takraw~Sepak takraw; Bossaball~Bossaball; Gymnastique aérobic~Aerobic gymnastics; Tricking~Tricking; Voltige aérienne~Aerobatics/avion; Mât chinois~Chinese pole/malkhamb/mallakhamb; Slamball~Slamball; Kayak freestyle~Freestyle kayaking/kayak; Roue Cyr~Cyr wheel/german wheel/roue allemande; Highline~Highline; Flyboard~Flyboard; Ski nautique figures~Trick water skiing/ski nautique
 
 # Un sport qu'on pratique assis | A sport you do sitting down
-10: Formule 1~Formula 1/f1/course automobile/racing; Cyclisme~Cycling/velo/bike; Équitation~Horse riding/cheval/jumping
-25: Aviron~Rowing/rameur; Kayak~Kayaking; Échecs~Chess; Moto~Motorcycle racing/motogp/motocross
+10: Formule 1~Formula 1/f1/course automobile/racing; Cyclisme~Cycling/velo/bike/bicycle; Équitation~Horse riding/cheval/jumping/horse
+25: Aviron~Rowing/rameur; Kayak~Kayaking; Échecs~Chess; Moto~Motorcycle racing/motogp/motocross/motorcycle/motorbike
 45: Karting~Go-karting; Basket fauteuil~Wheelchair basketball/basket en fauteuil; Rallye~Rally; Polo~Polo; E-sport~Esports/jeux video/video games; Luge~Luge/sledding
 65: Bobsleigh~Bobsleigh/bobsled; Voile~Sailing; Tennis fauteuil~Wheelchair tennis; Poker~Poker/cartes/cards; Canoë~Canoeing; Jet-ski~Jet ski; Volley assis~Sitting volleyball; Quad~Quad biking/atv
 85: Rugby fauteuil~Wheelchair rugby/murderball; Développé couché~Bench press/powerlifting; Bras de fer~Arm wrestling; Parapente~Paragliding; Boccia~Boccia; Planeur~Gliding; Ski assis~Sit-ski/para ski; Escrime fauteuil~Wheelchair fencing/escrime; Nascar~NASCAR
 100: Kayak-polo~Canoe polo; Para hockey sur glace~Sledge hockey/para ice hockey/hockey luge; Course attelée~Harness racing/trot attele; Rodéo~Rodeo; Handbike~Handcycling/handbike; Bateau-dragon~Dragon boat; Monster truck~Monster truck; Course de tondeuses~Lawnmower racing/tondeuse; Polo à dos d'éléphant~Elephant polo; Montgolfière~Hot air ballooning; Vélo couché~Recumbent cycling; Speedway~Speedway
 
 # Un objet qui sert à frapper une balle, un ballon ou un volant | Something used to hit a ball or shuttlecock
-10: Raquette de tennis~Tennis racket/raquette; Batte de baseball~Baseball bat/batte; Pied~Foot
+10: Raquette de tennis~Tennis racket/raquette/racket; Batte de baseball~Baseball bat/batte/bat; Pied~Foot
 25: Club de golf~Golf club/golf; Main~Hand/bras/arm; Raquette de ping-pong~Table tennis bat/ping pong/tennis de table; Tête~Head
 45: Crosse de hockey~Hockey stick/hockey; Queue de billard~Pool cue/billard/cue; Raquette de badminton~Badminton racket/badminton; Batte de cricket~Cricket bat/cricket; Raquette de padel~Padel racket/padel; Gant de gardien~Goalkeeper glove/gants/poing/fist
 65: Maillet de polo~Polo mallet/polo; Raquette de squash~Squash racket/squash; Maillet de croquet~Croquet mallet/croquet; Pagaie de pickleball~Pickleball paddle/pickleball; Genou~Knee; Flipper~Pinball flipper/flippers; Raquette de plage~Beach racket/matkot
